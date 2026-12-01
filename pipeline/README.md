@@ -58,6 +58,13 @@ folder was left untouched.
   instructions. A section that comes back short is sent back to its writer once, with the reason.
 - The assembled edition is checked (date in the greeting, ≥8 sections, ≥25 linked stories, `matters:` clauses).
   A thin edition still publishes if it has at least 4 sections; anything worse fails the run with a Telegram alert.
+- **Claude's usage limit** (2026-11-29 lost its edition to it): the first "hit your limit" stops further calls. If no
+  writer finished, a data-only edition goes out (NBA and football results, the market tape, the F1/UEFA calendar, and a
+  TL;DR line saying news is late); if some did, their sections go out. If the editor fails for any reason, the TL;DR is the
+  lead headline of World, Polska and Money. When the limit resets later the same day (before 22:00), a one-off
+  `\Briefing\Retry` task runs `run_daily.py` ten minutes after the reset. `state.json` marks the day `incomplete` instead of
+  `last_published`, so the retry goes ahead; the canary holds back the web push and the retry sends it with the full
+  edition. A data-only edition is never used as "yesterday" for What changed.
 - The spoken edition was dropped (2026-11-17). Editions carry `"audio": null`, which both apps treat as no audio.
 - The publisher writes only the files it generated. Hermes mirrored a folder and would have reverted the hand-written `sw.js` and manifest.
 - NBA lines whose team starts with a digit ("76ers") parse as scores, team names lose trailing full stops,

@@ -839,22 +839,30 @@ def gather_bodies(urls, limit=40):
 
 
 IMG_RE = re.compile(r"<img[^>]+(?:data-src|src)=[\"']([^\"']+\.(?:jpe?g|png|webp))[^\"']*", re.I)
+# "default" only as a file name: Drupal (every europa.eu site) keeps all uploads in /sites/default/files/
 JUNK_IMG = re.compile(
-    r"(logo|placeholder|default|fallback|sprite|icon|avatar|no-?image|badge|"
+    r"(logo|placeholder|(?<!sites/)default|fallback|sprite|icon|avatar|no-?image|badge|"
     r"googleplay|app-store|apple|subscribe|banner|promo|play\.google|/thumb|/480/)", re.I)
 
 
-def _content_image(page):
+def _content_image(page, base=None):
     """First plausible photograph inside <article> — usually better than og:image,
-    which publishers often replace with a generated card that repeats the headline."""
-    for scope in ARTICLE_RE.findall(page) + [page]:     # skip an empty <article>, fall back to the page
-        for candidate in IMG_RE.findall(scope):
-            url = html.unescape(candidate).strip()
-            if not url.startswith("http") or JUNK_IMG.search(url):
-                continue
-            if len(url) < 20:
-                continue
-            return url
+    which publishers often replace with a generated card that repeats the headline.
+    With `base` (the page URL), a page whose only photos have site-relative paths
+    (/sites/default/files/x.jpg on every europa.eu site) gets one resolved in a second pass."""
+    for relative in ((False, True) if base else (False,)):
+        for scope in ARTICLE_RE.findall(page) + [page]:     # skip an empty <article>, fall back to the page
+            for candidate in IMG_RE.findall(scope):
+                url = html.unescape(candidate).strip()
+                if relative:
+                    if url.startswith(("http", "data:")):
+                        continue
+                    url = urllib.parse.urljoin(base, url)
+                if not url.startswith("http") or JUNK_IMG.search(url):
+                    continue
+                if len(url) < 20:
+                    continue
+                return url
     return None
 
 
@@ -873,7 +881,7 @@ def gather_images(urls, limit=40):
             try:
                 req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; daily-briefing)"})
                 with urllib.request.urlopen(req, timeout=10) as r:
-                    return _content_image(r.read(1500000).decode("utf-8", "replace"))
+                    return _content_image(r.read(1500000).decode("utf-8", "replace"), base=r.geturl())
             except Exception:
                 return None
         got = 0

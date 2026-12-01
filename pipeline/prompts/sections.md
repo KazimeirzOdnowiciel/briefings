@@ -32,7 +32,7 @@ The 5 most important science stories of the last day or two, explained for a cur
 WHERE TO LOOK (checked 2026-11-24 with a plain fetch): Nature (nature.com/nature.rss), Science news (science.org/rss/news_current.xml), New Scientist (newscientist.com/feed/home/), Quanta (quantamagazine.org/feed/), Ars Technica science (feeds.arstechnica.com/arstechnica/science), Guardian science (theguardian.com/science/rss), STAT for medicine (statnews.com/feed/), NASA (nasa.gov/feed/), plus ScienceDaily and phys.org to find the paper behind a story.
 
 **🎮 Games & Dev**
-The injected DEV line as the first bullet, then 4 stories for a Dalamud/FFXIV plugin developer: FFXIV patches and Lodestone news, Dalamud/XIVLauncher/plugin releases or API breaks, .NET/Unity/Blender news. Write fewer rather than padding with unrelated gaming news.
+The injected DEV line as the first bullet, then up to 4 stories for a Dalamud/FFXIV plugin developer: FFXIV patches and Lodestone news, Dalamud/XIVLauncher/plugin releases or API breaks, .NET/Unity/Blender news. Only things that happened in the last three days: a release, merge or engine post older than that has had its turn. An open pull request is news only when it has been merged, approved or changes an API plugins call. Write fewer rather than padding, and on a quiet day run the DEV line alone.
 WHERE TO LOOK (checked 2026-11-17 with a plain fetch): Sources: FFXIV Lodestone news (na.finalfantasyxiv.com/lodestone/news/ and the Updates category), the Dalamud version API (kamori.goats.dev/Dalamud/Release/VersionInfo?track=release), Dalamud commits and releases on GitHub, the .NET blog/feed, Unity blog RSS and blender.org/feed/.
 
 **🐉 World of Warcraft Forever**

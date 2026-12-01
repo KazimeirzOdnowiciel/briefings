@@ -24,6 +24,14 @@ def live_date():
         return f"unreachable ({type(exc).__name__})"
 
 
+def state():
+    try:
+        with open(os.path.join(config.HOME, "state.json"), encoding="utf-8") as fh:
+            return json.load(fh)
+    except Exception:
+        return {}
+
+
 def telegram(text):
     import tg
     print(f"telegram sent={tg.send_text(text)}")
@@ -72,6 +80,10 @@ def main():
 
     finish_nba(today)
 
+    if state().get("incomplete") == today:
+        # the usage limit cut this morning's run short; the retry run sends the push with the full edition
+        print("canary: edition is incomplete (usage limit); push waits for the retry")
+        return 0
     if os.path.exists(config.PUSH_SUB):
         subprocess.run([config.VENV_PY, os.path.join(config.CODE, "send_push.py"),
                         "Daily Briefing", "Today's edition is live. Tap to read."],

@@ -37,6 +37,8 @@ class Run:
         os.makedirs(config.LOG_DIR, exist_ok=True)
         self.path = os.path.join(config.LOG_DIR, f"daily-{date}.log")
         self.fh = open(self.path, "a", encoding="utf-8")
+        self.limit = None      # the UsageLimit that stopped a writer, if one did
+        self.missing = []      # sections no writer delivered because of it
 
     def log(self, *parts):
         line = f"[{datetime.datetime.now():%H:%M:%S}] " + " ".join(str(p) for p in parts)
@@ -69,8 +71,15 @@ def long_date(d):
     return f"{d:%A}, {d.day} {d:%B %Y}"
 
 
+def _read_md(name):
+    with open(os.path.join(config.MD_DIR, name), encoding="utf-8") as fh:
+        return fh.read()
+
+
 def previous_edition(today):
-    names = sorted(n for n in os.listdir(config.MD_DIR) if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.md", n))
+    # a data-only edition (usage limit) has no news to continue from, so look past it
+    names = sorted(n for n in os.listdir(config.MD_DIR) if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.md", n)
+                   and not is_data_only(_read_md(n)[:2000]))
     if f"{today}.md" in names:
         pick = f"{today}.md"  # a same-day draft: the prompt tells the writer how to treat it
     else:
@@ -159,8 +168,10 @@ GROUPS = [
 ORDER = TOP + ["🌍 World", "🇵🇱 Polska", "🧜‍♀️ Warszawa", "💰 Money", "💻 AI & Tech", "🔬 Science", "🎮 Games & Dev",
                "🐉 World of Warcraft Forever", "🕹️ Gaming", "🎵 Music", "🎬 Culture", "🏛️ Brussels",
                "🔜 Coming up", "📅 Tonight", "🏀 NBA", "⚽ Football", "🏎️ F1", "📌 Long read"]
-# fewest story lines a section may come back with before its writer is asked once more
-MINIMUM = {"🌍 World": 4, "🇵🇱 Polska": 4, "💰 Money": 4, "💻 AI & Tech": 4, "🎮 Games & Dev": 3, "🕹️ Gaming": 3,
+# fewest story lines a section may come back with before its writer is asked once more.
+# Games & Dev has none: its beat is quiet most days, and the second attempt (~$0.6, ~2.5 min, on
+# 28 Nov, 30 Nov and 1 Dec) only dug up week-old merges and unreviewed PRs to make up the count.
+MINIMUM = {"🌍 World": 4, "🇵🇱 Polska": 4, "💰 Money": 4, "💻 AI & Tech": 4, "🕹️ Gaming": 3,
            "🎵 Music": 4, "🎬 Culture": 4, "🏛️ Brussels": 2, "🔬 Science": 4, "🧜‍♀️ Warszawa": 3, "🏎️ F1": 2, "📌 Long read": 1}
 
 
@@ -201,6 +212,56 @@ def split_sections(md):
     return out
 
 
+class UsageLimit(RuntimeError):
+    """Claude's plan limit ran out: every call fails until it resets, so stop asking.
+
+    2026-11-29 lost its whole edition this way ("You've hit your weekly limit · resets 3pm
+    (Europe/Warsaw)"): eighteen calls failed in five seconds and nothing ran again that day."""
+
+
+LIMIT_RE = re.compile(r"hit your [\w -]*limit|usage limit|limit reached|limit will reset|out of (?:extra )?usage", re.I)
+RESET_RE = re.compile(r"resets?\s+(?:at\s+)?(?:(?P<mon>[A-Z][a-z]{2})[a-z]*\.?\s+(?P<day>\d{1,2}),?\s+(?:at\s+)?)?"
+                      r"(?P<h>\d{1,2})(?::(?P<m>\d{2}))?\s*(?P<ap>am|pm)", re.I)
+
+
+def reset_time(text, now):
+    """'resets 3pm (Europe/Warsaw)' / 'resets Dec 3, 9:30am' / 'limit reached|1764597600' -> local datetime."""
+    epoch = re.search(r"limit reached\|(\d{10})", text)
+    if epoch:
+        return datetime.datetime.fromtimestamp(int(epoch.group(1)))
+    m = RESET_RE.search(text)
+    if not m:
+        return None
+    hour = int(m.group("h")) % 12 + (12 if m.group("ap").lower() == "pm" else 0)
+    when = datetime.time(hour, int(m.group("m") or 0))
+    if m.group("mon"):
+        month = datetime.datetime.strptime(m.group("mon")[:3].title(), "%b").month
+        day = datetime.date(now.year + (month < now.month), month, int(m.group("day")))
+        return datetime.datetime.combine(day, when)
+    at = datetime.datetime.combine(now.date(), when)
+    return at if at > now else at + datetime.timedelta(days=1)
+
+
+def limit_words(limit, now):
+    """"Claude's usage limit ran out (it resets at 15:00)" for the page and Telegram."""
+    reset = reset_time(str(limit), now)
+    if not reset or reset <= now:
+        return "Claude's usage limit ran out"
+    if reset.date() == now.date():
+        return f"Claude's usage limit ran out (it resets at {reset:%H:%M})"
+    return f"Claude's usage limit ran out (it resets on {reset.day} {reset:%B} at {reset:%H:%M})"
+
+
+def retry_at(limit, now):
+    """Ten minutes after the limit resets, when that is still today and before 22:00; else None
+    (tomorrow's 07:30 run is the retry then)."""
+    reset = reset_time(str(limit), now)
+    if not reset:
+        return None
+    at = reset + datetime.timedelta(minutes=10)
+    return at if at.date() == now.date() and at.hour < 22 and at > now + datetime.timedelta(minutes=5) else None
+
+
 def claude(prompt, run, label, tools=True, timeout=30 * 60):
     cmd = [config.CLAUDE, "-p", "--model", config.MODEL]
     cmd += ["--tools", "WebSearch", "WebFetch", "--allowedTools", "WebSearch", "WebFetch"] if tools else ["--tools", ""]
@@ -211,11 +272,17 @@ def claude(prompt, run, label, tools=True, timeout=30 * 60):
     try:
         out = json.loads(res.stdout)
     except Exception:
-        raise RuntimeError(f"{label}: claude exited {res.returncode}: {(res.stderr or res.stdout).strip()[:300]}")
+        said = (res.stderr or res.stdout).strip()
+        if LIMIT_RE.search(said):
+            raise UsageLimit(said[:300])
+        raise RuntimeError(f"{label}: claude exited {res.returncode}: {said[:300]}")
     run.log(f"{label}: {out.get('num_turns')} turns, {time.time() - t0:.0f}s, "
             f"${out.get('total_cost_usd') or 0:.2f}, error={out.get('is_error')}")
     if out.get("is_error"):
-        raise RuntimeError(f"{label}: claude reported an error: " + str(out.get("result"))[:300])
+        said = str(out.get("result"))
+        if LIMIT_RE.search(said):
+            raise UsageLimit(said[:300])
+        raise RuntimeError(f"{label}: claude reported an error: " + said[:300])
     return re.sub(r"^```[a-z]*\s*$", "", (out.get("result") or "").strip(), flags=re.M).strip()
 
 
@@ -333,6 +400,11 @@ def write_group(key, names, base, blocks, run, recent=None):
         prompt = fill(prompt, RECENT=recent_listing(recent or {}, names))
         try:
             got = split_sections(claude(prompt, run, f"writer[{key}#{attempt}]"))
+        except UsageLimit as exc:      # a second attempt would fail the same way
+            run.log(f"writer[{key}] stopped by the usage limit:", exc)
+            run.limit = exc
+            run.missing += [n for n in names if n not in best]
+            break
         except Exception as exc:
             run.log(f"writer[{key}] failed:", exc)
             continue
@@ -400,19 +472,106 @@ def write_edition(now, context, prev_date, prev_md, run):
     # belt and braces: the prompt forbids process notes, this drops any that slip through
     junk = re.compile(r"^\s*(sources?:|note:|i could not|i couldn't)", re.I)
     parts = {n: [l for l in lines if not junk.match(l)] for n, lines in parts.items()}
-    # a home side that didn't score leaves "— ; Sturm 29'": drop the empty half
+    # a side that didn't score leaves "— ; Sturm 29'" or "— none; Rabiot 8'": drop the empty half
     if "⚽ Football" in parts:
-        parts["⚽ Football"] = [re.sub(r"\s[—–]\s*[-–]?\s*;\s*", " — ", l) for l in parts["⚽ Football"]]
+        parts["⚽ Football"] = [re.sub(r";\s*(?:none|[-–])(?=\.?$|\.\s)", "",
+                                       re.sub(r"\s[—–]\s*(?:[-–]|none)?\s*;\s*", " — ", l, flags=re.I), flags=re.I)
+                                for l in parts["⚽ Football"]]
     parts = merge_duplicates(parts, run)
     body ="\n\n".join(f"**{n}**\n" + "\n".join(parts[n]) for n in ORDER if n not in TOP and parts.get(n))
     if not body:
+        if run.limit:
+            return None        # main() falls back to the data-only edition
         raise RuntimeError("every writer failed")
 
-    top = claude(fill(prompt_file("editor.md"), DATE_LONG=long_date(now), CONTEXT=context.strip(),
-                      PREVIOUS_DATE=prev_date, PREVIOUS=prev_md.strip(), BODY=body,
-                      TOP_SECTIONS="\n\n".join(blocks[n] for n in TOP)),
-                 run, "editor", tools=False, timeout=10 * 60)
+    try:
+        top = claude(fill(prompt_file("editor.md"), DATE_LONG=long_date(now), CONTEXT=context.strip(),
+                          PREVIOUS_DATE=prev_date, PREVIOUS=prev_md.strip(), BODY=body,
+                          TOP_SECTIONS="\n\n".join(blocks[n] for n in TOP)),
+                     run, "editor", tools=False, timeout=10 * 60)
+    except Exception as exc:   # eight writers' work is not thrown away for want of a TL;DR
+        run.log("editor failed, plain top block instead:", exc)
+        top = plain_top(now, context, parts)
     return extract_markdown(top.strip() + "\n\n" + body)
+
+
+def _context_line(context, prefix):
+    return next((l.split(":", 1)[1].strip() for l in context.splitlines() if l.startswith(prefix + ":")), "")
+
+
+def _workout(context):
+    return next((l.strip() for l in context.splitlines() if l.strip()[:1] in ("💪", "😴")), "")
+
+
+def _greeting(now, context):
+    workout = _workout(context)
+    return [f"Good morning — {long_date(now)}.", ""] + ([workout, ""] if workout else [])
+
+
+def plain_top(now, context, parts):
+    """The top block without the editor: greeting, workout, and the lead headline of the main sections."""
+    heads = []
+    for name in ("🌍 World", "🇵🇱 Polska", "💰 Money", "💻 AI & Tech"):
+        lead = next((l for l in parts.get(name, []) if l.startswith("- ") and LINK_RE.search(l.strip())), None)
+        if lead:
+            head = re.split(r"\s+[—–]\s+|\s*·\s*matters:", lead[2:], maxsplit=1)[0].strip().rstrip(".")
+            heads.append(f"- {head}.")
+    return "\n".join(_greeting(now, context) + ["**🎯 TL;DR**"] + heads[:3])
+
+
+DATA_ONLY = "News is late today"
+
+
+def is_data_only(md):
+    return DATA_ONLY in (md or "")[:2000]
+
+
+def football_lines(matches):
+    """ESPN's finished matches as Football score lines, under league labels."""
+    import football_data
+    order = list(football_data.LEAGUES.values())
+    surname = lambda s: re.sub(r"^(?:\S+\s+)+(?=\S+ \d)", "", s)  # "Florian Wirtz 60'" -> "Wirtz 60'"
+    out, group = [], None
+    for m in sorted(matches, key=lambda m: order.index(m["competition"]) if m["competition"] in order else 99):
+        if m["competition"] != group:
+            group = m["competition"]
+            out.append(group)
+        home = ", ".join(surname(x) for x in m["home_scorers"])
+        away = ", ".join(surname(x) for x in m["away_scorers"])
+        goals = "; ".join(x for x in (home, away) if x) or "goalless"
+        out.append(f"- {m['home']} {m['home_score']} - {m['away_score']} {m['away']} — {goals}")
+    return out
+
+
+def data_edition(now, context, run, retry):
+    """The edition when Claude is out of usage before any writer finished: what the data feeds
+    know on their own (results, the market tape, the calendar), so the morning still has scores.
+    The retry run replaces it once the limit resets."""
+    import agenda_data
+    import football_data
+    import nba_data
+    today = now.date().isoformat()
+    later = (f"The full briefing follows at about {retry:%H:%M}." if retry
+             else "The news sections come back with the next run.")
+    out = _greeting(now, context) + [
+        "**🎯 TL;DR**",
+        f"- {DATA_ONLY}: {limit_words(run.limit, now)}, so this edition carries only results, markets "
+        f"and the calendar. {later}", ""]
+    tape = _context_line(context, "TAPE")
+    if tape:
+        out += ["**💰 Money**", f"- {tape}", ""]
+    feeds = [("🔜 Coming up", lambda: [agenda_data.line(e) for e in agenda_data.collect(today)]),
+             ("🏀 NBA", lambda: [nba_data.line(g) for g in nba_data.collect(today) if g["final"]]),
+             ("⚽ Football", lambda: football_lines(football_data.collect()))]
+    for name, lines in feeds:
+        try:
+            got = lines()
+        except Exception as exc:
+            run.log(f"data edition: {name} skipped:", exc)
+            continue
+        if got:
+            out += [f"**{name}**"] + got + [""]
+    return "\n".join(out).strip() + "\n"
 
 
 def extract_markdown(text):
@@ -486,6 +645,21 @@ def main(argv):
         prev_date, prev_md = previous_edition(today)
         run.log("previous edition:", prev_date)
         md = write_edition(now, context, prev_date, prev_md, run)
+        retry = None
+        md_path = os.path.join(config.MD_DIR, f"{today}.md")
+        if run.limit and not run.missing:   # it only cut a second attempt short; every section is there
+            run.log("usage limit reached after every section was written; carrying on:", run.limit)
+            run.limit = None
+        if run.limit:
+            retry = None if dry else retry_at(run.limit, now)
+            run.log(f"usage limit: {run.limit} | sections missing: {', '.join(run.missing) or 'none'} "
+                    f"| retry: {retry or 'none'}")
+            if md is None and os.path.exists(md_path) and not is_data_only(_read_md(f"{today}.md")):
+                run.log("kept the edition an earlier run published today; it has more than the data feeds")
+                return 0 if dry else limit_followup(run, now, retry, None)
+            if md is None:
+                md = data_edition(now, context, run, retry)
+                run.log("data-only edition: no writer finished before the limit")
         try:  # a score the writer got wrong, or a game it left out, is corrected from ESPN
             import nba_data
             md, fixed = nba_data.fix_markdown(md, nba_data.collect(today))
@@ -500,14 +674,13 @@ def main(argv):
                 run.log("agenda: added from data:", "; ".join(added))
         except Exception as exc:
             run.log("agenda check skipped:", exc)
-        problems = check(md, now)
+        problems = [] if is_data_only(md) else check(md, now)
         if problems:
             heads = sum(1 for l in md.splitlines() if HEADING_RE.match(l.strip()))
             if heads < 4 or not md.lower().startswith("good morning"):
                 raise RuntimeError("writer output unusable: " + "; ".join(problems))
             run.log("publishing a thinner edition despite:", "; ".join(problems))
 
-        md_path = os.path.join(config.MD_DIR, f"{today}.md")
         with open(md_path, "w", encoding="utf-8", newline="\n") as fh:
             fh.write(md)
         run.log(f"wrote {md_path} ({len(md)} chars)")
@@ -533,17 +706,82 @@ def main(argv):
         sha = publish.publish(publish.edition_files(today), f"briefing: {today}")
         live = publish.wait_live(today)
         run.log(f"published {sha}, live={live}")
-        save_state(last_published=today, last_commit=sha, model=config.MODEL)
+        if run.limit:   # last_published stays put, so the retry run goes ahead
+            save_state(incomplete=today, last_commit=sha)
+        else:
+            save_state(last_published=today, last_commit=sha, model=config.MODEL)
     except Exception as exc:
         run.log(f"FAILED at {step}: {exc}\n{traceback.format_exc()}")
         if not dry:
             tg.send_text(f"⚠️ Briefing failed at step '{step}': {str(exc)[:300]}\n\nLog: {run.path}")
         return 1
 
+    if run.limit:
+        return limit_followup(run, now, retry, md)
+
     step = "digest"
     run.log("telegram digest sent:", tg.send_text(digest(md)))
+    if load_state().get("incomplete") == today:   # the canary held this morning's push back for this
+        push("The full edition is in. Tap to read.")
+        save_state(incomplete=None)
+        run.log("push sent: the full edition replaced this morning's incomplete one")
 
     run.log("=== done")
+    return 0
+
+
+def push(text):
+    if os.path.exists(config.PUSH_SUB):
+        subprocess.run([config.VENV_PY, os.path.join(config.CODE, "send_push.py"), "Daily Briefing", text],
+                       capture_output=True, text=True, timeout=90)
+
+
+def schedule_retry(at, run):
+    """Book a one-off \\Briefing\\Retry task that runs this script again at `at` (replacing any earlier
+    booking). Same launcher as the morning task; wakes the PC. Returns True when it is booked."""
+    pyw = os.path.join(os.path.dirname(sys.executable), "pythonw.exe")
+    if not os.path.exists(pyw):
+        pyw = sys.executable
+    task = os.path.join(config.CODE, "task.py")
+    ps = (f"$a = New-ScheduledTaskAction -Execute '{pyw}' -Argument '\"{task}\" run_daily.py' "
+          f"-WorkingDirectory '{config.CODE}'; "
+          f"$t = New-ScheduledTaskTrigger -Once -At ([datetime]'{at:%Y-%m-%dT%H:%M:%S}'); "
+          "$s = New-ScheduledTaskSettingsSet -WakeToRun -StartWhenAvailable "
+          "-ExecutionTimeLimit (New-TimeSpan -Hours 1); "
+          "Register-ScheduledTask -TaskPath '\\Briefing\\' -TaskName 'Retry' -Action $a -Trigger $t "
+          "-Settings $s -Force | Out-Null")
+    try:
+        r = subprocess.run(["powershell", "-NoProfile", "-NonInteractive", "-Command", ps],
+                           capture_output=True, text=True, timeout=90)
+        ok = r.returncode == 0
+        run.log(f"retry booked for {at:%H:%M}" if ok else f"retry booking failed: {(r.stderr or r.stdout).strip()[:300]}")
+        return ok
+    except Exception as exc:
+        run.log("retry booking failed:", exc)
+        return False
+
+
+def limit_followup(run, now, retry, md):
+    """After a run the usage limit cut short: book the retry and say what happened on Telegram.
+    md is what went out (None when an earlier, fuller edition was kept)."""
+    booked = schedule_retry(retry, run) if retry else False
+    if md is None:
+        what = "This morning's earlier edition stays up."
+    elif is_data_only(md):
+        what = "Published results, markets and the calendar only."
+    else:
+        what = "Published without " + ", ".join(run.missing) + "." if run.missing else "Published in full."
+    if booked:
+        then = f"The full briefing runs again at {retry:%H:%M}."
+    elif retry:
+        then = f"Booking the {retry:%H:%M} retry failed; run python run_daily.py after the reset."
+    else:
+        then = "Tomorrow's 07:30 run tries again."
+    text = f"⏸️ {limit_words(run.limit, now)}. {what} {then}"
+    if md and not is_data_only(md):
+        text += "\n\n" + digest(md)
+    run.log("telegram limit notice sent:", tg.send_text(text))
+    run.log("=== done (usage limit)")
     return 0
 
 
