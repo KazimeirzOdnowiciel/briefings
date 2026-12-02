@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-02T07:33:33",
+ "generated": "2026-12-02T08:50:01",
  "date": "2026-12-02",
  "greeting": "Good morning — Wednesday, 2 December 2026.",
  "title": "Trump says the US no longer needs a deal with Iran as Tehran threatens all Gulf oil exports unless the blockade is lifted",
@@ -595,7 +595,7 @@
      "matters": "if the screen flickers after the patch, switching anti-aliasing away from a multisample option fixes it.",
      "url": "https://us.forums.blizzard.com/en/wow/t/midnight-echoes-of-the-worldcore-content-update-known-issues-and-information/2435304",
      "source": "us.forums.blizzard.com",
-     "image": "https://d2ertrwg9e34np.cloudfront.net/en/wow/original/1X/61fe941531381941bbf5373e83a5be6a9b07c20e.png",
+     "image": "https://emoji.discourse-cdn.com/twitter/frowning.png",
      "body": "The Midnight: Echoes of the Worldcore content update is now live. Please read on for a list of known issues that we’re working on and further information about this update.\n\nWith the new runes added to the Omnium Folio, players will need to reassign their existing points, giving them the opportunity to select the new nodes as they work toward unlocking their next point.\n\nYou forgot to mention all my pets are gone please fix it. I just bought a new pet at the trading post and I can not summon it. ALL my pets are gone.\n\nAlso not able to learn the Christmas Tree decor but able to learn the rest of the Christmas decor.\n\nPrimary stat to dodge/parry conversion is broken as of patch launch also. This is a MAJOR ISSUE. 10% parry or dodge missing is massive.\n\nNo doubt there will be more bugs, but this is a good effort for a minor patch release.\n\nMy Blizzard TTS is no longer working for Cooldown Manager - or when testing with Audio Assist TTS accessibility options. Disabled all add-ons, rebooted, rebuilt the cooldown alerts; no luck with anything.\n\nWhen trying /tts sample; or any TTS tries to play i just get a short “click” noise.\n\nStables for hunters seems to be broken, being able to switch between the three pet specs doesn’t exist unless you do a /reload, same with the animal companion slot it is completely missing.\n\n“some instances of disconnecting…” understatement. Characters are rolling back to some snapshotted state every disconnect.\n\nI would call it more than “some instances”. We’ve had 3 pulls on Mythic Twin Fangs and 1/3 of the raid has disconnected every pull.\n\nFore the update the default main bag would tell you how much space is remaining. After todays update it no longer shows how much space is left unless you hover over it. Now I am not sure if this is a Bug or a planned UI update that was never announced but this is quite annoying as a collector to not see the remaining amount of bag space.\n\nIs this a bug or intented that it no longer shows how much bag space you have on the main bag but only if you hover over it?\n\nFound the issue. It looks like TTS sounds has been moved to the Dialog channel. I have that channel off because I don’t want to hear NPC’s in raids, dungeons, etc. Is there a way to keep Cooldown alerts on, but mute other dialog? Can I just move these alerts to another audio channel so I can keep dialog off?",
      "day": 2,
      "paywall": false
@@ -1131,11 +1131,11 @@
      "group": null,
      "home": "Timberwolves",
      "away": "Trail Blazers",
-     "home_score": 112,
+     "home_score": 113,
      "away_score": 104,
      "home_scorers": null,
      "away_scorers": null,
-     "note": "Jonathan Kuminga 20 pts, 7 reb, 3 stl for Minnesota, Deni Avdija 20 pts, 14 reb, 7 ast for Portland; not final, with 1:05 left in the fourth quarter.",
+     "note": "Jonathan Kuminga 20 pts, 7 reb, 3 stl for Minnesota; Portland's Deni Avdija had 20 pts, 15 reb, 7 ast.",
      "flag": null
     }
    ],
@@ -1298,23 +1298,23 @@
       [
        "4",
        "Timberwolves",
-       "15-6",
-       "1.5",
-       "W1"
+       "16-6",
+       "1",
+       "W2"
       ],
       [
        "5",
-       "Trail Blazers",
-       "14-6",
-       "2",
-       "W4"
-      ],
-      [
-       "6",
        "Grizzlies",
        "15-7",
        "2",
        "L2"
+      ],
+      [
+       "6",
+       "Trail Blazers",
+       "14-7",
+       "2.5",
+       "L1"
       ],
       [
        "7",
