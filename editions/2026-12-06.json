@@ -1,0 +1,2233 @@
+{
+ "schema": 1,
+ "generated": "2026-12-06T07:30:18",
+ "date": "2026-12-06",
+ "greeting": "Good morning — Sunday, 6 December 2026.",
+ "title": "News is late today: Claude's usage limit ran out (it resets at 15:00), so this edition carries only results, markets and the calendar. The full briefing follows at about 15:10",
+ "workout": "😴 Rest day — next session Tuesday. Nothing logged in Hevy yet.",
+ "audio": null,
+ "read_minutes": 3,
+ "sections": [
+  {
+   "name": "🎯 TL;DR",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "News is late today: Claude's usage limit ran out (it resets at 15:00), so this edition carries only results, markets and the calendar. The full briefing follows at about 15:10",
+     "summary": null,
+     "matters": null,
+     "url": null,
+     "source": null,
+     "image": null,
+     "body": null,
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "💰 Money",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "WIG20 4,184.2 · USD/PLN 4.101 (+0.51%) · EUR/PLN 4.433 (+0.21%) · BTC $43,936 (-1.9%) · Brent $91.63 (-1.4%)",
+     "summary": null,
+     "matters": null,
+     "url": null,
+     "source": null,
+     "image": null,
+     "body": null,
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "🔜 Coming up",
+   "kind": "agenda",
+   "items": [
+    {
+     "type": "event",
+     "date": "2026-12-08",
+     "time": "18:45",
+     "text": "⚽ Champions League: AS Roma v Sporting CP and Aston Villa v Paris Saint-Germain, plus 7 more",
+     "note": "9 matches, kick-offs 18:45 and 21:00",
+     "url": "https://www.espn.com/soccer/fixtures/_/date/20261208/league/uefa.champions"
+    },
+    {
+     "type": "event",
+     "date": "2026-12-09",
+     "time": "18:45",
+     "text": "⚽ Champions League: Arsenal v Real Madrid and Borussia Dortmund v Internazionale, plus 7 more",
+     "note": "9 matches, kick-offs 18:45 and 21:00",
+     "url": "https://www.espn.com/soccer/fixtures/_/date/20261209/league/uefa.champions"
+    },
+    {
+     "type": "event",
+     "date": "2026-12-10",
+     "time": "16:30",
+     "text": "⚽ Conference League: Getafe v Inter D'Escaldes and Riga FC v Atalanta, plus 16 more",
+     "note": "18 matches, kick-offs 16:30, 18:45 and 21:00",
+     "url": "https://www.espn.com/soccer/fixtures/_/date/20261210/league/uefa.europa.conf"
+    },
+    {
+     "type": "event",
+     "date": "2026-12-10",
+     "time": "18:45",
+     "text": "⚽ Europa League: Jagiellonia Bialystok v Crystal Palace and Lech Poznan v Ferencvaros, plus 16 more",
+     "note": "Jagiellonia and Lech in action; 18 matches, kick-offs 18:45 and 21:00",
+     "url": "https://www.espn.com/soccer/fixtures/_/date/20261210/league/uefa.europa"
+    }
+   ]
+  },
+  {
+   "name": "🏀 NBA",
+   "kind": "scores",
+   "items": [
+    {
+     "type": "score",
+     "group": null,
+     "home": "Celtics",
+     "away": "Pistons",
+     "home_score": 117,
+     "away_score": 103,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "Jayson Tatum 27 pts, 6 reb, 6 ast, 3 blk for Boston; Detroit's Ausar Thompson had 18 pts, 13 reb, 10 ast.",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": null,
+     "home": "Grizzlies",
+     "away": "Trail Blazers",
+     "home_score": 102,
+     "away_score": 88,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "Cam Spencer 24 pts, 7 ast for Memphis; Portland's Deni Avdija had 23 pts, 9 reb.",
+     "flag": null
+    }
+   ],
+   "tables": [
+    {
+     "tab": "Standings",
+     "title": "Eastern Conference",
+     "columns": [
+      "#",
+      "Team",
+      "W-L",
+      "GB",
+      "Strk"
+     ],
+     "rows": [
+      [
+       "1",
+       "76ers",
+       "18-6",
+       "-",
+       "L1"
+      ],
+      [
+       "2",
+       "Heat",
+       "14-7",
+       "2.5",
+       "W4"
+      ],
+      [
+       "3",
+       "Celtics",
+       "15-8",
+       "2.5",
+       "W3"
+      ],
+      [
+       "4",
+       "Hawks",
+       "14-8",
+       "3",
+       "W1"
+      ],
+      [
+       "5",
+       "Pistons",
+       "14-8",
+       "3",
+       "L1"
+      ],
+      [
+       "6",
+       "Knicks",
+       "12-10",
+       "5",
+       "L4"
+      ],
+      [
+       "7",
+       "Magic",
+       "10-10",
+       "6",
+       "W3"
+      ],
+      [
+       "8",
+       "Cavaliers",
+       "10-12",
+       "7",
+       "W1"
+      ],
+      [
+       "9",
+       "Raptors",
+       "8-13",
+       "8.5",
+       "L2"
+      ],
+      [
+       "10",
+       "Bulls",
+       "8-13",
+       "8.5",
+       "L1"
+      ],
+      [
+       "11",
+       "Pacers",
+       "8-14",
+       "9",
+       "W2"
+      ],
+      [
+       "12",
+       "Wizards",
+       "7-15",
+       "10",
+       "L4"
+      ],
+      [
+       "13",
+       "Nets",
+       "6-15",
+       "10.5",
+       "W1"
+      ],
+      [
+       "14",
+       "Hornets",
+       "5-15",
+       "11",
+       "L1"
+      ],
+      [
+       "15",
+       "Bucks",
+       "5-18",
+       "12.5",
+       "W3"
+      ]
+     ],
+     "align": "llrrr",
+     "cuts": [
+      6,
+      10
+     ]
+    },
+    {
+     "tab": "Standings",
+     "title": "Western Conference",
+     "columns": [
+      "#",
+      "Team",
+      "W-L",
+      "GB",
+      "Strk"
+     ],
+     "rows": [
+      [
+       "1",
+       "Spurs",
+       "19-5",
+       "-",
+       "W2"
+      ],
+      [
+       "2",
+       "Rockets",
+       "17-5",
+       "1",
+       "W5"
+      ],
+      [
+       "3",
+       "Lakers",
+       "17-5",
+       "1",
+       "W1"
+      ],
+      [
+       "4",
+       "Timberwolves",
+       "17-6",
+       "1.5",
+       "W3"
+      ],
+      [
+       "5",
+       "Grizzlies",
+       "16-8",
+       "3",
+       "W1"
+      ],
+      [
+       "6",
+       "Trail Blazers",
+       "15-8",
+       "3.5",
+       "L1"
+      ],
+      [
+       "7",
+       "Nuggets",
+       "11-9",
+       "6",
+       "L3"
+      ],
+      [
+       "8",
+       "Mavericks",
+       "12-10",
+       "6",
+       "L3"
+      ],
+      [
+       "9",
+       "Warriors",
+       "11-10",
+       "6.5",
+       "L1"
+      ],
+      [
+       "10",
+       "Thunder",
+       "11-11",
+       "7",
+       "L1"
+      ],
+      [
+       "11",
+       "Suns",
+       "10-11",
+       "7.5",
+       "W1"
+      ],
+      [
+       "12",
+       "Pelicans",
+       "7-16",
+       "11.5",
+       "L1"
+      ],
+      [
+       "13",
+       "Clippers",
+       "5-16",
+       "12.5",
+       "L1"
+      ],
+      [
+       "14",
+       "Jazz",
+       "5-18",
+       "13.5",
+       "L1"
+      ],
+      [
+       "15",
+       "Kings",
+       "2-19",
+       "15.5",
+       "L5"
+      ]
+     ],
+     "align": "llrrr",
+     "cuts": [
+      6,
+      10
+     ]
+    },
+    {
+     "tab": "Leaders",
+     "title": "Points",
+     "columns": [
+      "#",
+      "Player",
+      "Team",
+      "PPG"
+     ],
+     "rows": [
+      [
+       "1",
+       "Luka Doncic",
+       "LAL",
+       "36.3"
+      ],
+      [
+       "2",
+       "Shai Gilgeous-Alexander",
+       "OKC",
+       "32.0"
+      ],
+      [
+       "3",
+       "Victor Wembanyama",
+       "SA",
+       "31.4"
+      ],
+      [
+       "4",
+       "Giannis Antetokounmpo",
+       "MIA",
+       "28.5"
+      ],
+      [
+       "5",
+       "Scottie Barnes",
+       "TOR",
+       "27.5"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Leaders",
+     "title": "Rebounds",
+     "columns": [
+      "#",
+      "Player",
+      "Team",
+      "RPG"
+     ],
+     "rows": [
+      [
+       "1",
+       "Karl-Anthony Towns",
+       "NY",
+       "13.3"
+      ],
+      [
+       "2",
+       "Domantas Sabonis",
+       "SAC",
+       "13.1"
+      ],
+      [
+       "3",
+       "Giannis Antetokounmpo",
+       "MIA",
+       "12.9"
+      ],
+      [
+       "4",
+       "Victor Wembanyama",
+       "SA",
+       "12.2"
+      ],
+      [
+       "5",
+       "Donovan Clingan",
+       "POR",
+       "11.5"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Leaders",
+     "title": "Assists",
+     "columns": [
+      "#",
+      "Player",
+      "Team",
+      "APG"
+     ],
+     "rows": [
+      [
+       "1",
+       "Josh Giddey",
+       "CHI",
+       "9.1"
+      ],
+      [
+       "2",
+       "Davion Mitchell",
+       "MIA",
+       "8.9"
+      ],
+      [
+       "3",
+       "Nikola Jokic",
+       "DEN",
+       "8.9"
+      ],
+      [
+       "4",
+       "Trae Young",
+       "WSH",
+       "8.8"
+      ],
+      [
+       "5",
+       "Cade Cunningham",
+       "DET",
+       "8.3"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Leaders",
+     "title": "Steals",
+     "columns": [
+      "#",
+      "Player",
+      "Team",
+      "SPG"
+     ],
+     "rows": [
+      [
+       "1",
+       "Dyson Daniels",
+       "ATL",
+       "2.8"
+      ],
+      [
+       "2",
+       "Matisse Thybulle",
+       "LAL",
+       "2.2"
+      ],
+      [
+       "3",
+       "Cooper Flagg",
+       "DAL",
+       "2.1"
+      ],
+      [
+       "4",
+       "Paul George",
+       "BOS",
+       "2.0"
+      ],
+      [
+       "5",
+       "Luka Doncic",
+       "LAL",
+       "2.0"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Leaders",
+     "title": "Blocks",
+     "columns": [
+      "#",
+      "Player",
+      "Team",
+      "BPG"
+     ],
+     "rows": [
+      [
+       "1",
+       "Victor Wembanyama",
+       "SA",
+       "3.7"
+      ],
+      [
+       "2",
+       "Donovan Clingan",
+       "POR",
+       "2.3"
+      ],
+      [
+       "3",
+       "Myles Turner",
+       "MIL",
+       "2.3"
+      ],
+      [
+       "4",
+       "Walker Kessler",
+       "LAL",
+       "2.0"
+      ],
+      [
+       "5",
+       "Aday Mara",
+       "OKC",
+       "1.7"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Leaders",
+     "title": "Threes",
+     "columns": [
+      "#",
+      "Player",
+      "Team",
+      "3PM"
+     ],
+     "rows": [
+      [
+       "1",
+       "Luka Doncic",
+       "LAL",
+       "4.7"
+      ],
+      [
+       "2",
+       "Stephen Curry",
+       "GS",
+       "4.3"
+      ],
+      [
+       "3",
+       "Desmond Bane",
+       "ORL",
+       "4.2"
+      ],
+      [
+       "4",
+       "Klay Thompson",
+       "MIA",
+       "3.8"
+      ],
+      [
+       "5",
+       "Lauri Markkanen",
+       "UTAH",
+       "3.6"
+      ]
+     ],
+     "align": "lllr"
+    }
+   ]
+  },
+  {
+   "name": "⚽ Football",
+   "kind": "scores",
+   "items": [
+    {
+     "type": "score",
+     "group": "Premier League",
+     "home": "Chelsea",
+     "away": "Liverpool",
+     "home_score": 3,
+     "away_score": 0,
+     "home_scorers": [
+      "Caicedo 17'",
+      "Emegha 82'",
+      "Estêvão 87'"
+     ],
+     "away_scorers": null,
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Premier League",
+     "home": "AFC Bournemouth",
+     "away": "Hull City",
+     "home_score": 0,
+     "away_score": 2,
+     "home_scorers": null,
+     "away_scorers": [
+      "Gourna-Douath 29'",
+      "Belloumi 67'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Premier League",
+     "home": "Aston Villa",
+     "away": "Crystal Palace",
+     "home_score": 3,
+     "away_score": 3,
+     "home_scorers": [
+      "Alysson 79'",
+      "Madjo 84'",
+      "Mbaye 90'+5'"
+     ],
+     "away_scorers": [
+      "Mateta 13'",
+      "Pino 35'",
+      "Mateta 42'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Premier League",
+     "home": "Leeds United",
+     "away": "Ipswich Town",
+     "home_score": 2,
+     "away_score": 1,
+     "home_scorers": [
+      "Calvert-Lewin 4'",
+      "Calvert-Lewin 90'+1'"
+     ],
+     "away_scorers": [
+      "Florentino 68'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Premier League",
+     "home": "Manchester United",
+     "away": "Coventry City",
+     "home_score": 3,
+     "away_score": 1,
+     "home_scorers": [
+      "Cunha 8'",
+      "Cunha 10'",
+      "Fernandes 30'"
+     ],
+     "away_scorers": [
+      "Rudoni 53' (pen)"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Premier League",
+     "home": "Nottingham Forest",
+     "away": "Brighton & Hove Albion",
+     "home_score": 0,
+     "away_score": 0,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "goalless",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Premier League",
+     "home": "Brentford",
+     "away": "Manchester City",
+     "home_score": 1,
+     "away_score": 1,
+     "home_scorers": [
+      "Thiago 88'"
+     ],
+     "away_scorers": [
+      "Haaland 45' (pen)"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "La Liga",
+     "home": "Racing Santander",
+     "away": "Deportivo",
+     "home_score": 1,
+     "away_score": 2,
+     "home_scorers": [
+      "Canales 26'"
+     ],
+     "away_scorers": [
+      "Quagliata 38'",
+      "Aubameyang 47'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "La Liga",
+     "home": "Rayo Vallecano",
+     "away": "Levante",
+     "home_score": 2,
+     "away_score": 1,
+     "home_scorers": [
+      "Frutos 24'",
+      "García 57'"
+     ],
+     "away_scorers": [
+      "Eyong 79'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "La Liga",
+     "home": "Villarreal",
+     "away": "Real Sociedad",
+     "home_score": 3,
+     "away_score": 1,
+     "home_scorers": [
+      "Romero 57'",
+      "Mikautadze 67'",
+      "Pérez 89'"
+     ],
+     "away_scorers": [
+      "Sucic 78'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "La Liga",
+     "home": "Barcelona",
+     "away": "Celta Vigo",
+     "home_score": 4,
+     "away_score": 1,
+     "home_scorers": [
+      "Gavi 42'",
+      "Gordon 57'",
+      "Raphinha 68'",
+      "Raphinha 81'"
+     ],
+     "away_scorers": [
+      "Swedberg 89'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Serie A",
+     "home": "Monza",
+     "away": "Como",
+     "home_score": 2,
+     "away_score": 0,
+     "home_scorers": [
+      "Varela 29'",
+      "Mangas 56'"
+     ],
+     "away_scorers": null,
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Serie A",
+     "home": "Frosinone",
+     "away": "Internazionale",
+     "home_score": 4,
+     "away_score": 4,
+     "home_scorers": [
+      "Ghedjemis 2'",
+      "Oyono 23'",
+      "Bobcek 30'",
+      "Zerbin 45'+2'"
+     ],
+     "away_scorers": [
+      "Thuram 9'",
+      "Esposito 73'",
+      "Henrique 90'",
+      "Esposito 90'+1'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Serie A",
+     "home": "Napoli",
+     "away": "Lecce",
+     "home_score": 0,
+     "away_score": 1,
+     "home_scorers": null,
+     "away_scorers": [
+      "Geubbels 10'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Bundesliga",
+     "home": "1. FC Union Berlin",
+     "away": "Hamburg SV",
+     "home_score": 1,
+     "away_score": 2,
+     "home_scorers": [
+      "Ilić 20'"
+     ],
+     "away_scorers": [
+      "Vieira 17' (pen)",
+      "Capaldo 90'+2'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Bundesliga",
+     "home": "Bayer Leverkusen",
+     "away": "Borussia Mönchengladbach",
+     "home_score": 3,
+     "away_score": 1,
+     "home_scorers": [
+      "Schick 80' (pen)",
+      "Schick 89'",
+      "Schick 90'+6' (pen)"
+     ],
+     "away_scorers": [
+      "Mohya 4'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Bundesliga",
+     "home": "FC Augsburg",
+     "away": "FC Cologne",
+     "home_score": 2,
+     "away_score": 0,
+     "home_scorers": [
+      "Sosa 75' (og)",
+      "Simpson-Pusey 90'+1' (og)"
+     ],
+     "away_scorers": null,
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Bundesliga",
+     "home": "RB Leipzig",
+     "away": "Mainz",
+     "home_score": 1,
+     "away_score": 3,
+     "home_scorers": [
+      "Reitz 10'"
+     ],
+     "away_scorers": [
+      "Tietz 2'",
+      "Jae-Sung 82'",
+      "Finkgrafe 85' (og)"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Bundesliga",
+     "home": "SC Freiburg",
+     "away": "TSG Hoffenheim",
+     "home_score": 1,
+     "away_score": 1,
+     "home_scorers": [
+      "Grifo 26'"
+     ],
+     "away_scorers": [
+      "Daghim 37'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Bundesliga",
+     "home": "Eintracht Frankfurt",
+     "away": "Werder Bremen",
+     "home_score": 2,
+     "away_score": 1,
+     "home_scorers": [
+      "Friedl 29' (og)",
+      "Chaïbi 64'"
+     ],
+     "away_scorers": [
+      "Schmetgens 20'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Ligue 1",
+     "home": "Lille",
+     "away": "AJ Auxerre",
+     "home_score": 1,
+     "away_score": 1,
+     "home_scorers": [
+      "Ueda 67' (pen)"
+     ],
+     "away_scorers": [
+      "Archer 11'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Ligue 1",
+     "home": "AS Monaco",
+     "away": "Angers",
+     "home_score": 2,
+     "away_score": 1,
+     "home_scorers": [
+      "Abline 25'",
+      "Abline 89'"
+     ],
+     "away_scorers": [
+      "Ouazzani 6'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Ligue 1",
+     "home": "Lens",
+     "away": "Le Havre AC",
+     "home_score": 0,
+     "away_score": 1,
+     "home_scorers": null,
+     "away_scorers": [
+      "Sasso 10'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Ligue 1",
+     "home": "Paris FC",
+     "away": "Le Mans",
+     "home_score": 0,
+     "away_score": 0,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "goalless",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Ligue 1",
+     "home": "Strasbourg",
+     "away": "Lorient",
+     "home_score": 0,
+     "away_score": 2,
+     "home_scorers": null,
+     "away_scorers": [
+      "Koné 49'",
+      "Koné 58'"
+     ],
+     "note": null,
+     "flag": null
+    }
+   ],
+   "tables": [
+    {
+     "tab": "Tables",
+     "title": "Premier League",
+     "columns": [
+      "#",
+      "Team",
+      "P",
+      "GD",
+      "Pts"
+     ],
+     "rows": [
+      [
+       "1",
+       "Arsenal",
+       "13",
+       "+10",
+       "30"
+      ],
+      [
+       "2",
+       "Man City",
+       "14",
+       "+10",
+       "27"
+      ],
+      [
+       "3",
+       "Liverpool",
+       "14",
+       "+6",
+       "25"
+      ],
+      [
+       "4",
+       "Brighton",
+       "14",
+       "+16",
+       "24"
+      ],
+      [
+       "5",
+       "Leeds",
+       "14",
+       "+7",
+       "23"
+      ],
+      [
+       "6",
+       "Brentford",
+       "14",
+       "+13",
+       "22"
+      ],
+      [
+       "7",
+       "Chelsea",
+       "14",
+       "+3",
+       "22"
+      ],
+      [
+       "8",
+       "Bournemouth",
+       "14",
+       "+3",
+       "22"
+      ],
+      [
+       "9",
+       "Hull",
+       "14",
+       "+5",
+       "21"
+      ],
+      [
+       "10",
+       "Spurs",
+       "13",
+       "+3",
+       "19"
+      ],
+      [
+       "11",
+       "Newcastle",
+       "13",
+       "-1",
+       "19"
+      ],
+      [
+       "12",
+       "Aston Villa",
+       "14",
+       "-2",
+       "19"
+      ],
+      [
+       "13",
+       "Everton",
+       "13",
+       "-3",
+       "17"
+      ],
+      [
+       "14",
+       "Coventry",
+       "14",
+       "-11",
+       "15"
+      ],
+      [
+       "15",
+       "Nottm Forest",
+       "14",
+       "-5",
+       "14"
+      ],
+      [
+       "16",
+       "Fulham",
+       "13",
+       "-3",
+       "12"
+      ],
+      [
+       "17",
+       "Ipswich",
+       "14",
+       "-10",
+       "12"
+      ],
+      [
+       "18",
+       "Man Utd",
+       "14",
+       "-12",
+       "11"
+      ],
+      [
+       "19",
+       "Sunderland",
+       "13",
+       "-12",
+       "9"
+      ],
+      [
+       "20",
+       "C Palace",
+       "14",
+       "-17",
+       "8"
+      ]
+     ],
+     "align": "llrrr",
+     "cuts": [
+      4,
+      17
+     ]
+    },
+    {
+     "tab": "Tables",
+     "title": "La Liga",
+     "columns": [
+      "#",
+      "Team",
+      "P",
+      "GD",
+      "Pts"
+     ],
+     "rows": [
+      [
+       "1",
+       "Barcelona",
+       "16",
+       "+44",
+       "45"
+      ],
+      [
+       "2",
+       "Real Madrid",
+       "15",
+       "+25",
+       "36"
+      ],
+      [
+       "3",
+       "Atlético",
+       "15",
+       "+16",
+       "34"
+      ],
+      [
+       "4",
+       "Betis",
+       "14",
+       "+4",
+       "27"
+      ],
+      [
+       "5",
+       "Sevilla",
+       "14",
+       "0",
+       "22"
+      ],
+      [
+       "6",
+       "Real Sociedad",
+       "16",
+       "-8",
+       "22"
+      ],
+      [
+       "7",
+       "Villarreal",
+       "15",
+       "+4",
+       "21"
+      ],
+      [
+       "8",
+       "Alavés",
+       "15",
+       "+1",
+       "20"
+      ],
+      [
+       "9",
+       "Racing",
+       "15",
+       "-11",
+       "20"
+      ],
+      [
+       "10",
+       "Athletic",
+       "13",
+       "+4",
+       "19"
+      ],
+      [
+       "11",
+       "Deportivo",
+       "15",
+       "-4",
+       "18"
+      ],
+      [
+       "12",
+       "Rayo",
+       "14",
+       "-5",
+       "18"
+      ],
+      [
+       "13",
+       "Espanyol",
+       "15",
+       "0",
+       "17"
+      ],
+      [
+       "14",
+       "Osasuna",
+       "14",
+       "-10",
+       "16"
+      ],
+      [
+       "15",
+       "Celta Vigo",
+       "15",
+       "-5",
+       "13"
+      ],
+      [
+       "16",
+       "Valencia",
+       "14",
+       "-11",
+       "13"
+      ],
+      [
+       "17",
+       "Getafe",
+       "14",
+       "-13",
+       "13"
+      ],
+      [
+       "18",
+       "Levante",
+       "15",
+       "-8",
+       "12"
+      ],
+      [
+       "19",
+       "Elche",
+       "14",
+       "-7",
+       "11"
+      ],
+      [
+       "20",
+       "Málaga",
+       "14",
+       "-16",
+       "5"
+      ]
+     ],
+     "align": "llrrr",
+     "cuts": [
+      4,
+      17
+     ]
+    },
+    {
+     "tab": "Tables",
+     "title": "Serie A",
+     "columns": [
+      "#",
+      "Team",
+      "P",
+      "GD",
+      "Pts"
+     ],
+     "rows": [
+      [
+       "1",
+       "Lazio",
+       "13",
+       "+20",
+       "35"
+      ],
+      [
+       "2",
+       "AS Roma",
+       "14",
+       "+28",
+       "33"
+      ],
+      [
+       "3",
+       "Inter Milan",
+       "14",
+       "+19",
+       "33"
+      ],
+      [
+       "4",
+       "Milan",
+       "13",
+       "+15",
+       "30"
+      ],
+      [
+       "5",
+       "Como",
+       "14",
+       "+11",
+       "29"
+      ],
+      [
+       "6",
+       "Frosinone",
+       "14",
+       "+8",
+       "24"
+      ],
+      [
+       "7",
+       "Bologna",
+       "14",
+       "+3",
+       "22"
+      ],
+      [
+       "8",
+       "Juventus",
+       "13",
+       "+4",
+       "21"
+      ],
+      [
+       "9",
+       "Napoli",
+       "14",
+       "+4",
+       "19"
+      ],
+      [
+       "10",
+       "Atalanta",
+       "13",
+       "-2",
+       "18"
+      ],
+      [
+       "11",
+       "Genoa",
+       "13",
+       "-7",
+       "16"
+      ],
+      [
+       "12",
+       "Cagliari",
+       "13",
+       "-8",
+       "16"
+      ],
+      [
+       "13",
+       "Torino",
+       "13",
+       "-4",
+       "14"
+      ],
+      [
+       "14",
+       "Monza",
+       "14",
+       "-7",
+       "13"
+      ],
+      [
+       "15",
+       "Lecce",
+       "14",
+       "-13",
+       "13"
+      ],
+      [
+       "16",
+       "Fiorentina",
+       "13",
+       "-12",
+       "9"
+      ],
+      [
+       "17",
+       "Udinese",
+       "13",
+       "-12",
+       "9"
+      ],
+      [
+       "18",
+       "Sassuolo",
+       "13",
+       "-15",
+       "9"
+      ],
+      [
+       "19",
+       "Parma",
+       "13",
+       "-15",
+       "8"
+      ],
+      [
+       "20",
+       "Venezia",
+       "13",
+       "-17",
+       "7"
+      ]
+     ],
+     "align": "llrrr",
+     "cuts": [
+      4,
+      17
+     ]
+    },
+    {
+     "tab": "Tables",
+     "title": "Bundesliga",
+     "columns": [
+      "#",
+      "Team",
+      "P",
+      "GD",
+      "Pts"
+     ],
+     "rows": [
+      [
+       "1",
+       "Bayern",
+       "12",
+       "+21",
+       "26"
+      ],
+      [
+       "2",
+       "Leverkusen",
+       "12",
+       "+10",
+       "25"
+      ],
+      [
+       "3",
+       "Freiburg",
+       "12",
+       "+11",
+       "24"
+      ],
+      [
+       "4",
+       "Dortmund",
+       "11",
+       "+9",
+       "24"
+      ],
+      [
+       "5",
+       "RB Leipzig",
+       "12",
+       "+16",
+       "22"
+      ],
+      [
+       "6",
+       "Bremen",
+       "12",
+       "+5",
+       "19"
+      ],
+      [
+       "7",
+       "Frankfurt",
+       "12",
+       "-3",
+       "19"
+      ],
+      [
+       "8",
+       "Augsburg",
+       "12",
+       "+8",
+       "18"
+      ],
+      [
+       "9",
+       "Mainz",
+       "12",
+       "0",
+       "16"
+      ],
+      [
+       "10",
+       "Hamburg",
+       "12",
+       "-13",
+       "16"
+      ],
+      [
+       "11",
+       "Stuttgart",
+       "11",
+       "0",
+       "14"
+      ],
+      [
+       "12",
+       "Cologne",
+       "12",
+       "-1",
+       "13"
+      ],
+      [
+       "13",
+       "Paderborn",
+       "12",
+       "-1",
+       "13"
+      ],
+      [
+       "14",
+       "Hoffenheim",
+       "12",
+       "-6",
+       "13"
+      ],
+      [
+       "15",
+       "Elversberg",
+       "11",
+       "-7",
+       "13"
+      ],
+      [
+       "16",
+       "Schalke",
+       "11",
+       "-13",
+       "7"
+      ],
+      [
+       "17",
+       "Union Berlin",
+       "12",
+       "-20",
+       "7"
+      ],
+      [
+       "18",
+       "Gladbach",
+       "12",
+       "-16",
+       "5"
+      ]
+     ],
+     "align": "llrrr",
+     "cuts": [
+      4,
+      15
+     ]
+    },
+    {
+     "tab": "Tables",
+     "title": "Ligue 1",
+     "columns": [
+      "#",
+      "Team",
+      "P",
+      "GD",
+      "Pts"
+     ],
+     "rows": [
+      [
+       "1",
+       "PSG",
+       "13",
+       "+17",
+       "32"
+      ],
+      [
+       "2",
+       "Paris FC",
+       "13",
+       "+10",
+       "24"
+      ],
+      [
+       "3",
+       "Monaco",
+       "13",
+       "+5",
+       "23"
+      ],
+      [
+       "4",
+       "Lille",
+       "13",
+       "+5",
+       "22"
+      ],
+      [
+       "5",
+       "Marseille",
+       "12",
+       "+9",
+       "21"
+      ],
+      [
+       "6",
+       "Brest",
+       "12",
+       "+8",
+       "21"
+      ],
+      [
+       "7",
+       "Nice",
+       "12",
+       "+5",
+       "20"
+      ],
+      [
+       "8",
+       "Lyon",
+       "12",
+       "+5",
+       "20"
+      ],
+      [
+       "9",
+       "Lorient",
+       "13",
+       "+1",
+       "19"
+      ],
+      [
+       "10",
+       "Lens",
+       "13",
+       "+4",
+       "17"
+      ],
+      [
+       "11",
+       "Toulouse",
+       "13",
+       "0",
+       "17"
+      ],
+      [
+       "12",
+       "Rennes",
+       "12",
+       "-1",
+       "17"
+      ],
+      [
+       "13",
+       "Le Mans",
+       "13",
+       "-5",
+       "15"
+      ],
+      [
+       "14",
+       "Strasbourg",
+       "13",
+       "-5",
+       "13"
+      ],
+      [
+       "15",
+       "Auxerre",
+       "13",
+       "-13",
+       "12"
+      ],
+      [
+       "16",
+       "Troyes",
+       "12",
+       "-11",
+       "11"
+      ],
+      [
+       "17",
+       "Angers",
+       "13",
+       "-18",
+       "8"
+      ],
+      [
+       "18",
+       "Le Havre AC",
+       "13",
+       "-16",
+       "5"
+      ]
+     ],
+     "align": "llrrr",
+     "cuts": [
+      4,
+      15
+     ]
+    },
+    {
+     "tab": "Top players",
+     "title": "Premier League · Top scorers",
+     "columns": [
+      "#",
+      "Player",
+      "Club",
+      "G"
+     ],
+     "rows": [
+      [
+       "1",
+       "Erling Haaland",
+       "Manchester City",
+       "11"
+      ],
+      [
+       "2",
+       "Alexander Isak",
+       "Liverpool",
+       "7"
+      ],
+      [
+       "3",
+       "Harvey Barnes",
+       "Newcastle United",
+       "6"
+      ],
+      [
+       "4",
+       "Oliver McBurnie",
+       "Hull City",
+       "6"
+      ],
+      [
+       "5",
+       "Evanilson",
+       "AFC Bournemouth",
+       "6"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Top players",
+     "title": "Premier League · Assists",
+     "columns": [
+      "#",
+      "Player",
+      "Club",
+      "A"
+     ],
+     "rows": [
+      [
+       "1",
+       "Evanilson",
+       "AFC Bournemouth",
+       "5"
+      ],
+      [
+       "2",
+       "Florian Wirtz",
+       "Liverpool",
+       "5"
+      ],
+      [
+       "3",
+       "Declan Rice",
+       "Arsenal",
+       "5"
+      ],
+      [
+       "4",
+       "Pascal Gross",
+       "Brighton & Hove Albion",
+       "4"
+      ],
+      [
+       "5",
+       "John McGinn",
+       "Aston Villa",
+       "4"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Top players",
+     "title": "La Liga · Top scorers",
+     "columns": [
+      "#",
+      "Player",
+      "Club",
+      "G"
+     ],
+     "rows": [
+      [
+       "1",
+       "Raphinha",
+       "Barcelona",
+       "19"
+      ],
+      [
+       "2",
+       "Kylian Mbappé",
+       "Real Madrid",
+       "14"
+      ],
+      [
+       "3",
+       "Lamine Yamal",
+       "Barcelona",
+       "12"
+      ],
+      [
+       "4",
+       "Yassir Zabiri",
+       "Racing Santander",
+       "12"
+      ],
+      [
+       "5",
+       "Ante Budimir",
+       "Osasuna",
+       "9"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Top players",
+     "title": "La Liga · Assists",
+     "columns": [
+      "#",
+      "Player",
+      "Club",
+      "A"
+     ],
+     "rows": [
+      [
+       "1",
+       "Lamine Yamal",
+       "Barcelona",
+       "11"
+      ],
+      [
+       "2",
+       "Javi Hernandez",
+       "Espanyol",
+       "7"
+      ],
+      [
+       "3",
+       "Arda Güler",
+       "Real Madrid",
+       "6"
+      ],
+      [
+       "4",
+       "Mariano Díaz",
+       "Alavés",
+       "5"
+      ],
+      [
+       "5",
+       "Anthony Gordon",
+       "Barcelona",
+       "5"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Top players",
+     "title": "Serie A · Top scorers",
+     "columns": [
+      "#",
+      "Player",
+      "Club",
+      "G"
+     ],
+     "rows": [
+      [
+       "1",
+       "Donyell Malen",
+       "AS Roma",
+       "13"
+      ],
+      [
+       "2",
+       "Gustavo Varela",
+       "Monza",
+       "11"
+      ],
+      [
+       "3",
+       "Nikola Krstovic",
+       "Atalanta",
+       "8"
+      ],
+      [
+       "4",
+       "Marcus Thuram",
+       "Internazionale",
+       "8"
+      ],
+      [
+       "5",
+       "Antonio Raimondo",
+       "Frosinone",
+       "8"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Top players",
+     "title": "Serie A · Assists",
+     "columns": [
+      "#",
+      "Player",
+      "Club",
+      "A"
+     ],
+     "rows": [
+      [
+       "1",
+       "Mattia Zaccagni",
+       "Lazio",
+       "7"
+      ],
+      [
+       "2",
+       "Nicola Zalewski",
+       "Atalanta",
+       "7"
+      ],
+      [
+       "3",
+       "Adrien Rabiot",
+       "AC Milan",
+       "6"
+      ],
+      [
+       "4",
+       "Wesley",
+       "AS Roma",
+       "5"
+      ],
+      [
+       "5",
+       "Juan Miranda",
+       "Bologna",
+       "5"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Top players",
+     "title": "Bundesliga · Top scorers",
+     "columns": [
+      "#",
+      "Player",
+      "Club",
+      "G"
+     ],
+     "rows": [
+      [
+       "1",
+       "Niclas Füllkrug",
+       "Werder Bremen",
+       "11"
+      ],
+      [
+       "2",
+       "Patrik Schick",
+       "Bayer Leverkusen",
+       "10"
+      ],
+      [
+       "3",
+       "Michael Olise",
+       "Bayern Munich",
+       "7"
+      ],
+      [
+       "4",
+       "Phillip Tietz",
+       "Mainz",
+       "7"
+      ],
+      [
+       "5",
+       "Younes Ebnoutalib",
+       "Eintracht Frankfurt",
+       "7"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Top players",
+     "title": "Bundesliga · Assists",
+     "columns": [
+      "#",
+      "Player",
+      "Club",
+      "A"
+     ],
+     "rows": [
+      [
+       "1",
+       "Harry Kane",
+       "Bayern Munich",
+       "8"
+      ],
+      [
+       "2",
+       "Antonio Nusa",
+       "RB Leipzig",
+       "7"
+      ],
+      [
+       "3",
+       "Fabian Rieder",
+       "FC Augsburg",
+       "6"
+      ],
+      [
+       "4",
+       "Marco Grüll",
+       "Werder Bremen",
+       "6"
+      ],
+      [
+       "5",
+       "Brajan Gruda",
+       "RB Leipzig",
+       "5"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Top players",
+     "title": "Ligue 1 · Top scorers",
+     "columns": [
+      "#",
+      "Player",
+      "Club",
+      "G"
+     ],
+     "rows": [
+      [
+       "1",
+       "Amine Gouiri",
+       "Marseille",
+       "9"
+      ],
+      [
+       "2",
+       "Lassine Sinayoko",
+       "Paris FC",
+       "9"
+      ],
+      [
+       "3",
+       "Elye Wahi",
+       "Nice",
+       "9"
+      ],
+      [
+       "4",
+       "Esteban Lepaul",
+       "Stade Rennais",
+       "9"
+      ],
+      [
+       "5",
+       "Ferran Torres",
+       "Paris Saint-Germain",
+       "6"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Top players",
+     "title": "Ligue 1 · Assists",
+     "columns": [
+      "#",
+      "Player",
+      "Club",
+      "A"
+     ],
+     "rows": [
+      [
+       "1",
+       "Florian Thauvin",
+       "Lens",
+       "8"
+      ],
+      [
+       "2",
+       "Cristian Cásseres Jr.",
+       "Toulouse",
+       "6"
+      ],
+      [
+       "3",
+       "Lassine Sinayoko",
+       "Paris FC",
+       "5"
+      ],
+      [
+       "4",
+       "Amine Gouiri",
+       "Marseille",
+       "4"
+      ],
+      [
+       "5",
+       "Jonathan Clauss",
+       "Nice",
+       "4"
+      ]
+     ],
+     "align": "lllr"
+    }
+   ]
+  }
+ ]
+}

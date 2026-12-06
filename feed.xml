@@ -5,6 +5,13 @@
   <description>Daily briefing</description>
   <language>en</language>
   <item>
+    <title>News is late today: Claude&#x27;s usage limit ran out (it resets at 15:00), so this edition carries only results, markets and the calendar. The full briefing follows at about 15:10</title>
+    <link>https://kazimeirzodnowiciel.github.io/briefings/2026-12-06.html</link>
+    <guid>https://kazimeirzodnowiciel.github.io/briefings/2026-12-06.html</guid>
+    <pubDate>Sun, 06 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Good morning — Sunday, 6 December 2026.</description>
+  </item>
+  <item>
     <title>Russian ballistic missiles hit Kyiv again on Friday evening, killing at least two people and wounding at least 11</title>
     <link>https://kazimeirzodnowiciel.github.io/briefings/2026-12-05.html</link>
     <guid>https://kazimeirzodnowiciel.github.io/briefings/2026-12-05.html</guid>
@@ -206,12 +213,5 @@
     <guid>https://kazimeirzodnowiciel.github.io/briefings/2026-11-06.html</guid>
     <pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
     <description>Good morning — Friday, 6 November 2026.</description>
-  </item>
-  <item>
-    <title>Trump concedes the Iran war cost Republicans the midterms, hours after Vance called it &quot;the reason we lost&quot;</title>
-    <link>https://kazimeirzodnowiciel.github.io/briefings/2026-11-05.html</link>
-    <guid>https://kazimeirzodnowiciel.github.io/briefings/2026-11-05.html</guid>
-    <pubDate>Thu, 05 Nov 2026 08:00:00 +0000</pubDate>
-    <description>Good morning — Thursday, 5 November 2026.</description>
   </item>
 </channel></rss>
