@@ -366,9 +366,37 @@ def scorer_gaps(lines):
     return gaps
 
 
+_FEEDS = {}
+_FEEDS_LOCK = __import__("threading").Lock()
+
+
+def feed_lists(recent, run):
+    """Every section's feed headlines, fetched once per run however many writers ask."""
+    with _FEEDS_LOCK:
+        if "found" not in _FEEDS:
+            import feeds
+            t0 = time.time()
+            try:
+                _FEEDS["found"], _FEEDS["failed"] = feeds.collect(skip_links=list(recent or {}))
+            except Exception as exc:
+                _FEEDS["found"], _FEEDS["failed"] = {}, [f"all feeds ({type(exc).__name__})"]
+            run.log(f"feeds: {sum(map(len, _FEEDS['found'].values()))} items for {len(_FEEDS['found'])} sections "
+                    f"in {time.time() - t0:.1f}s" + (f"; no answer from {', '.join(_FEEDS['failed'])}" if _FEEDS["failed"] else ""))
+        return _FEEDS["found"], _FEEDS["failed"]
+
+
 def write_group(key, names, base, blocks, run, recent=None):
     sections = "\n\n".join(blocks[n] for n in names if n in blocks)
     matches = []
+    import feeds
+    mine = [n for n in names if n in feeds.FEEDS]
+    if mine:
+        # the feeds named in WHERE TO LOOK, read by code: the writer no longer spends its first turns on them
+        found, failed = feed_lists(recent, run)
+        if found:
+            domains = {u.split("/")[2] for n in mine for u in feeds.FEEDS[n]}
+            sections += ("\n\n<feeds>\n" + feeds.block({n: found.get(n, []) for n in mine},
+                                                       [f for f in failed if f.split(" ")[0] in domains]) + "\n</feeds>")
     if "⚽ Football" in names:
         # scorers come from code (ESPN match data), not from whatever a search finds
         try:

@@ -26,6 +26,8 @@ Every task runs `pythonw task.py <script>`: no console windows. Output goes to `
 | `prompts/` | `common.md` (shared rules, context, previous edition), `sections.md` (one block per section), `researcher.md` (per-writer wrapper), `editor.md` (greeting, TL;DR, What changed, Following). Hermes's editorial rules, word for word |
 | `run_daily.py` | Orchestrator. `--dry-run` writes and renders without publishing; `--force` reruns a published day |
 | `briefing_context.py` | Workout (Hevy), market tape (Yahoo, CoinGecko), Dalamud version, standing preferences |
+| `feeds.py` | Reads every section's RSS/Atom feeds in parallel before the writers start; each writer gets its sections' fresh items as `<feeds>` (links that ran this week removed). Keep `FEEDS` in step with WHERE TO LOOK in `prompts/sections.md` |
+| `football_data.py`, `nba_data.py`, `agenda_data.py` | Code-fed facts: results and scorers (ESPN + ekstraklasa.org), the NBA slate, Coming up's sport dates and Tonight's fixtures |
 | `render_briefing.py` | Markdown → dated page, index, archive, RSS, `feed.json`, `editions/<date>.json`, OG card |
 | `feed_validate.py` | The `feed.json` contract the Android app depends on. A failure blocks the publish |
 | `publish.py` | One commit via the GitHub API, **only the generated files**, never force. Waits until Pages serves it |
