@@ -1004,6 +1004,28 @@ def drop_cards(mapping):
     return {k: v for k, v in mapping.items() if v not in cards}
 
 
+# "av_strona-150x150.png": a WordPress thumbnail or avatar, too small to be a story photo
+TINY_IMG = re.compile(r"[-_](\d{2,3})x(\d{2,3})\.(?:jpe?g|png|webp)", re.I)
+
+
+def drop_shared(images, covers):
+    """Drop a picture that stands for more than one story: a site's default banner (one WoW
+    banner ran under 14 stories), a page-chrome graphic, an author avatar. The caches behind
+    both maps cover every story rendered so far, so "more than one story" means across days."""
+    stories = {}
+    for mapping in (images, covers):
+        for url, img in mapping.items():
+            if img:
+                stories.setdefault(img, set()).add(url.split("#")[0].rstrip("/"))
+    shared = {img for img, urls in stories.items() if len(urls) > 1}
+    tiny = {img for img in stories if (m := TINY_IMG.search(img)) and max(int(m.group(1)), int(m.group(2))) < 300}
+    bad = shared | tiny
+    if bad:
+        print(f"dropped {len(shared)} shared and {len(tiny)} thumbnail-size image(s)")
+    keep = lambda mapping: {k: v for k, v in mapping.items() if v not in bad}
+    return keep(images), keep(covers)
+
+
 def _story_item(body, covers, bodies=None, images=None):
     text, url = split_trailing_url(body)
     paywall = "(paywall)" in text.lower()
@@ -1066,7 +1088,10 @@ def _split_scorers(note, sa, sb):
     """"Wirtz 60', 71'; Bozeník 56'; late equaliser" -> (["Wirtz 60', 71'"], ["Bozeník 56'"], "late equaliser").
 
     Football lines list the home side's goals, then the away side's, separated by "; ".
-    A side that did not score has no segment. Anything left over is the note."""
+    A side that did not score has no segment. Anything left over is the note, and so is anything
+    after a second dash: "Mateta 42' — Villa came back from 3-0 down" is a scorer, then the note."""
+    split = re.split(r"\s+[—–]\s+", note, maxsplit=1)
+    note, extra = split[0], (split[1].strip() if len(split) > 1 else "")
     parts = []
     for p in (p.strip() for p in note.split(";")):
         p = re.sub(r"^(?:none|no goals)\.\s+", "", p, flags=re.I)
@@ -1087,8 +1112,8 @@ def _split_scorers(note, sa, sb):
     if sb and parts and goals(parts[0]):
         away = [g.strip() for g in parts.pop(0).split(",") if g.strip()]
     if not home and not away:
-        return [], [], note
-    return _merge_minutes(home), _merge_minutes(away), "; ".join(parts)
+        return [], [], " — ".join(p for p in (note, extra) if p)
+    return _merge_minutes(home), _merge_minutes(away), "; ".join(parts + ([extra] if extra else []))
 
 
 def _merge_minutes(goals):
@@ -1231,6 +1256,7 @@ def main():
     bodies = gather_bodies(urls, limit=120)
     images = drop_cards(gather_images(urls, limit=120))
     covers = drop_cards(covers)
+    images, covers = drop_shared(images, covers)
     weather = fetch_weather()
     page, meta = render(markdown, now, covers=covers, weather=weather)
 
