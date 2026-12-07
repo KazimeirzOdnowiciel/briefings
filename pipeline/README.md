@@ -29,7 +29,7 @@ Every task runs `pythonw task.py <script>`: no console windows. Output goes to `
 | `render_briefing.py` | Markdown → dated page, index, archive, RSS, `feed.json`, `editions/<date>.json`, OG card |
 | `feed_validate.py` | The `feed.json` contract the Android app depends on. A failure blocks the publish |
 | `publish.py` | One commit via the GitHub API, **only the generated files**, never force. Waits until Pages serves it |
-| `tg.py` | Telegram through `D:\Deepseek\tools\telegram-send.py` with the token from the briefing home |
+| `tg.py` | Telegram through the Bot API; token and chat id from the briefing home (`.telegram_token`, `.telegram_chat`) |
 | `release_app.py` | Publishes the signed Android APK as an `app-v<version>` GitHub release (see `../android/README.md`) |
 | `run_weekly.py`, `workout_send.py`, `canary.py`, `send_push.py` | As in the schedule |
 
@@ -37,7 +37,7 @@ Every task runs `pythonw task.py <script>`: no console windows. Output goes to `
 
 `site/` (working copy of the generated files plus `_og` caches), `editions_md/` (each day's markdown, the
 continuity source), `logs/`, `cache/`, `venv/` (pywebpush), `state.json`, and the secrets
-`.github_token`, `.telegram_token`, `push_vapid_private.pem` and the Android signing key
+`.github_token`, `.telegram_token`, `.telegram_chat`, `push_vapid_private.pem` and the Android signing key
 (`briefing-release.jks` + `.briefing_keystore_pass`). Copied from Hermes on 2026-11-17. The Hermes
 folder was left untouched.
 

@@ -41,9 +41,9 @@ OWNER, REPO, BRANCH = "KazimeirzOdnowiciel", "briefings", "main"
 SITE_URL = f"https://{OWNER.lower()}.github.io/{REPO}/"
 APP_URL = SITE_URL + "app/"
 
-# Telegram delivery goes through the user's own sender script (bot token lives with it).
-TELEGRAM_SENDER = r"D:\Deepseek\tools\telegram-send.py"
-
 # The writer model for the morning run. Any `claude --model` value works.
 MODEL = os.environ.get("BRIEFING_MODEL", "sonnet")
+# Writers' effort. Sonnet 5.5 at the default effort doubled the searches and the cost (2026-12-02),
+# which ran out the weekly plan limit on Sundays. Empty string = the CLI default.
+EFFORT = os.environ.get("BRIEFING_EFFORT", "medium")
 CLAUDE = os.environ.get("BRIEFING_CLAUDE") or os.path.join(os.path.expanduser("~"), ".local", "bin", "claude.exe")

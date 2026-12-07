@@ -322,13 +322,34 @@ def _cover_cache():
         return {}
 
 
-def _fetch_cover(url):
+_PAGES, _PAGES_LOCK = {}, __import__("threading").Lock()
+
+
+def fetch_page(url, timeout=10):
+    """A story page as (html, final url), or None. Covers, bodies and images all read the same
+    page, so it is fetched once per run instead of three times. (phys.org and medicalxpress refuse
+    Python's client and Windows curl alike, by TLS fingerprint; the Science prompt steers away
+    from them instead.)"""
+    with _PAGES_LOCK:
+        if url in _PAGES:
+            return _PAGES[url]
+    got = None
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; daily-briefing)"})
-        with urllib.request.urlopen(req, timeout=8) as r:
-            head = r.read(120000).decode("utf-8", "replace")
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            got = (r.read(1500000).decode("utf-8", "replace"), r.geturl())
     except Exception:
+        pass
+    with _PAGES_LOCK:
+        _PAGES[url] = got
+    return got
+
+
+def _fetch_cover(url):
+    got = fetch_page(url)
+    if not got:
         return None
+    head = got[0][:120000]
     m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', head, re.I)
     if not m:
         m = re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']', head, re.I)
@@ -780,13 +801,10 @@ def scrub_body(text):
 
 def _fetch_body(url):
     """First few paragraphs of the article, for the app's reader view."""
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; daily-briefing)"})
-        with urllib.request.urlopen(req, timeout=10) as r:
-            page = r.read(1500000).decode("utf-8", "replace")
-    except Exception:
+    got = fetch_page(url)
+    if not got:
         return None
-    page = SCRIPT_RE.sub(" ", page)
+    page = SCRIPT_RE.sub(" ", got[0])
     # prefer an article element, since nav junk lives outside it on most sites; but pages
     # can carry an empty <article> or a "related" one, so take whichever scope reads longest
     scopes = [a for a in ARTICLE_RE.findall(page)] + [page]
@@ -878,10 +896,9 @@ def gather_images(urls, limit=40):
     todo = [u for u in urls[:limit] if u and u not in cache]
     if todo:
         def fetch(u):
+            got = fetch_page(u)
             try:
-                req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; daily-briefing)"})
-                with urllib.request.urlopen(req, timeout=10) as r:
-                    return _content_image(r.read(1500000).decode("utf-8", "replace"), base=r.geturl())
+                return _content_image(got[0], base=got[1]) if got else None
             except Exception:
                 return None
         got = 0

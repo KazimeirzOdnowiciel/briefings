@@ -13,6 +13,8 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 UA = {"User-Agent": "Mozilla/5.0 (compatible; daily-briefing)"}
+# Jolpica answers 403 to anything that claims to be a browser (since 2026-12-06).
+API_UA = {"User-Agent": "daily-briefing/1.0"}
 ESPN = "https://site.api.espn.com/apis"
 JOLPICA = "https://api.jolpi.ca/ergast/f1/current"
 LEAGUES = [("eng.1", "Premier League"), ("esp.1", "La Liga"), ("ita.1", "Serie A"),
@@ -23,7 +25,7 @@ NBA_LEADERS = [("pointsPerGame", "Points", "PPG"), ("reboundsPerGame", "Rebounds
 
 
 def _get(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20) as r:
+    with urllib.request.urlopen(urllib.request.Request(url, headers=API_UA if "jolpi.ca" in url else UA), timeout=20) as r:
         return json.load(r)
 
 

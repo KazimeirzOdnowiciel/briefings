@@ -265,6 +265,8 @@ def retry_at(limit, now):
 def claude(prompt, run, label, tools=True, timeout=30 * 60):
     cmd = [config.CLAUDE, "-p", "--model", config.MODEL]
     cmd += ["--tools", "WebSearch", "WebFetch", "--allowedTools", "WebSearch", "WebFetch"] if tools else ["--tools", ""]
+    if tools and config.EFFORT:
+        cmd += ["--effort", config.EFFORT]
     cmd += ["--no-session-persistence", "--strict-mcp-config", "--setting-sources", "project", "--output-format", "json"]
     t0 = time.time()
     res = subprocess.run(cmd, input=prompt, capture_output=True, text=True, encoding="utf-8",
@@ -276,8 +278,10 @@ def claude(prompt, run, label, tools=True, timeout=30 * 60):
         if LIMIT_RE.search(said):
             raise UsageLimit(said[:300])
         raise RuntimeError(f"{label}: claude exited {res.returncode}: {said[:300]}")
+    models = ",".join(m.replace("claude-", "") for m in (out.get("modelUsage") or {}) if "haiku" not in m)
     run.log(f"{label}: {out.get('num_turns')} turns, {time.time() - t0:.0f}s, "
-            f"${out.get('total_cost_usd') or 0:.2f}, error={out.get('is_error')}")
+            f"${out.get('total_cost_usd') or 0:.2f}, error={out.get('is_error')}"
+            + (f", {models}" if models else ""))
     if out.get("is_error"):
         said = str(out.get("result"))
         if LIMIT_RE.search(said):
