@@ -1006,6 +1006,8 @@ def drop_cards(mapping):
 
 # "av_strona-150x150.png": a WordPress thumbnail or avatar, too small to be a story photo
 TINY_IMG = re.compile(r"[-_](\d{2,3})x(\d{2,3})\.(?:jpe?g|png|webp)", re.I)
+# "thumb_gaia_logo.png", ".../logos/site.png": an organisation's logo standing in for a photo
+LOGO_IMG = re.compile(r"\blogos?\b", re.I)
 
 
 def drop_shared(images, covers):
@@ -1019,9 +1021,10 @@ def drop_shared(images, covers):
                 stories.setdefault(img, set()).add(url.split("#")[0].rstrip("/"))
     shared = {img for img, urls in stories.items() if len(urls) > 1}
     tiny = {img for img in stories if (m := TINY_IMG.search(img)) and max(int(m.group(1)), int(m.group(2))) < 300}
-    bad = shared | tiny
+    logos = {img for img in stories if LOGO_IMG.search(img.split("?")[0].replace("_", " "))}
+    bad = shared | tiny | logos
     if bad:
-        print(f"dropped {len(shared)} shared and {len(tiny)} thumbnail-size image(s)")
+        print(f"dropped {len(shared)} shared, {len(tiny)} thumbnail-size and {len(logos)} logo image(s)")
     keep = lambda mapping: {k: v for k, v in mapping.items() if v not in bad}
     return keep(images), keep(covers)
 
