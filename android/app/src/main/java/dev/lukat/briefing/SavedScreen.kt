@@ -61,7 +61,7 @@ fun SavedScreen(onClose: () -> Unit, onOpen: (Item) -> Unit) {
                 fontSize = 10.5.sp,
                 fontWeight = FontWeight.SemiBold,
                 letterSpacing = 1.sp,
-                fontFamily = FontFamily.SansSerif
+                fontFamily = Sans
             )
         }
         Text(
@@ -79,7 +79,7 @@ fun SavedScreen(onClose: () -> Unit, onOpen: (Item) -> Unit) {
             color = Dim,
             fontSize = 12.5.sp,
             lineHeight = 18.sp,
-            fontFamily = FontFamily.SansSerif,
+            fontFamily = Sans,
             modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 4.dp)
         )
 
@@ -95,7 +95,7 @@ fun SavedScreen(onClose: () -> Unit, onOpen: (Item) -> Unit) {
                     color = Dim,
                     fontSize = 14.sp,
                     lineHeight = 21.sp,
-                    fontFamily = FontFamily.SansSerif,
+                    fontFamily = Sans,
                     textAlign = TextAlign.Center
                 )
             }
@@ -105,9 +105,9 @@ fun SavedScreen(onClose: () -> Unit, onOpen: (Item) -> Unit) {
                     .fillMaxWidth()
                     .padding(start = 20.dp, end = 20.dp, top = 18.dp, bottom = 22.dp)
                     .weight(1f)
-                    .clip(RoundedCornerShape(18.dp))
+                    .clip(RoundedCornerShape(6.dp))
                     .background(Panel)
-                    .border(1.dp, Line, RoundedCornerShape(18.dp)),
+                    .border(1.dp, Line, RoundedCornerShape(6.dp)),
                 contentPadding = PaddingValues(vertical = 2.dp)
             ) {
                 itemsIndexed(items, key = { index, saved -> saved.url.ifBlank { "saved-$index" } }) { index, saved ->
@@ -123,7 +123,7 @@ fun SavedScreen(onClose: () -> Unit, onOpen: (Item) -> Unit) {
                                 "${saved.edition} · ${saved.source ?: saved.section}",
                                 color = Dim,
                                 fontSize = 12.sp,
-                                fontFamily = FontFamily.SansSerif
+                                fontFamily = Sans
                             )
                             Spacer(Modifier.height(4.dp))
                             Text(
@@ -141,7 +141,7 @@ fun SavedScreen(onClose: () -> Unit, onOpen: (Item) -> Unit) {
                                     color = Body,
                                     fontSize = 13.sp,
                                     lineHeight = 18.sp,
-                                    fontFamily = FontFamily.SansSerif,
+                                    fontFamily = Sans,
                                     maxLines = 2
                                 )
                             }
@@ -180,7 +180,7 @@ private fun SavedChip(label: String, onClick: () -> Unit) {
         fontSize = 10.5.sp,
         fontWeight = FontWeight.SemiBold,
         letterSpacing = 0.8.sp,
-        fontFamily = FontFamily.SansSerif,
+        fontFamily = Sans,
         modifier = Modifier
             .clip(RoundedCornerShape(999.dp))
             .background(Panel2)

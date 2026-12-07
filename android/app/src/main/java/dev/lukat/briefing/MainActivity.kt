@@ -87,7 +87,7 @@ class MainActivity : ComponentActivity() {
             )
         }
         Palette.light = getSharedPreferences("briefing", MODE_PRIVATE).getBoolean("light_theme", false)
-        setContent { MaterialTheme(colorScheme = briefingColors()) { BriefingScreen() } }
+        setContent { MaterialTheme(colorScheme = briefingColors(), typography = briefingTypography()) { BriefingScreen() } }
     }
 
     override fun onNewIntent(intent: Intent) {
@@ -379,12 +379,12 @@ private fun LoadingGrid() {
     val block = Panel.copy(alpha = alpha)
     Column(Modifier.fillMaxSize().padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Row { SunriseMark(30.dp) }
-        Spacer(Modifier.fillMaxWidth().height(250.dp).clip(RoundedCornerShape(22.dp)).background(block))
-        Spacer(Modifier.fillMaxWidth().height(120.dp).clip(RoundedCornerShape(22.dp)).background(block))
+        Spacer(Modifier.fillMaxWidth().height(250.dp).clip(RoundedCornerShape(6.dp)).background(block))
+        Spacer(Modifier.fillMaxWidth().height(120.dp).clip(RoundedCornerShape(6.dp)).background(block))
         repeat(2) {
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                Spacer(Modifier.weight(1f).height(190.dp).clip(RoundedCornerShape(22.dp)).background(block))
-                Spacer(Modifier.weight(1f).height(190.dp).clip(RoundedCornerShape(22.dp)).background(block))
+                Spacer(Modifier.weight(1f).height(190.dp).clip(RoundedCornerShape(6.dp)).background(block))
+                Spacer(Modifier.weight(1f).height(190.dp).clip(RoundedCornerShape(6.dp)).background(block))
             }
         }
     }
@@ -397,7 +397,7 @@ private fun LoadingGrid() {
 @OptIn(ExperimentalSharedTransitionApi::class)
 @Composable
 internal fun StoryImage(url: String, storyUrl: String?, thumb: Boolean) {
-    val shape = if (thumb) RoundedCornerShape(12.dp) else RoundedCornerShape(18.dp)
+    val shape = if (thumb) RoundedCornerShape(4.dp) else RoundedCornerShape(6.dp)
     val base = if (thumb) Modifier.size(76.dp) else Modifier.fillMaxWidth().height(220.dp)
     val mod = base.clip(shape).background(Line)
     val shared = LocalSharedScope.current

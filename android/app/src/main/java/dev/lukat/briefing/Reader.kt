@@ -163,7 +163,7 @@ internal fun Reader(
                     }
                     item.matters?.takeIf { it.isNotBlank() }?.let { matters ->
                         Spacer(Modifier.height(18.dp))
-                        Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).clip(RoundedCornerShape(16.dp)).background(Panel2)) {
+                        Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).clip(RoundedCornerShape(6.dp)).background(Panel2)) {
                             Box(Modifier.width(4.dp).fillMaxHeight().background(hue))
                             Column(Modifier.padding(horizontal = 14.dp, vertical = 12.dp)) {
                                 Text("WHY IT MATTERS", color = hue, fontSize = 10.5.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.1.sp)
@@ -234,7 +234,7 @@ private fun ReaderNeighbour(
 ) {
     Column(
         modifier = modifier
-            .clip(RoundedCornerShape(16.dp))
+            .clip(RoundedCornerShape(6.dp))
             .background(Panel)
             .clickable { onClick() }
             .padding(horizontal = 14.dp, vertical = 12.dp)

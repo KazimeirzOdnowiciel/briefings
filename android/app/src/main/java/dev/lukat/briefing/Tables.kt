@@ -43,16 +43,17 @@ internal fun tabsOf(section: Section, first: String): List<String> =
 /** Pill tabs under the category strip, in the section's colour. */
 @Composable
 internal fun SectionTabs(tabs: List<String>, selected: Int, hue: Color, onSelect: (Int) -> Unit) {
-    LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+    LazyRow(contentPadding = PaddingValues(horizontal = 18.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
         itemsIndexed(tabs) { i, t ->
             val on = i == selected
             Text(
-                t, color = if (on) Ink else Dim, fontSize = 13.sp, fontWeight = if (on) FontWeight.Bold else FontWeight.Medium,
+                t, color = if (on) Bg else Body, fontSize = 13.sp, fontWeight = if (on) FontWeight.Bold else FontWeight.Medium,
                 modifier = Modifier
-                    .clip(RoundedCornerShape(10.dp))
-                    .background(if (on) hue.copy(alpha = 0.16f) else Color.Transparent)
+                    .clip(RoundedCornerShape(4.dp))
+                    .background(if (on) Ink else Color.Transparent)
+                    .border(1.dp, if (on) Ink else Line, RoundedCornerShape(4.dp))
                     .clickable { onSelect(i) }
-                    .padding(horizontal = 12.dp, vertical = 7.dp)
+                    .padding(horizontal = 12.dp, vertical = 6.dp)
             )
         }
     }
@@ -73,7 +74,7 @@ internal fun TablesBoard(tables: List<StatTable>, hue: Color) {
 
 @Composable
 private fun StatTableCard(table: StatTable, hue: Color) {
-    val shape = RoundedCornerShape(20.dp)
+    val shape = RoundedCornerShape(6.dp)
     Column(
         Modifier
             .fillMaxWidth()

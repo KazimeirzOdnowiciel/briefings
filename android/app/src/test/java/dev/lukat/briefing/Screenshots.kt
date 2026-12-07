@@ -36,7 +36,7 @@ class Screenshots {
     private fun shoot(name: String, light: Boolean, content: @Composable () -> Unit) {
         Palette.light = light
         compose.setContent {
-            MaterialTheme(colorScheme = if (light) lightColorScheme(background = Bg, surface = Panel) else darkColorScheme(background = Bg, surface = Panel)) {
+            MaterialTheme(colorScheme = if (light) lightColorScheme(background = Bg, surface = Panel) else darkColorScheme(background = Bg, surface = Panel), typography = briefingTypography()) {
                 Box(Modifier.fillMaxSize().background(Bg)) { content() }
             }
         }
@@ -58,7 +58,7 @@ class Screenshots {
         read = emptySet(), onSwitch = {}, onBack = {}, onOpen = { _, _ -> }
     )
 
-    @Test @Config(qualifiers = "w411dp-h2400dp-xxhdpi")
+    @Test @Config(qualifiers = "w411dp-h4200dp-xxhdpi")
     fun homeDarkTall() = shoot("home-dark-tall", false) { home(false) }
 
     @Test @Config(qualifiers = "w411dp-h891dp-xxhdpi")

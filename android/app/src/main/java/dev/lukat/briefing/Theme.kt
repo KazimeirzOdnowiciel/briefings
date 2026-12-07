@@ -4,11 +4,19 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.Color
+import androidx.compose.material3.Typography
+import androidx.compose.ui.text.ExperimentalTextApi
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.font.FontVariation
+import androidx.compose.ui.text.font.FontWeight
 
 /**
- * "Morning edition" design language, shared with the web app (app/app.css):
- * warm paper by day, warm night by night, one sunrise accent, serif headlines.
+ * "Broadsheet" design language (2026-12, v0.46): a morning paper, not a dashboard of cards.
+ * Newsprint by day, ink-black by night; hairline rules divide things instead of rounded boxes;
+ * Fraunces sets the headlines, Inter the interface; one vermilion accent, used sparingly.
  *
  * Colours are state-backed getters, so flipping the theme recomposes the whole tree
  * without threading a CompositionLocal through sixty call sites.
@@ -17,22 +25,22 @@ internal object Palette {
     var light by mutableStateOf(false)
 
     // surfaces
-    val bg get() = if (light) Color(0xFFF5F1E8) else Color(0xFF100F0D)
-    val panel get() = if (light) Color(0xFFFFFCF5) else Color(0xFF1A1815)
-    val panel2 get() = if (light) Color(0xFFEFE9DC) else Color(0xFF232019)
-    val panel3 get() = if (light) Color(0xFFE6DFD0) else Color(0xFF2D2A22)
-    val line get() = if (light) Color(0xFFE0D8C8) else Color(0xFF2F2B24)
+    val bg get() = if (light) Color(0xFFF3EEE4) else Color(0xFF0E0D0B)
+    val panel get() = if (light) Color(0xFFFBF8F1) else Color(0xFF181613)
+    val panel2 get() = if (light) Color(0xFFEAE3D5) else Color(0xFF221F1A)
+    val panel3 get() = if (light) Color(0xFFDFD6C5) else Color(0xFF2C2822)
+    val line get() = if (light) Color(0xFFD9D0BF) else Color(0xFF2A2621)
 
     // text
-    val ink get() = if (light) Color(0xFF1C1A16) else Color(0xFFF3ECE0)
-    val body get() = if (light) Color(0xFF48443C) else Color(0xFFD2CABB)
-    val dim get() = if (light) Color(0xFF7A7468) else Color(0xFF9A9284)
-    val faint get() = if (light) Color(0xFF9A9285) else Color(0xFF6F685C)
+    val ink get() = if (light) Color(0xFF14120F) else Color(0xFFF1EADD)
+    val body get() = if (light) Color(0xFF3F3B34) else Color(0xFFCFC7B8)
+    val dim get() = if (light) Color(0xFF746D61) else Color(0xFF968E80)
+    val faint get() = if (light) Color(0xFF9C9486) else Color(0xFF665F54)
 
     // accents
-    val accent get() = if (light) Color(0xFFC4501B) else Color(0xFFFF8F4A)
-    val accentInk get() = if (light) Color(0xFFFFFFFF) else Color(0xFF1E1006)
-    val accentSoft get() = if (light) Color(0xFFF6E2D2) else Color(0xFF3A2416)
+    val accent get() = if (light) Color(0xFFC2410C) else Color(0xFFFF7A45)
+    val accentInk get() = if (light) Color(0xFFFFFFFF) else Color(0xFF1C0C04)
+    val accentSoft get() = if (light) Color(0xFFF4DCCB) else Color(0xFF34200F)
     val amber get() = if (light) Color(0xFFB7791F) else Color(0xFFF5A524)
     val up get() = if (light) Color(0xFF1F8A4C) else Color(0xFF5FD38D)
     val down get() = if (light) Color(0xFFC93A3A) else Color(0xFFFF7A70)
@@ -54,8 +62,40 @@ internal val Faint: Color get() = Palette.faint
 internal val Up: Color get() = Palette.up
 internal val Down: Color get() = Palette.down
 
-/** Headlines and reading text are serif; UI chrome stays sans. */
-internal val Serif: FontFamily = FontFamily.Serif
+@OptIn(ExperimentalTextApi::class)
+private fun fraunces(weight: Int, opsz: Float, italic: Boolean = false) = Font(
+    R.font.fraunces, FontWeight(weight), if (italic) FontStyle.Italic else FontStyle.Normal,
+    variationSettings = FontVariation.Settings(
+        FontVariation.weight(weight), FontVariation.Setting("opsz", opsz), FontVariation.Setting("SOFT", 30f)
+    )
+)
+
+@OptIn(ExperimentalTextApi::class)
+private fun inter(weight: Int) = Font(
+    R.font.inter, FontWeight(weight),
+    variationSettings = FontVariation.Settings(FontVariation.weight(weight), FontVariation.Setting("opsz", 16f))
+)
+
+/** Big headlines: the masthead, the lead story, a section title. Fraunces at display optical size. */
+internal val Display: FontFamily = FontFamily(fraunces(400, 96f), fraunces(500, 96f), fraunces(600, 96f), fraunces(700, 96f), fraunces(800, 96f))
+
+/** Headlines at card size and reading text: Fraunces at text optical size, which opens up the counters. */
+internal val Serif: FontFamily = FontFamily(fraunces(400, 18f), fraunces(500, 18f), fraunces(600, 20f), fraunces(700, 20f))
+
+/** Interface: labels, kickers, numbers. */
+internal val Sans: FontFamily = FontFamily(inter(400), inter(500), inter(600), inter(700), inter(800))
+
+/** Material's text styles with Inter, so any Text without a family is set in it. */
+internal fun briefingTypography(): Typography = Typography().let { t ->
+    fun TextStyle.sans() = copy(fontFamily = Sans)
+    t.copy(
+        displayLarge = t.displayLarge.sans(), displayMedium = t.displayMedium.sans(), displaySmall = t.displaySmall.sans(),
+        headlineLarge = t.headlineLarge.sans(), headlineMedium = t.headlineMedium.sans(), headlineSmall = t.headlineSmall.sans(),
+        titleLarge = t.titleLarge.sans(), titleMedium = t.titleMedium.sans(), titleSmall = t.titleSmall.sans(),
+        bodyLarge = t.bodyLarge.sans(), bodyMedium = t.bodyMedium.sans(), bodySmall = t.bodySmall.sans(),
+        labelLarge = t.labelLarge.sans(), labelMedium = t.labelMedium.sans(), labelSmall = t.labelSmall.sans(),
+    )
+}
 
 /**
  * One fixed hue per section, the same as the web app, so World is always blue and

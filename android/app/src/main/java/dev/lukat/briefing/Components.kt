@@ -8,7 +8,9 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -40,6 +42,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -150,40 +153,72 @@ internal fun shortDay(iso: String): Pair<String, String> = runCatching {
 
 /* ---------- small pieces ---------- */
 
-private val tnum = TextStyle(fontFeatureSettings = "tnum")
+private val tnum = TextStyle(fontFeatureSettings = "tnum, lnum")
 
-/** A rounded label: neutral, or accented when [on]. */
+/** A label: neutral, or accented when [on]. Squared off, like a type slug. */
 @Composable
 internal fun Chip(label: String, on: Boolean = false, warn: Boolean = false, onClick: (() -> Unit)? = null) {
     Text(
         label,
-        color = when { warn -> Amber; on -> Accent; else -> Body },
+        color = when { warn -> Amber; on -> AccentInk; else -> Body },
         fontSize = 12.sp,
         fontWeight = FontWeight.SemiBold,
+        fontFamily = Sans,
         style = tnum,
         maxLines = 1,
         modifier = Modifier
-            .clip(RoundedCornerShape(999.dp))
-            .background(if (on) AccentSoft else Panel2)
+            .clip(RoundedCornerShape(4.dp))
+            .background(if (on) Accent else Panel2)
             .let { if (onClick != null) it.clickable { onClick() } else it }
-            .padding(horizontal = 12.dp, vertical = 7.dp)
+            .padding(horizontal = 10.dp, vertical = 6.dp)
     )
 }
 
-/** Small uppercase label with a coloured dot, used as a kicker above headlines. */
+/** Small capitals with wide tracking: the paper's label voice. */
 @Composable
-internal fun Kicker(text: String, color: Color, dot: Color = color, size: Float = 11f) {
+internal fun SmallCaps(text: String, color: Color, size: Float = 10.5f, modifier: Modifier = Modifier, weight: FontWeight = FontWeight.Bold) {
+    Text(
+        text.uppercase(), color = color, fontSize = size.sp, fontFamily = Sans, fontWeight = weight,
+        letterSpacing = (size * 0.12f).sp, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = modifier
+    )
+}
+
+/** Kicker above a headline: a short bar in the section colour, then small capitals. */
+@Composable
+internal fun Kicker(text: String, color: Color, dot: Color = color, size: Float = 10.5f) {
     Row(verticalAlignment = Alignment.CenterVertically) {
-        Box(Modifier.size(7.dp).clip(CircleShape).background(dot))
-        Spacer(Modifier.width(7.dp))
-        Text(
-            text.uppercase(),
-            color = color,
-            fontSize = size.sp,
-            fontWeight = FontWeight.Bold,
-            letterSpacing = 1.1.sp,
-            maxLines = 1
-        )
+        Box(Modifier.width(14.dp).height(3.dp).background(dot))
+        Spacer(Modifier.width(8.dp))
+        SmallCaps(text, color, size)
+    }
+}
+
+/** A hairline. */
+@Composable
+internal fun Hairline(modifier: Modifier = Modifier, color: Color = Line) =
+    Box(modifier.fillMaxWidth().height(1.dp).background(color))
+
+/** The heavy rule that opens a part of the paper, optionally with a tab of colour at its start. */
+@Composable
+internal fun HeavyRule(modifier: Modifier = Modifier, tab: Color? = null) {
+    Row(modifier.fillMaxWidth().height(3.dp)) {
+        if (tab != null) Box(Modifier.width(44.dp).fillMaxHeight().background(tab))
+        Box(Modifier.weight(1f).fillMaxHeight().background(Ink))
+    }
+}
+
+/** "In short ———— 3": a part of the paper opens with a heavy rule, its name in Fraunces and a quiet count. */
+@Composable
+internal fun SectionHead(title: String, trailing: String? = null, modifier: Modifier = Modifier, tab: Color? = null) {
+    Column(modifier.fillMaxWidth()) {
+        HeavyRule(tab = tab)
+        Row(verticalAlignment = Alignment.Bottom, modifier = Modifier.padding(top = 8.dp, bottom = 2.dp)) {
+            Text(
+                title, color = Ink, fontSize = 22.sp, fontFamily = Display, fontWeight = FontWeight.SemiBold,
+                letterSpacing = (-0.3).sp, modifier = Modifier.weight(1f)
+            )
+            if (trailing != null) SmallCaps(trailing, Dim, 10f, modifier = Modifier.padding(bottom = 4.dp))
+        }
     }
 }
 
@@ -194,7 +229,7 @@ internal fun SunriseMark(size: Dp = 30.dp) {
     val accent = Accent
     Canvas(Modifier.size(size)) {
         val s = this.size.width
-        drawRoundRect(ink, cornerRadius = CornerRadius(s * 0.28f, s * 0.28f))
+        drawRoundRect(ink, cornerRadius = CornerRadius(s * 0.22f, s * 0.22f))
         val r = s * 0.29f
         val cy = s * 0.62f
         drawArc(accent, 180f, 180f, true, topLeft = Offset(s / 2 - r, cy - r), size = Size(r * 2, r * 2))
@@ -205,19 +240,19 @@ internal fun SunriseMark(size: Dp = 30.dp) {
     }
 }
 
+/** A bare icon button: no disc behind it, the glyph is enough on paper. */
 @Composable
 internal fun RoundIcon(onClick: () -> Unit, content: @Composable () -> Unit) {
     Box(
         Modifier
-            .size(42.dp)
+            .size(40.dp)
             .clip(CircleShape)
-            .background(Panel2)
             .clickable { onClick() },
         contentAlignment = Alignment.Center
     ) { content() }
 }
 
-/** Wordmark on the left; search, saved and an overflow menu on the right. */
+/** The nameplate: search on the left, "The Briefing" set large in the middle, saved and the menu on the right. */
 @Composable
 internal fun TopBar(
     savedCount: Int,
@@ -227,38 +262,41 @@ internal fun TopBar(
 ) {
     val context = LocalContext.current
     var menu by remember { mutableStateOf(false) }
-    Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(vertical = 4.dp)) {
-        SunriseMark(30.dp)
-        Spacer(Modifier.width(10.dp))
-        Text(
-            "Briefing",
-            color = Ink,
-            fontSize = 23.sp,
-            fontFamily = Serif,
-            fontWeight = FontWeight.SemiBold,
-            letterSpacing = (-0.3).sp,
-            modifier = Modifier.weight(1f)
-        )
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            RoundIcon(onSearch) { Icon(Icons.Filled.Search, "Search", tint = Ink, modifier = Modifier.size(21.dp)) }
+    Box(Modifier.fillMaxWidth().padding(top = 2.dp, bottom = 6.dp)) {
+        RoundIcon(onSearch) { Icon(Icons.Filled.Search, "Search", tint = Ink, modifier = Modifier.size(22.dp)) }
+        Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.align(Alignment.Center)) {
+            SunriseMark(22.dp)
+            Spacer(Modifier.width(9.dp))
+            Text(
+                "The Briefing",
+                color = Ink,
+                fontSize = 27.sp,
+                fontFamily = Display,
+                fontWeight = FontWeight.Bold,
+                letterSpacing = (-0.6).sp,
+            )
+        }
+        Row(Modifier.align(Alignment.CenterEnd)) {
             Box {
-                RoundIcon(onSaved) { Icon(Icons.Filled.Star, "Saved", tint = if (savedCount > 0) Accent else Ink, modifier = Modifier.size(20.dp)) }
+                RoundIcon(onSaved) { Icon(Icons.Filled.Star, "Saved", tint = if (savedCount > 0) Accent else Ink, modifier = Modifier.size(21.dp)) }
                 if (savedCount > 0) {
                     Text(
                         "$savedCount",
                         color = AccentInk,
                         fontSize = 9.sp,
+                        fontFamily = Sans,
                         fontWeight = FontWeight.Bold,
                         modifier = Modifier
                             .align(Alignment.TopEnd)
+                            .padding(top = 3.dp, end = 2.dp)
                             .clip(CircleShape)
                             .background(Accent)
-                            .padding(horizontal = 5.dp, vertical = 1.dp)
+                            .padding(horizontal = 4.dp, vertical = 0.dp)
                     )
                 }
             }
             Box {
-                RoundIcon({ menu = true }) { Icon(Icons.Filled.MoreVert, "More", tint = Ink, modifier = Modifier.size(21.dp)) }
+                RoundIcon({ menu = true }) { Icon(Icons.Filled.MoreVert, "More", tint = Ink, modifier = Modifier.size(22.dp)) }
                 DropdownMenu(expanded = menu, onDismissRequest = { menu = false }, containerColor = Panel) {
                     DropdownMenuItem(
                         text = { Text(if (Palette.light) "Dark theme" else "Light theme", color = Ink) },
@@ -295,16 +333,20 @@ internal fun TopBar(
 
 /** A thin progress line in the section's colour. */
 @Composable
-internal fun ReadBar(fraction: Float, hue: Color, height: Dp = 3.dp) {
-    Box(Modifier.fillMaxWidth().height(height).clip(RoundedCornerShape(999.dp)).background(Line)) {
+internal fun ReadBar(fraction: Float, hue: Color, height: Dp = 2.dp) {
+    Box(Modifier.fillMaxWidth().height(height).background(Line)) {
         if (fraction > 0f) {
-            Box(
-                Modifier
-                    .fillMaxWidth(fraction.coerceIn(0f, 1f))
-                    .height(height)
-                    .clip(RoundedCornerShape(999.dp))
-                    .background(hue)
-            )
+            Box(Modifier.fillMaxWidth(fraction.coerceIn(0f, 1f)).height(height).background(hue))
+        }
+    }
+}
+
+/** One square per story: filled once read. Reads like the dots in a paper's index. */
+@Composable
+internal fun ReadPips(total: Int, done: Int, hue: Color) {
+    Row(horizontalArrangement = Arrangement.spacedBy(3.dp), verticalAlignment = Alignment.CenterVertically) {
+        repeat(total.coerceAtMost(8)) { i ->
+            Box(Modifier.size(5.dp).background(if (i < done) hue else Line))
         }
     }
 }

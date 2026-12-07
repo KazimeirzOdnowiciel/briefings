@@ -9,12 +9,15 @@ After that the app updates itself: an **UPDATE** pill appears when a newer relea
 
 ## Features
 
-- **Today**: the masthead (lead photo, headline, workout, reading progress), a catch-up card with
-  *In short / What changed / Following* tabs, then **one card per category**. Each card shows a photo or the section colour,
-  the lead headline and how much of it you've read. Sport and the long read have their own cards.
-- **A category**: a chip strip to jump between categories, then a **deck of story cards** you swipe through, one
-  story per card: photo, headline, summary, *why it matters*, and *Read here* / *Original*. Money shows the market
-  tape as figures. Sport categories are scoreboards (scores, scorers, kick-off chips, Poland highlighted).
+- **Today** (broadsheet design since 0.46): a nameplate and dateline, the lead story under a full-width photo,
+  the market tape as a strip of figures, *In short / What changed / Following* as numbered briefs, then an
+  **index of sections**: each entry has its lead headline, the second headline, a thumbnail and one pip per story read.
+  Coming up, Sport (results column) and the long read (reversed out) follow.
+- **A category**: a large section title over a rule with the section's colour, a strip of section names, then a **deck
+  of story pages** you swipe through: photo, headline, serif summary, *why it matters* as a pull quote, and
+  *Read here* / *Original*. Sport categories are results columns (scores as numerals, scorers, kick-off times).
+- **Type**: Fraunces (variable, `res/font/fraunces.ttf`) for headlines and reading text, Inter (`res/font/inter.ttf`)
+  for the interface; both OFL. `Display`, `Serif` and `Sans` in `Theme.kt`.
 - In-app reader for extracted article text (serif, adjustable size), with prev/next, Save and Share
 - Read tracking per story; unseen editions are marked in the date strip
 - Unfolded (OnePlus Open): four-column Today, masthead and catch-up side by side, and two story cards visible at once

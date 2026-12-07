@@ -61,47 +61,37 @@ internal fun dayLabel(date: String, edition: String): Pair<String, String> = run
     top to d.format(DateTimeFormatter.ofPattern("d MMM", Locale.ENGLISH))
 }.getOrDefault(date to "")
 
-/** Home: the next few entries, one line each under a small day label. */
+/** "Wednesday" -> "Wed"; "Today" and "Tomorrow" stay whole. */
+private fun shortDayName(top: String) =
+    if (top in setOf("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")) top.take(3) else top
+
+/** Home: the next few entries under their day, the date set as a numeral like a desk diary. */
 @Composable
 internal fun AgendaCard(section: Section, edition: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
-    val hue = sectionHue(section.name)
     val days = remember(section) { byDay(section) }
     val total = days.sumOf { it.second.size }
-    Column(
-        modifier
-            .fillMaxWidth()
-            .clip(RoundedCornerShape(22.dp))
-            .background(Panel)
-            .border(1.dp, Line, RoundedCornerShape(22.dp))
-            .clickable { onClick() }
-            .padding(16.dp)
-    ) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Text(emojiOf(section.name), fontSize = 20.sp)
-            Spacer(Modifier.width(8.dp))
-            Text(cleanName(section.name), color = Ink, fontSize = 16.sp, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
-            Text("next 7 days", color = hue, fontSize = 11.sp, fontWeight = FontWeight.Bold)
-        }
-        Spacer(Modifier.height(10.dp))
+    Column(modifier.fillMaxWidth().clickable { onClick() }) {
+        SectionHead("Coming up", "next 7 days")
         var shown = 0
-        days.forEach { (date, items) ->
-            if (shown >= 6) return@forEach
+        days.forEachIndexed { i, (date, items) ->
+            if (shown >= 6) return@forEachIndexed
             val (top, sub) = dayLabel(date, edition)
-            Row(Modifier.padding(vertical = 5.dp)) {
-                Column(Modifier.width(76.dp)) {
-                    Text(top.uppercase(), color = hue, fontSize = 10.sp, fontWeight = FontWeight.Bold, letterSpacing = 0.8.sp, maxLines = 1)
-                    Text(sub, color = Dim, fontSize = 11.sp)
+            if (i > 0) Hairline()
+            Row(Modifier.padding(vertical = 9.dp)) {
+                Column(Modifier.width(74.dp)) {
+                    SmallCaps(shortDayName(top), Accent, 9.5f)
+                    Text(sub.substringBefore(" "), color = Ink, fontSize = 22.sp, lineHeight = 24.sp, fontFamily = Display, fontWeight = FontWeight.Medium)
                 }
-                Column(Modifier.weight(1f)) {
+                Column(Modifier.weight(1f).padding(top = 2.dp)) {
                     items.take(6 - shown).forEach { e ->
-                        Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(bottom = 3.dp)) {
+                        Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(bottom = 4.dp)) {
                             Text(
-                                e.text.orEmpty(), color = Ink, fontSize = 13.5.sp, lineHeight = 18.sp,
-                                maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false)
+                                e.text.orEmpty(), color = Ink, fontSize = 14.sp, lineHeight = 19.sp,
+                                maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f)
                             )
                             e.time?.let {
-                                Spacer(Modifier.width(6.dp))
-                                Text(it, color = Dim, fontSize = 12.sp, style = TextStyle(fontFeatureSettings = "tnum"))
+                                Spacer(Modifier.width(8.dp))
+                                Text(it, color = Dim, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, style = TextStyle(fontFeatureSettings = "tnum, lnum"))
                             }
                         }
                         shown++
@@ -109,14 +99,15 @@ internal fun AgendaCard(section: Section, edition: String, modifier: Modifier = 
                 }
             }
         }
-        if (total > shown) {
-            Spacer(Modifier.height(4.dp))
-            Text("+${total - shown} more", color = Dim, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
-        }
+        Hairline()
+        Text(
+            if (total > shown) "${total - shown} more in the calendar  →" else "The full calendar  →",
+            color = Dim, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.padding(top = 8.dp)
+        )
     }
 }
 
-/** The category screen: a timeline, one block per day, each entry with its time, why it matters and its link. */
+/** The category screen: a diary, one block per day, each entry with its time, why it matters and its link. */
 @Composable
 internal fun AgendaBoard(section: Section, edition: String) {
     val context = LocalContext.current
@@ -124,8 +115,7 @@ internal fun AgendaBoard(section: Section, edition: String) {
     val days = remember(section) { byDay(section) }
     val notes = remember(section) { section.items.filter { it.type == "note" }.mapNotNull { it.text } }
     LazyColumn(
-        contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 32.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
+        contentPadding = PaddingValues(start = 18.dp, end = 18.dp, bottom = 32.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         modifier = Modifier.fillMaxSize()
     ) {
@@ -134,55 +124,47 @@ internal fun AgendaBoard(section: Section, edition: String) {
         }
         items(days, key = { it.first }) { (date, items) ->
             val (top, sub) = dayLabel(date, edition)
-            Row(
-                Modifier
-                    .widthIn(max = 720.dp)
-                    .fillMaxWidth()
-                    .height(IntrinsicSize.Min)
-                    .clip(RoundedCornerShape(20.dp))
-                    .background(Panel)
-                    .border(1.dp, Line, RoundedCornerShape(20.dp))
-            ) {
-                // the day as a tab down the left edge, in the section colour
-                Column(
-                    Modifier.width(78.dp).fillMaxHeight().background(hue.copy(alpha = 0.12f)).padding(vertical = 14.dp),
-                    horizontalAlignment = Alignment.CenterHorizontally
-                ) {
-                    Text(top.uppercase().take(9), color = hue, fontSize = 10.sp, fontWeight = FontWeight.Bold, letterSpacing = 0.8.sp)
-                    Text(sub.substringBefore(" "), color = Ink, fontSize = 26.sp, fontFamily = Serif, fontWeight = FontWeight.SemiBold)
-                    Text(sub.substringAfter(" ").uppercase(), color = Dim, fontSize = 10.sp, fontWeight = FontWeight.Bold)
-                }
-                Column(Modifier.weight(1f).padding(horizontal = 14.dp, vertical = 10.dp)) {
-                    items.forEachIndexed { i, e ->
-                        if (i > 0) Box(Modifier.fillMaxWidth().padding(vertical = 8.dp).height(1.dp).background(Line))
-                        Column(Modifier.fillMaxWidth().clickable(enabled = e.url != null) { e.url?.let { openUrl(context, it) } }.padding(vertical = 2.dp)) {
-                            Row(verticalAlignment = Alignment.CenterVertically) {
-                                Text(
-                                    e.text.orEmpty(), color = Ink, fontSize = 15.sp, lineHeight = 20.sp,
-                                    fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f)
-                                )
-                                e.time?.let {
-                                    Spacer(Modifier.width(8.dp))
-                                    TimeChip(it, hue)
+            Column(Modifier.widthIn(max = 720.dp).fillMaxWidth()) {
+                Row(Modifier.padding(vertical = 14.dp)) {
+                    Column(Modifier.width(74.dp)) {
+                        SmallCaps(shortDayName(top), hue, 10f)
+                        Text(sub.substringBefore(" "), color = Ink, fontSize = 36.sp, lineHeight = 38.sp, fontFamily = Display, fontWeight = FontWeight.Medium)
+                        SmallCaps(sub.substringAfter(" "), Dim, 10f)
+                    }
+                    Column(Modifier.weight(1f).padding(top = 2.dp)) {
+                        items.forEachIndexed { i, e ->
+                            if (i > 0) Hairline(Modifier.padding(vertical = 10.dp))
+                            Column(Modifier.fillMaxWidth().clickable(enabled = e.url != null) { e.url?.let { openUrl(context, it) } }) {
+                                Row(verticalAlignment = Alignment.Top) {
+                                    Text(
+                                        e.text.orEmpty(), color = Ink, fontSize = 17.sp, lineHeight = 22.sp, fontFamily = Serif,
+                                        fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f)
+                                    )
+                                    e.time?.let {
+                                        Spacer(Modifier.width(10.dp))
+                                        TimeChip(it, hue)
+                                    }
                                 }
-                            }
-                            e.note?.let {
-                                Spacer(Modifier.height(3.dp))
-                                Text(sentenceCase(it), color = Body, fontSize = 13.sp, lineHeight = 18.sp)
+                                e.note?.let {
+                                    Spacer(Modifier.height(4.dp))
+                                    Text(sentenceCase(it), color = Body, fontSize = 14.sp, lineHeight = 20.sp)
+                                }
                             }
                         }
                     }
                 }
+                Hairline()
             }
         }
-        items(notes) { Text(it, color = Dim, fontSize = 13.sp, modifier = Modifier.widthIn(max = 720.dp).fillMaxWidth()) }
+        items(notes) { Text(it, color = Dim, fontSize = 13.sp, modifier = Modifier.widthIn(max = 720.dp).fillMaxWidth().padding(top = 12.dp)) }
     }
 }
 
 @Composable
 private fun TimeChip(time: String, hue: Color) {
     Text(
-        time, color = Ink, fontSize = 12.sp, fontWeight = FontWeight.Bold, style = TextStyle(fontFeatureSettings = "tnum"),
-        modifier = Modifier.clip(RoundedCornerShape(8.dp)).background(hue.copy(alpha = 0.16f)).padding(horizontal = 8.dp, vertical = 3.dp)
+        time, color = Ink, fontSize = 17.sp, fontFamily = Display, fontWeight = FontWeight.SemiBold,
+        style = TextStyle(fontFeatureSettings = "tnum, lnum"),
+        modifier = Modifier.border(1.dp, hue.copy(alpha = 0.6f), RoundedCornerShape(3.dp)).padding(horizontal = 7.dp, vertical = 1.dp)
     )
 }
