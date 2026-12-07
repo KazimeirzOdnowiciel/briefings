@@ -9,6 +9,10 @@ sport that is just as easy to know in advance. These entries come from code:
 The writer receives them as <calendar_data>; afterwards fix_markdown() adds any it dropped
 and keeps the section in date order.
 
+tonight() does the same for "📅 Tonight": every kick-off from the morning run to 07:00 the next
+day (big five, UEFA, Poland, Ekstraklasa via ekstraklasa.org) and the NBA tip-offs overnight,
+already in Warsaw time, handed to the football writer as <tonight_data>.
+
     python agenda_data.py [YYYY-MM-DD]      print the entries for that edition
 """
 import datetime
@@ -139,6 +143,81 @@ def football(edition=None):
         entries.append({"date": date, "time": times[0], "emoji": "⚽", "text": text, "note": note,
                         "key": name, "url": f"https://www.espn.com/soccer/fixtures/_/date/{date.replace('-', '')}/league/{league}"})
     return entries
+
+
+LEAGUES_TONIGHT = {"eng.1": "Premier League", "esp.1": "La Liga", "ita.1": "Serie A", "ger.1": "Bundesliga",
+                   "fra.1": "Ligue 1", **UEFA}
+NBA = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={day}"
+DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+
+
+def _ekstraklasa_today(start, end):
+    """Ekstraklasa fixtures kicking off between two Warsaw wall-clock times (ESPN has no Ekstraklasa)."""
+    import football_data
+    out = []
+    for m in football_data.ek_matches((0, 1)):
+        try:
+            kick = warsaw(datetime.datetime.fromisoformat(m["matchDatetime"]).astimezone(datetime.timezone.utc))
+        except Exception:
+            continue
+        if m.get("status") != "played" and not m.get("postponed") and start <= kick < end:
+            out.append((kick, f"{m['homeTeam']['name']} v {m['awayTeam']['name']}"))
+    return sorted(set(out))
+
+
+def tonight(edition=None, now=None):
+    """What is on from the morning run until 07:00 tomorrow, Warsaw time: football in the big five,
+    UEFA club competitions, Poland's internationals and Ekstraklasa, plus NBA tip-offs overnight.
+    Returns [(competition, kick-off (Warsaw), 'Home v Away')]."""
+    day = datetime.date.fromisoformat(str(edition)) if edition else datetime.date.today()
+    start = datetime.datetime.combine(day, datetime.time(6, 0))   # last night's NBA belongs to the results
+    if now:
+        start = max(start, now.replace(tzinfo=None))
+    end = datetime.datetime.combine(day + datetime.timedelta(days=1), datetime.time(7, 0))
+    us_days = [day - datetime.timedelta(days=1), day]   # an ESPN date is a US day; late Warsaw kick-offs sit on it
+    jobs = [(lg, d) for lg in list(LEAGUES_TONIGHT) + NATIONAL for d in us_days]
+    with ThreadPoolExecutor(12) as pool:
+        results = list(pool.map(lambda j: _fixtures(*j), jobs))
+        nba = list(pool.map(lambda d: _get(NBA.format(day=d.strftime("%Y%m%d"))).get("events", []), us_days))
+    games = set()
+    for (league, _d), events in zip(jobs, results):
+        for ev in events:
+            if ev.get("status", {}).get("type", {}).get("state") != "pre":
+                continue
+            kick = warsaw(datetime.datetime.fromisoformat(ev["date"].replace("Z", "+00:00")))
+            tie = _tie(ev)
+            if start <= kick < end and (league not in NATIONAL or re.search(r"\bPoland\b", tie)):
+                games.add((LEAGUES_TONIGHT.get(league) or "Poland international", kick, tie))
+    for events in nba:
+        for ev in events:
+            if ev.get("status", {}).get("type", {}).get("state") != "pre":
+                continue
+            kick = warsaw(datetime.datetime.fromisoformat(ev["date"].replace("Z", "+00:00")))
+            sides = {c["homeAway"]: c["team"].get("shortDisplayName") or c["team"]["displayName"]
+                     for c in ev["competitions"][0]["competitors"]}
+            if start <= kick < end and "TBD" not in sides.values():
+                games.add(("NBA", kick, f"{sides.get('away', '?')} at {sides.get('home', '?')}"))
+    try:
+        games |= {("Ekstraklasa", k, t) for k, t in _ekstraklasa_today(start, end)}
+    except Exception as exc:
+        print(f"agenda_data: Ekstraklasa tonight skipped ({type(exc).__name__}: {exc})", file=sys.stderr)
+    return sorted(games, key=lambda g: (g[1], g[0], g[2]))
+
+
+def tonight_block(games, edition=None):
+    """The text the Tonight writer receives: one line per competition and kick-off time."""
+    if not games:
+        return "TONIGHT DATA: no fixtures in the big five, UEFA, Poland, Ekstraklasa or the NBA from now to 07:00 tomorrow."
+    day = datetime.date.fromisoformat(str(edition)) if edition else datetime.date.today()
+    slots = {}
+    for comp, kick, tie in games:
+        slots.setdefault((kick, comp), []).append(tie)
+    lines = ["TONIGHT DATA (ESPN and ekstraklasa.org, authoritative, Warsaw times; every fixture from now until "
+             "07:00 tomorrow, one line per competition and kick-off; NBA is 'away at home'):"]
+    for (kick, comp), ties in sorted(slots.items()):
+        after = f" ({DAYS[kick.weekday()]})" if kick.date() > day else ""
+        lines.append(f"{comp} — {', '.join(ties)}, {kick:%H:%M}{after}")
+    return "\n".join(lines)
 
 
 def collect(edition=None):

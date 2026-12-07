@@ -135,32 +135,41 @@ def _ek_match(m):
     }
 
 
-def ekstraklasa(now, since):
-    """Finished Ekstraklasa matches that kicked off between `since` and `now`.
-
-    /terminarz shows the current round; the round before is fetched too, so a match that
-    closed a round isn't lost once the page has moved on to the next one."""
-    try:
-        text = _ek_payload("/terminarz")
-    except Exception:
-        return []
+def ek_matches(offsets=(0,)):
+    """Ekstraklasa match objects of the round /terminarz shows now plus the rounds at `offsets`
+    from it (-1 = the one before, 1 = the next): the page moves on once a round is over, so a
+    match on either side of that switch would otherwise be missed. Raises if the page fails."""
+    text = _ek_payload("/terminarz")
     texts = [text]
     found = re.search(r'"round","kolejka-(\d+)"', text)
     season = re.search(r'"season","([0-9]{4}-[0-9]{4})"', text)
-    if found and season and int(found.group(1)) > 1:
-        try:
-            texts.append(_ek_payload(f"/terminarz/{season.group(1)}/kolejka-{int(found.group(1)) - 1}"))
-        except Exception:
-            pass
-    picked = {}
+    for off in offsets:
+        if off and found and season and int(found.group(1)) + off >= 1:
+            try:
+                texts.append(_ek_payload(f"/terminarz/{season.group(1)}/kolejka-{int(found.group(1)) + off}"))
+            except Exception:
+                pass
+    matches = {}
     for t in texts:
         for m in _ek_objects(t, r'\{"matchId":"[0-9a-f-]+","seasonId"'):
-            try:
-                kick = datetime.datetime.fromisoformat(m["matchDatetime"])
-            except Exception:
-                continue
-            if m.get("status") == "played" and since <= kick <= now:
-                picked[m["matchId"]] = m
+            matches[m["matchId"]] = m
+    return list(matches.values())
+
+
+def ekstraklasa(now, since):
+    """Finished Ekstraklasa matches that kicked off between `since` and `now`."""
+    try:
+        found = ek_matches((0, -1))
+    except Exception:
+        return []
+    picked = {}
+    for m in found:
+        try:
+            kick = datetime.datetime.fromisoformat(m["matchDatetime"])
+        except Exception:
+            continue
+        if m.get("status") == "played" and since <= kick <= now:
+            picked[m["matchId"]] = m
     with ThreadPoolExecutor(6) as pool:
         return list(pool.map(_ek_match, sorted(picked.values(), key=lambda m: m["matchDatetime"])))
 

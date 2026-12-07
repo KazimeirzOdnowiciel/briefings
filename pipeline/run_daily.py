@@ -379,6 +379,16 @@ def write_group(key, names, base, blocks, run, recent=None):
             data = f"FOOTBALL DATA unavailable this morning ({type(exc).__name__}): find scorers from match reports."
         run.log(data.splitlines()[0], f"({len(data.splitlines()) - 1} matches)")
         sections += "\n\n<football_data>\n" + data + "\n</football_data>"
+    if "📅 Tonight" in names:
+        # kick-off and tip-off times come from the fixture APIs, converted to Warsaw time by code
+        try:
+            import agenda_data
+            data = agenda_data.tonight_block(agenda_data.tonight(now=agenda_data.warsaw(
+                datetime.datetime.now(datetime.timezone.utc))))
+        except Exception as exc:
+            data = f"TONIGHT DATA unavailable this morning ({type(exc).__name__}): use the ESPN scoreboards yourself."
+        run.log(data.splitlines()[0][:60], f"({len(data.splitlines()) - 1} slots)")
+        sections += "\n\n<tonight_data>\n" + data + "\n</tonight_data>"
     if "🏀 NBA" in names:
         # the slate, scores and performers come from ESPN's JSON; the writer adds the context
         try:
@@ -530,6 +540,17 @@ def is_data_only(md):
     return DATA_ONLY in (md or "")[:2000]
 
 
+def tonight_lines(games, edition=None, limit=8):
+    """Tonight's data lines for the data-only edition: Polish fixtures and the European nights
+    first, then the rest in kick-off order, at most `limit` lines."""
+    import agenda_data
+    block = agenda_data.tonight_block(games, edition).splitlines()[1:]
+    first = [l for l in block if l.startswith(("Ekstraklasa", "Poland", "Champions", "Europa", "Conference"))]
+    rest = [l for l in block if l not in first]
+    keep = set((first + rest)[:limit])
+    return [l for l in block if l in keep]
+
+
 def football_lines(matches):
     """ESPN's finished matches as Football score lines, under league labels."""
     import football_data
@@ -564,7 +585,8 @@ def data_edition(now, context, run, retry):
     tape = _context_line(context, "TAPE")
     if tape:
         out += ["**💰 Money**", f"- {tape}", ""]
-    feeds = [("🔜 Coming up", lambda: [agenda_data.line(e) for e in agenda_data.collect(today)]),
+    feeds = [("📅 Tonight", lambda: tonight_lines(agenda_data.tonight(today, now=now), today)),
+             ("🔜 Coming up", lambda: [agenda_data.line(e) for e in agenda_data.collect(today)]),
              ("🏀 NBA", lambda: [nba_data.line(g) for g in nba_data.collect(today) if g["final"]]),
              ("⚽ Football", lambda: football_lines(football_data.collect()))]
     for name, lines in feeds:
