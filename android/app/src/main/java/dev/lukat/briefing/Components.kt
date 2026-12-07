@@ -20,6 +20,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Star
@@ -204,6 +205,53 @@ internal fun HeavyRule(modifier: Modifier = Modifier, tab: Color? = null) {
     Row(modifier.fillMaxWidth().height(3.dp)) {
         if (tab != null) Box(Modifier.width(44.dp).fillMaxHeight().background(tab))
         Box(Modifier.weight(1f).fillMaxHeight().background(Ink))
+    }
+}
+
+/** A whole page's head (Saved, Search): back, a note in small capitals, the title set large over a heavy rule. */
+@Composable
+internal fun PageHead(title: String, note: String, onBack: () -> Unit) {
+    Column(Modifier.fillMaxWidth()) {
+        Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(start = 6.dp, end = 18.dp, top = 6.dp)) {
+            RoundIcon(onBack) {
+                Icon(Icons.AutoMirrored.Filled.ArrowBack, "Back", tint = Ink, modifier = Modifier.size(22.dp))
+            }
+            Spacer(Modifier.width(4.dp))
+            SmallCaps(note, Dim, 10f, modifier = Modifier.weight(1f))
+        }
+        Column(Modifier.padding(horizontal = 18.dp)) {
+            Text(
+                title, color = Ink, fontSize = 36.sp, lineHeight = 42.sp, fontFamily = Display, fontWeight = FontWeight.SemiBold,
+                letterSpacing = (-0.8).sp, modifier = Modifier.padding(top = 2.dp, bottom = 6.dp)
+            )
+            HeavyRule()
+        }
+    }
+}
+
+/** One story in a list (Saved, Search): its date and source, the headline, a line of context, an optional action. */
+@Composable
+internal fun ListEntry(
+    meta: String,
+    headline: androidx.compose.ui.text.AnnotatedString,
+    sub: androidx.compose.ui.text.AnnotatedString?,
+    onClick: () -> Unit,
+    trailing: (@Composable () -> Unit)? = null,
+) {
+    Column(Modifier.fillMaxWidth().clickable { onClick() }) {
+        Row(Modifier.padding(top = 14.dp, bottom = 15.dp), verticalAlignment = Alignment.Top) {
+            Column(Modifier.weight(1f)) {
+                SmallCaps(meta, Dim, 9.5f)
+                Spacer(Modifier.height(6.dp))
+                Text(headline, color = Ink, fontFamily = Serif, fontSize = 18.sp, lineHeight = 23.sp, fontWeight = FontWeight.SemiBold)
+                sub?.let {
+                    Spacer(Modifier.height(5.dp))
+                    Text(it, color = Body, fontSize = 13.5.sp, lineHeight = 19.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                }
+            }
+            trailing?.let { Spacer(Modifier.width(8.dp)); it() }
+        }
+        Hairline()
     }
 }
 

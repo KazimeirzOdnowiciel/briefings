@@ -27,6 +27,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material3.Icon
+import androidx.compose.foundation.layout.size
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontFamily
@@ -47,41 +52,7 @@ fun SavedScreen(onClose: () -> Unit, onOpen: (Item) -> Unit) {
             .background(Bg)
             .windowInsetsPadding(WindowInsets.safeDrawing)
     ) {
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(start = 20.dp, end = 20.dp, top = 18.dp),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            SavedChip("← BACK") { onClose() }
-            Spacer(Modifier.width(10.dp))
-            Text(
-                if (items.isEmpty()) "NOTHING SAVED" else "${items.size} SAVED",
-                color = Dim,
-                fontSize = 10.5.sp,
-                fontWeight = FontWeight.SemiBold,
-                letterSpacing = 1.sp,
-                fontFamily = Sans
-            )
-        }
-        Text(
-            "Saved",
-            color = Ink,
-            fontFamily = Serif,
-            fontSize = 28.sp,
-            lineHeight = 33.sp,
-            fontWeight = FontWeight.SemiBold,
-            letterSpacing = (-0.4).sp,
-            modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 12.dp)
-        )
-        Text(
-            "Kept on this phone, readable offline.",
-            color = Dim,
-            fontSize = 12.5.sp,
-            lineHeight = 18.sp,
-            fontFamily = Sans,
-            modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 4.dp)
-        )
+        PageHead("Saved", if (items.isEmpty()) "Nothing saved" else "${items.size} saved · readable offline", onClose)
 
         if (items.isEmpty()) {
             Box(
@@ -91,80 +62,31 @@ fun SavedScreen(onClose: () -> Unit, onOpen: (Item) -> Unit) {
                 contentAlignment = Alignment.Center
             ) {
                 Text(
-                    "Tap ☆ SAVE while reading a story and it lands here, readable offline.",
+                    "Tap the star while reading a story and it lands here, kept on this phone.",
                     color = Dim,
-                    fontSize = 14.sp,
-                    lineHeight = 21.sp,
-                    fontFamily = Sans,
+                    fontSize = 15.sp,
+                    lineHeight = 22.sp,
+                    fontFamily = Serif,
+                    fontStyle = androidx.compose.ui.text.font.FontStyle.Italic,
                     textAlign = TextAlign.Center
                 )
             }
         } else {
             LazyColumn(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(start = 20.dp, end = 20.dp, top = 18.dp, bottom = 22.dp)
-                    .weight(1f)
-                    .clip(RoundedCornerShape(6.dp))
-                    .background(Panel)
-                    .border(1.dp, Line, RoundedCornerShape(6.dp)),
-                contentPadding = PaddingValues(vertical = 2.dp)
+                modifier = Modifier.fillMaxWidth().weight(1f),
+                contentPadding = PaddingValues(start = 18.dp, end = 18.dp, top = 4.dp, bottom = 24.dp)
             ) {
-                itemsIndexed(items, key = { index, saved -> saved.url.ifBlank { "saved-$index" } }) { index, saved ->
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .clickable { onOpen(SavedStore.asItem(saved)) }
-                            .padding(horizontal = 16.dp, vertical = 16.dp),
-                        verticalAlignment = Alignment.CenterVertically
+                itemsIndexed(items, key = { index, saved -> saved.url.ifBlank { "saved-$index" } }) { _, saved ->
+                    ListEntry(
+                        meta = "${longDate(saved.edition)} · ${saved.source ?: cleanName(saved.section)}",
+                        headline = AnnotatedString(saved.headline),
+                        sub = saved.matters?.takeIf { it.isNotBlank() }?.let { AnnotatedString(sentenceCase(it)) },
+                        onClick = { onOpen(SavedStore.asItem(saved)) },
                     ) {
-                        Column(modifier = Modifier.weight(1f)) {
-                            Text(
-                                "${saved.edition} · ${saved.source ?: saved.section}",
-                                color = Dim,
-                                fontSize = 12.sp,
-                                fontFamily = Sans
-                            )
-                            Spacer(Modifier.height(4.dp))
-                            Text(
-                                saved.headline,
-                                color = Ink,
-                                fontFamily = Serif,
-                                fontSize = 16.5.sp,
-                                lineHeight = 21.sp,
-                                fontWeight = FontWeight.SemiBold
-                            )
-                            saved.matters?.takeIf { it.isNotBlank() }?.let {
-                                Spacer(Modifier.height(5.dp))
-                                Text(
-                                    it,
-                                    color = Body,
-                                    fontSize = 13.sp,
-                                    lineHeight = 18.sp,
-                                    fontFamily = Sans,
-                                    maxLines = 2
-                                )
-                            }
-                        }
-                        Text(
-                            "✕",
-                            color = Faint,
-                            fontSize = 15.sp,
-                            modifier = Modifier
-                                .clickable {
-                                    SavedStore.remove(context, saved.url)
-                                    items = SavedStore.all(context)
-                                }
-                                .padding(start = 14.dp, end = 2.dp)
-                        )
-                    }
-                    if (index < items.lastIndex) {
-                        Box(
-                            Modifier
-                                .fillMaxWidth()
-                                .height(1.dp)
-                                .background(Line)
-                        )
+                        RoundIcon({
+                            SavedStore.remove(context, saved.url)
+                            items = SavedStore.all(context)
+                        }) { Icon(Icons.Filled.Close, "Remove", tint = Faint, modifier = Modifier.size(18.dp)) }
                     }
                 }
             }
@@ -172,19 +94,3 @@ fun SavedScreen(onClose: () -> Unit, onOpen: (Item) -> Unit) {
     }
 }
 
-@Composable
-private fun SavedChip(label: String, onClick: () -> Unit) {
-    Text(
-        label,
-        color = Accent,
-        fontSize = 10.5.sp,
-        fontWeight = FontWeight.SemiBold,
-        letterSpacing = 0.8.sp,
-        fontFamily = Sans,
-        modifier = Modifier
-            .clip(RoundedCornerShape(999.dp))
-            .background(Panel2)
-            .clickable { onClick() }
-            .padding(horizontal = 11.dp, vertical = 7.dp)
-    )
-}

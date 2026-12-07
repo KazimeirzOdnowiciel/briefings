@@ -153,8 +153,8 @@ internal fun Reader(
                     Spacer(Modifier.height(12.dp))
                     Text(
                         item.headline.orEmpty(),
-                        color = Ink, fontFamily = Serif, fontSize = 28.sp, lineHeight = 34.sp,
-                        fontWeight = FontWeight.SemiBold, letterSpacing = (-0.4).sp
+                        color = Ink, fontFamily = Display, fontSize = 30.sp, lineHeight = 35.sp,
+                        fontWeight = FontWeight.SemiBold, letterSpacing = (-0.3).sp
                     )
                     // the standfirst, unless the body is only the summary again
                     item.summary?.takeIf { !item.body.isNullOrBlank() }?.let {
@@ -163,17 +163,18 @@ internal fun Reader(
                     }
                     item.matters?.takeIf { it.isNotBlank() }?.let { matters ->
                         Spacer(Modifier.height(18.dp))
-                        Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).clip(RoundedCornerShape(6.dp)).background(Panel2)) {
-                            Box(Modifier.width(4.dp).fillMaxHeight().background(hue))
-                            Column(Modifier.padding(horizontal = 14.dp, vertical = 12.dp)) {
-                                Text("WHY IT MATTERS", color = hue, fontSize = 10.5.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.1.sp)
+                        // a pull quote: a bar in the section's colour, no box
+                        Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min)) {
+                            Box(Modifier.width(3.dp).fillMaxHeight().background(hue))
+                            Column(Modifier.padding(start = 14.dp, top = 1.dp, bottom = 1.dp)) {
+                                SmallCaps("Why it matters", hue, 10f)
                                 Spacer(Modifier.height(5.dp))
-                                Text(sentenceCase(matters), color = Body, fontSize = 14.5.sp, lineHeight = 20.sp)
+                                Text(sentenceCase(matters), color = Ink, fontSize = 15.sp, lineHeight = 21.sp, fontWeight = FontWeight.Medium)
                             }
                         }
                     }
                     Spacer(Modifier.height(22.dp))
-                    Box(Modifier.width(36.dp).height(3.dp).clip(RoundedCornerShape(999.dp)).background(hue))
+                    Hairline()
                     Spacer(Modifier.height(20.dp))
                 }
             }
@@ -192,24 +193,25 @@ internal fun Reader(
                             Modifier
                                 .fillMaxWidth()
                                 .height(48.dp)
-                                .clip(RoundedCornerShape(999.dp))
-                                .background(Accent)
+                                .clip(RoundedCornerShape(4.dp))
+                                .background(Ink)
                                 .clickable { openUrl(context, url) },
                             contentAlignment = Alignment.Center
                         ) {
-                            Text("Read the full article on ${item.source ?: "the site"} ↗", color = AccentInk, fontSize = 14.sp,
+                            Text("Read the full article on ${item.source ?: "the site"} ↗", color = Bg, fontSize = 14.sp,
                                 fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis,
                                 modifier = Modifier.padding(horizontal = 16.dp))
                         }
                     }
                     if (previous != null || next != null) {
                         Spacer(Modifier.height(22.dp))
-                        Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        HeavyRule()
+                        Row(modifier = Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(18.dp)) {
                             previous?.let { p ->
-                                ReaderNeighbour("← PREVIOUS", p.headline ?: "Previous story", Modifier.weight(1f)) { onNavigate(p) }
+                                ReaderNeighbour("← Previous", p.headline ?: "Previous story", Modifier.weight(1f)) { onNavigate(p) }
                             } ?: Spacer(Modifier.weight(1f))
                             next?.let { n ->
-                                ReaderNeighbour("NEXT →", n.headline ?: "Next story", Modifier.weight(1f)) { onNavigate(n) }
+                                ReaderNeighbour("Next →", n.headline ?: "Next story", Modifier.weight(1f)) { onNavigate(n) }
                             } ?: Spacer(Modifier.weight(1f))
                         }
                     }
@@ -234,15 +236,13 @@ private fun ReaderNeighbour(
 ) {
     Column(
         modifier = modifier
-            .clip(RoundedCornerShape(6.dp))
-            .background(Panel)
             .clickable { onClick() }
-            .padding(horizontal = 14.dp, vertical = 12.dp)
+            .padding(vertical = 12.dp)
     ) {
-        Text(label, color = Dim, fontSize = 10.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
-        Spacer(Modifier.height(5.dp))
+        SmallCaps(label, Dim, 9.5f)
+        Spacer(Modifier.height(6.dp))
         Text(
-            headline, color = Ink, fontFamily = Serif, fontSize = 15.sp, lineHeight = 19.sp,
+            headline, color = Ink, fontFamily = Serif, fontSize = 16.sp, lineHeight = 21.sp,
             fontWeight = FontWeight.Medium, maxLines = 3, overflow = TextOverflow.Ellipsis
         )
     }

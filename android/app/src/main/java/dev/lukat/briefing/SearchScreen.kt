@@ -32,6 +32,10 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material3.Icon
+import androidx.compose.foundation.layout.size
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.AnnotatedString
@@ -101,116 +105,54 @@ fun SearchScreen(onClose: () -> Unit, onOpen: (Item) -> Unit) {
             .background(Bg)
             .windowInsetsPadding(WindowInsets.safeDrawing)
     ) {
+        PageHead("Search", if (busy) "Searching…" else if (query.trim().length < 2) "Every stored edition" else "${hits.size} found", onClose)
+
+        // a field ruled underneath, like a line on a form, with the glass at its start
         Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(start = 20.dp, end = 20.dp, top = 18.dp),
-            verticalAlignment = Alignment.CenterVertically
+            verticalAlignment = Alignment.CenterVertically,
+            modifier = Modifier.fillMaxWidth().padding(start = 18.dp, end = 18.dp, top = 14.dp)
         ) {
-            SearchChip("← BACK") { onClose() }
-            Spacer(Modifier.width(10.dp))
-            Text(
-                if (busy) "SEARCHING…" else "${hits.size} HITS",
-                color = Dim,
-                fontSize = 10.5.sp,
-                fontWeight = FontWeight.SemiBold,
-                letterSpacing = 1.sp,
-                fontFamily = Sans
+            Icon(Icons.Filled.Search, null, tint = Dim, modifier = Modifier.size(20.dp))
+            TextField(
+                value = query,
+                onValueChange = { query = it },
+                singleLine = true,
+                placeholder = { Text("A name, a place, a team", color = Faint, fontSize = 17.sp, fontFamily = Serif) },
+                textStyle = androidx.compose.ui.text.TextStyle(fontSize = 17.sp, fontFamily = Serif),
+                keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
+                colors = TextFieldDefaults.colors(
+                    focusedContainerColor = Color.Transparent,
+                    unfocusedContainerColor = Color.Transparent,
+                    focusedTextColor = Ink,
+                    unfocusedTextColor = Ink,
+                    cursorColor = Accent,
+                    focusedIndicatorColor = Color.Transparent,
+                    unfocusedIndicatorColor = Color.Transparent,
+                ),
+                modifier = Modifier.weight(1f).height(56.dp)
             )
         }
-        Text(
-            "Search",
-            color = Ink,
-            fontFamily = Serif,
-            fontSize = 28.sp,
-            lineHeight = 33.sp,
-            fontWeight = FontWeight.SemiBold,
-            letterSpacing = (-0.4).sp,
-            modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 12.dp)
-        )
-
-        TextField(
-            value = query,
-            onValueChange = { query = it },
-            singleLine = true,
-            placeholder = { Text("Search every stored edition", color = Faint, fontSize = 14.sp) },
-            keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
-            shape = RoundedCornerShape(999.dp),
-            colors = TextFieldDefaults.colors(
-                focusedContainerColor = Panel2,
-                unfocusedContainerColor = Panel2,
-                focusedTextColor = Ink,
-                unfocusedTextColor = Ink,
-                cursorColor = Accent,
-                focusedIndicatorColor = Color.Transparent,
-                unfocusedIndicatorColor = Color.Transparent,
-            ),
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(start = 20.dp, end = 20.dp, top = 16.dp)
-                .height(52.dp)
-        )
+        Hairline(Modifier.padding(horizontal = 18.dp), color = Ink.copy(alpha = 0.5f))
 
         when {
             query.trim().length < 2 -> {
-                SearchEmpty("Type at least two letters — the whole archive on this phone is searched, not just today.")
+                SearchEmpty("Type at least two letters. The whole archive on this phone is searched, not just today.")
             }
             hits.isEmpty() && !busy -> {
                 SearchEmpty("Nothing in the archive matches “${query.trim()}”.")
             }
             else -> {
                 LazyColumn(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(start = 20.dp, end = 20.dp, top = 16.dp, bottom = 22.dp)
-                        .weight(1f)
-                        .clip(RoundedCornerShape(6.dp))
-                        .background(Panel)
-                        .border(1.dp, Line, RoundedCornerShape(6.dp)),
-                    contentPadding = PaddingValues(vertical = 2.dp)
+                    modifier = Modifier.fillMaxWidth().weight(1f),
+                    contentPadding = PaddingValues(start = 18.dp, end = 18.dp, top = 4.dp, bottom = 24.dp)
                 ) {
-                    itemsIndexed(hits, key = { index, hit -> "$index-${hit.date}" }) { index, hit ->
-                        Column(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .clickable { onOpen(hit.item) }
-                                .padding(horizontal = 16.dp, vertical = 16.dp)
-                        ) {
-                            Text(
-                                "${hit.date} · ${hit.item.source ?: hit.section}",
-                                color = Dim,
-                                fontSize = 12.sp,
-                                fontFamily = Sans
-                            )
-                            Spacer(Modifier.height(4.dp))
-                            Text(
-                                searchHighlight(hit.item.headline ?: hit.item.text ?: "", query),
-                                color = Ink,
-                                fontFamily = Serif,
-                                fontSize = 16.5.sp,
-                                lineHeight = 21.sp,
-                                fontWeight = FontWeight.SemiBold
-                            )
-                            (hit.item.matters ?: hit.item.summary)?.let {
-                                Spacer(Modifier.height(5.dp))
-                                Text(
-                                    searchHighlight(it, query),
-                                    color = Body,
-                                    fontSize = 13.sp,
-                                    lineHeight = 18.sp,
-                                    fontFamily = Sans,
-                                    maxLines = 2
-                                )
-                            }
-                        }
-                        if (index < hits.lastIndex) {
-                            Box(
-                                Modifier
-                                    .fillMaxWidth()
-                                    .height(1.dp)
-                                    .background(Line)
-                            )
-                        }
+                    itemsIndexed(hits, key = { index, hit -> "$index-${hit.date}" }) { _, hit ->
+                        ListEntry(
+                            meta = "${longDate(hit.date)} · ${hit.item.source ?: cleanName(hit.section)}",
+                            headline = searchHighlight(hit.item.headline ?: hit.item.text ?: "", query),
+                            sub = (hit.item.matters ?: hit.item.summary)?.let { searchHighlight(sentenceCase(it), query) },
+                            onClick = { onOpen(hit.item) },
+                        )
                     }
                 }
             }
@@ -252,27 +194,11 @@ private fun SearchEmpty(message: String) {
         Text(
             message,
             color = Dim,
-            fontSize = 14.sp,
-            lineHeight = 21.sp,
-            fontFamily = Sans,
+            fontSize = 15.sp,
+            lineHeight = 22.sp,
+            fontFamily = Serif,
+            fontStyle = androidx.compose.ui.text.font.FontStyle.Italic,
             textAlign = TextAlign.Center
         )
     }
-}
-
-@Composable
-private fun SearchChip(label: String, onClick: () -> Unit) {
-    Text(
-        label,
-        color = Accent,
-        fontSize = 10.5.sp,
-        fontWeight = FontWeight.SemiBold,
-        letterSpacing = 0.8.sp,
-        fontFamily = Sans,
-        modifier = Modifier
-            .clip(RoundedCornerShape(999.dp))
-            .background(Panel2)
-            .clickable { onClick() }
-            .padding(horizontal = 11.dp, vertical = 7.dp)
-    )
 }

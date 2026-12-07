@@ -94,4 +94,33 @@ class Screenshots {
 
     @Test @Config(qualifiers = "w929dp-h864dp-xhdpi")
     fun comingUpInner() = shoot("cat-comingup-inner", false) { category("Coming up", true) }
+
+    private fun bodied(): Pair<Item, String> {
+        val s = feed.sections.first { sec -> sec.items.any { !it.body.isNullOrBlank() && it.image != null } }
+        return s.items.first { !it.body.isNullOrBlank() && it.image != null } to s.name
+    }
+
+    @Test @Config(qualifiers = "w411dp-h891dp-xxhdpi")
+    fun readerDark() = shoot("reader-dark", false) {
+        val (item, section) = bodied()
+        Reader(item = item, edition = feed.date, section = section, siblings = listOf(item)) {}
+    }
+
+    @Test @Config(qualifiers = "w411dp-h891dp-xxhdpi")
+    fun readerLight() = shoot("reader-light", true) {
+        val (item, section) = bodied()
+        Reader(item = item, edition = feed.date, section = section, siblings = listOf(item)) {}
+    }
+
+    @Test @Config(qualifiers = "w411dp-h891dp-xxhdpi")
+    fun savedDark() {
+        val context = androidx.test.core.app.ApplicationProvider.getApplicationContext<android.content.Context>()
+        feed.sections.filter { kindOf(it) == Kind.News }.take(3).forEach { s ->
+            readableStories(s).firstOrNull()?.let { SavedStore.toggle(context, it, feed.date, s.name) }
+        }
+        shoot("saved-dark", false) { SavedScreen(onClose = {}, onOpen = {}) }
+    }
+
+    @Test @Config(qualifiers = "w411dp-h891dp-xxhdpi")
+    fun searchDark() = shoot("search-dark", false) { SearchScreen(onClose = {}, onOpen = {}) }
 }

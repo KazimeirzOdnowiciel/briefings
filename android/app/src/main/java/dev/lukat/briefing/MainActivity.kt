@@ -38,6 +38,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
@@ -376,15 +377,36 @@ private fun LoadingGrid() {
         initialValue = 0.35f, targetValue = 0.85f,
         animationSpec = infiniteRepeatable(tween(950), RepeatMode.Reverse), label = "skeletonAlpha"
     )
-    val block = Panel.copy(alpha = alpha)
-    Column(Modifier.fillMaxSize().padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Row { SunriseMark(30.dp) }
-        Spacer(Modifier.fillMaxWidth().height(250.dp).clip(RoundedCornerShape(6.dp)).background(block))
-        Spacer(Modifier.fillMaxWidth().height(120.dp).clip(RoundedCornerShape(6.dp)).background(block))
-        repeat(2) {
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                Spacer(Modifier.weight(1f).height(190.dp).clip(RoundedCornerShape(6.dp)).background(block))
-                Spacer(Modifier.weight(1f).height(190.dp).clip(RoundedCornerShape(6.dp)).background(block))
+    val block = Panel2.copy(alpha = alpha)
+    // the front page's bones: nameplate, dateline, the lead photo and headline, then index entries
+    Column(Modifier.fillMaxSize().padding(horizontal = 18.dp, vertical = 14.dp)) {
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Center) { SunriseMark(24.dp) }
+        Spacer(Modifier.height(14.dp))
+        HeavyRule()
+        Spacer(Modifier.height(10.dp))
+        Spacer(Modifier.width(180.dp).height(10.dp).background(block))
+        Spacer(Modifier.height(10.dp))
+        Hairline()
+        Spacer(Modifier.height(18.dp))
+        Spacer(Modifier.fillMaxWidth().height(240.dp).background(block))
+        Spacer(Modifier.height(16.dp))
+        repeat(3) { i ->
+            Spacer(Modifier.fillMaxWidth(if (i == 2) 0.6f else 1f).padding(bottom = 10.dp).height(24.dp).background(block))
+        }
+        repeat(3) {
+            Spacer(Modifier.height(16.dp))
+            Hairline()
+            Spacer(Modifier.height(14.dp))
+            Row {
+                Column(Modifier.weight(1f)) {
+                    Spacer(Modifier.width(90.dp).height(9.dp).background(block))
+                    Spacer(Modifier.height(10.dp))
+                    Spacer(Modifier.fillMaxWidth().height(18.dp).background(block))
+                    Spacer(Modifier.height(8.dp))
+                    Spacer(Modifier.fillMaxWidth(0.7f).height(18.dp).background(block))
+                }
+                Spacer(Modifier.width(14.dp))
+                Spacer(Modifier.size(84.dp).background(block))
             }
         }
     }
@@ -397,8 +419,8 @@ private fun LoadingGrid() {
 @OptIn(ExperimentalSharedTransitionApi::class)
 @Composable
 internal fun StoryImage(url: String, storyUrl: String?, thumb: Boolean) {
-    val shape = if (thumb) RoundedCornerShape(4.dp) else RoundedCornerShape(6.dp)
-    val base = if (thumb) Modifier.size(76.dp) else Modifier.fillMaxWidth().height(220.dp)
+    val shape = if (thumb) RoundedCornerShape(2.dp) else RoundedCornerShape(2.dp)
+    val base = if (thumb) Modifier.size(76.dp) else Modifier.fillMaxWidth().height(240.dp)
     val mod = base.clip(shape).background(Line)
     val shared = LocalSharedScope.current
     val anim = LocalAnimScope.current
