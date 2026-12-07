@@ -386,60 +386,66 @@ def feed_lists(recent, run):
 
 
 def write_group(key, names, base, blocks, run, recent=None):
-    sections = "\n\n".join(blocks[n] for n in names if n in blocks)
-    matches = []
     import feeds
-    mine = [n for n in names if n in feeds.FEEDS]
-    if mine:
-        # the feeds named in WHERE TO LOOK, read by code: the writer no longer spends its first turns on them
-        found, failed = feed_lists(recent, run)
-        if found:
-            domains = {u.split("/")[2] for n in mine for u in feeds.FEEDS[n]}
-            sections += ("\n\n<feeds>\n" + feeds.block({n: found.get(n, []) for n in mine},
-                                                       [f for f in failed if f.split(" ")[0] in domains]) + "\n</feeds>")
+    # each section's rules plus the code-fed data that belongs to it, so a retry can carry only its own
+    data = {n: [] for n in names}
+    matches = []
     if "⚽ Football" in names:
         # scorers come from code (ESPN match data), not from whatever a search finds
         try:
             import football_data
             matches = football_data.collect()
-            data = football_data.block(matches)
+            text = football_data.block(matches)
         except Exception as exc:
-            data = f"FOOTBALL DATA unavailable this morning ({type(exc).__name__}): find scorers from match reports."
-        run.log(data.splitlines()[0], f"({len(data.splitlines()) - 1} matches)")
-        sections += "\n\n<football_data>\n" + data + "\n</football_data>"
+            text = f"FOOTBALL DATA unavailable this morning ({type(exc).__name__}): find scorers from match reports."
+        run.log(text.splitlines()[0], f"({len(text.splitlines()) - 1} matches)")
+        data["⚽ Football"].append("<football_data>\n" + text + "\n</football_data>")
     if "📅 Tonight" in names:
         # kick-off and tip-off times come from the fixture APIs, converted to Warsaw time by code
         try:
             import agenda_data
-            data = agenda_data.tonight_block(agenda_data.tonight(now=agenda_data.warsaw(
+            text = agenda_data.tonight_block(agenda_data.tonight(now=agenda_data.warsaw(
                 datetime.datetime.now(datetime.timezone.utc))))
         except Exception as exc:
-            data = f"TONIGHT DATA unavailable this morning ({type(exc).__name__}): use the ESPN scoreboards yourself."
-        run.log(data.splitlines()[0][:60], f"({len(data.splitlines()) - 1} slots)")
-        sections += "\n\n<tonight_data>\n" + data + "\n</tonight_data>"
+            text = f"TONIGHT DATA unavailable this morning ({type(exc).__name__}): use the ESPN scoreboards yourself."
+        run.log(text.splitlines()[0][:60], f"({len(text.splitlines()) - 1} slots)")
+        data["📅 Tonight"].append("<tonight_data>\n" + text + "\n</tonight_data>")
     if "🏀 NBA" in names:
         # the slate, scores and performers come from ESPN's JSON; the writer adds the context
         try:
             import nba_data
-            data = nba_data.block(nba_data.collect())
+            text = nba_data.block(nba_data.collect())
         except Exception as exc:
-            data = f"NBA DATA unavailable this morning ({type(exc).__name__}): use the ESPN scoreboard yourself."
-        run.log(data.splitlines()[0], f"({len(data.splitlines()) - 1} games)")
-        sections += "\n\n<nba_data>\n" + data + "\n</nba_data>"
+            text = f"NBA DATA unavailable this morning ({type(exc).__name__}): use the ESPN scoreboard yourself."
+        run.log(text.splitlines()[0], f"({len(text.splitlines()) - 1} games)")
+        data["🏀 NBA"].append("<nba_data>\n" + text + "\n</nba_data>")
     if "🔜 Coming up" in names:
         # F1 sessions and UEFA nights are known exactly; the writer adds everything else
         try:
             import agenda_data
-            data = agenda_data.block(agenda_data.collect())
+            text = agenda_data.block(agenda_data.collect())
         except Exception as exc:
-            data = f"CALENDAR DATA unavailable this morning ({type(exc).__name__}): check Jolpica and ESPN yourself."
-        run.log(data.splitlines()[0][:60], f"({len(data.splitlines()) - 1} entries)")
-        sections += "\n\n<calendar_data>\n" + data + "\n</calendar_data>"
-    feedback, best = "", {}
+            text = f"CALENDAR DATA unavailable this morning ({type(exc).__name__}): check Jolpica and ESPN yourself."
+        run.log(text.splitlines()[0][:60], f"({len(text.splitlines()) - 1} entries)")
+        data["🔜 Coming up"].append("<calendar_data>\n" + text + "\n</calendar_data>")
+    found, failed = feed_lists(recent, run) if any(n in feeds.FEEDS for n in names) else ({}, [])
+
+    def compose(subset):
+        """The SECTIONS text for these sections: their rules, their data blocks, their feeds."""
+        parts = [blocks[n] for n in subset if n in blocks] + [d for n in subset for d in data.get(n, [])]
+        mine = [n for n in subset if n in feeds.FEEDS]
+        if mine and found:
+            # the feeds named in WHERE TO LOOK, read by code: the writer no longer spends its first turns on them
+            domains = {u.split("/")[2] for n in mine for u in feeds.FEEDS[n]}
+            parts.append("<feeds>\n" + feeds.block({n: found.get(n, []) for n in mine},
+                                                   [f for f in failed if f.split(" ")[0] in domains]) + "\n</feeds>")
+        return "\n\n".join(parts)
+
+    feedback, best, todo = "", {}, list(names)
     for attempt in (1, 2):
-        prompt = fill(prompt_file("researcher.md"), NAMES=", ".join(names), SECTIONS=sections,
+        prompt = fill(prompt_file("researcher.md"), NAMES=", ".join(todo), SECTIONS=compose(todo),
                       FEEDBACK=feedback, **base)
-        prompt = fill(prompt, RECENT=recent_listing(recent or {}, names))
+        prompt = fill(prompt, RECENT=recent_listing(recent or {}, todo))
         try:
             got = split_sections(claude(prompt, run, f"writer[{key}#{attempt}]"))
         except UsageLimit as exc:      # a second attempt would fail the same way
@@ -450,7 +456,7 @@ def write_group(key, names, base, blocks, run, recent=None):
         except Exception as exc:
             run.log(f"writer[{key}] failed:", exc)
             continue
-        canon = {norm(n): n for n in names}  # "🏛 Brussels" and "🏛️ Brussels" are the same section
+        canon = {norm(n): n for n in todo}  # "🏛 Brussels" and "🏛️ Brussels" are the same section
         got = {canon[norm(n)]: v for n, v in got.items() if norm(n) in canon}
         got, repeats = drop_repeats(got, recent or {})
         if repeats:
@@ -459,10 +465,13 @@ def write_group(key, names, base, blocks, run, recent=None):
             if len(lines) >= len(best.get(n, [])):  # ties go to the newer, feedback-driven draft
                 best[n] = lines
         problems = shortfalls(names, best)
-        if not problems:
+        if not problems:   # a section left out on purpose (Tonight with nothing on) is not a shortfall
             break
-        run.log(f"writer[{key}] short:", "; ".join(problems))
-        feedback = ("\nA FIRST DRAFT CAME BACK SHORT. Fix this and return ALL your sections again in full:\n- "
+        # the second attempt rewrites only what fell short (or never came back), not the whole group:
+        # a full redo cost as much as the first draft (Games & Dev alone was short most mornings)
+        todo = [n for n in names if any(p.startswith((n, n.split(" ", 1)[-1])) for p in problems)] or list(names)
+        run.log(f"writer[{key}] short:", "; ".join(problems), f"-> retrying {', '.join(todo)}")
+        feedback = ("\nA FIRST DRAFT OF THESE SECTIONS CAME BACK SHORT. Fix this and return them again in full:\n- "
                     + "\n- ".join(problems) + "\n")
         if repeats:
             feedback += ("These stories already ran earlier this week and were removed; replace them with new ones:\n- "
