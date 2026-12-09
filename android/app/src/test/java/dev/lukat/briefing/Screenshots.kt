@@ -8,6 +8,9 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.ui.unit.dp
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onRoot
 import com.github.takahirom.roborazzi.captureRoboImage
@@ -123,4 +126,35 @@ class Screenshots {
 
     @Test @Config(qualifiers = "w411dp-h891dp-xxhdpi")
     fun searchDark() = shoot("search-dark", false) { SearchScreen(onClose = {}, onOpen = {}) }
+
+    /** The home-screen widget, composed by Glance into RemoteViews and inflated like a launcher would. */
+    @OptIn(androidx.glance.appwidget.ExperimentalGlanceRemoteViewsApi::class)
+    private fun widget(name: String, light: Boolean, w: Int, h: Int) {
+        val context = androidx.test.core.app.ApplicationProvider.getApplicationContext<android.content.Context>()
+        BriefingWidget.clock = { java.time.LocalDateTime.of(2026, 12, 6, 17, 0) }
+        val size = androidx.compose.ui.unit.DpSize(w.dp, h.dp)
+        val views = kotlinx.coroutines.runBlocking {
+            androidx.glance.appwidget.GlanceRemoteViews().compose(context, size) { WidgetFront(feed, true, context) }.remoteViews
+        }
+        shoot(name, light) {
+            androidx.compose.foundation.layout.Box(Modifier.padding(24.dp)) {
+                androidx.compose.ui.viewinterop.AndroidView(
+                    factory = { ctx -> views.apply(ctx, android.widget.FrameLayout(ctx)) },
+                    modifier = Modifier.size(size)
+                )
+            }
+        }
+    }
+
+    @Test @Config(qualifiers = "w425dp-h946dp-xxhdpi")
+    fun widgetLight() = widget("widget-4x4-light", true, 360, 330)
+
+    @Test @Config(qualifiers = "w425dp-h946dp-night-xxhdpi")
+    fun widgetDark() = widget("widget-4x4-dark", false, 360, 330)
+
+    @Test @Config(qualifiers = "w425dp-h946dp-xxhdpi")
+    fun widgetWide() = widget("widget-4x2-light", true, 360, 160)
+
+    @Test @Config(qualifiers = "w425dp-h946dp-night-xxhdpi")
+    fun widgetSmall() = widget("widget-2x2-dark", false, 170, 160)
 }

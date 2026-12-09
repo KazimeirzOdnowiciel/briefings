@@ -22,7 +22,8 @@ After that the app updates itself: an **UPDATE** pill appears when a newer relea
 - Read tracking per story; unseen editions are marked in the date strip
 - Unfolded (OnePlus Open): four-column Today, masthead and catch-up side by side, and two story cards visible at once
 - Offline: every edition is cached as raw JSON, and search covers all of them. Saved stories, light/dark theme, pull-to-refresh
-- Home-screen widget (Glance), 08:45 new-edition notification, sport channel for upsets and overtime
+- Home-screen widget (Glance, broadsheet since 0.48): nameplate and date, the lead headline, an index of sections, and on a tall widget the next kick-offs from Tonight. Screenshotted with the rest (`widget-*.png`, via `GlanceRemoteViews`). Glance keeps only ten children per Row or Column and silently drops the rest, so build it from blocks
+- 08:45 new-edition notification, sport channel for upsets and overtime
 - Deep links `briefing://edition/YYYY-MM-DD`; in-app updates from GitHub releases
 
 ## Build
