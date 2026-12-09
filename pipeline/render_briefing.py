@@ -325,11 +325,26 @@ def _cover_cache():
 _PAGES, _PAGES_LOCK = {}, __import__("threading").Lock()
 
 
+def _fetch_as_browser(url, timeout=20):
+    """The page through curl_cffi with Chrome's TLS fingerprint, for sites whose bot wall refuses
+    Python's client (UPI, Times of Israel, GameSpot, Investing: 403 to urllib, 200 here; measured
+    2026-12-09). phys.org, medicalxpress and pnas.org refuse even this; the Science prompt steers
+    away from them. None when curl_cffi isn't installed or the page still fails."""
+    try:
+        from curl_cffi import requests as cffi
+        r = cffi.get(url, impersonate="chrome", timeout=timeout)
+        if r.status_code == 200 and r.text:
+            return r.text[:1500000], str(r.url)
+    except Exception:
+        pass
+    return None
+
+
 def fetch_page(url, timeout=10):
     """A story page as (html, final url), or None. Covers, bodies and images all read the same
-    page, so it is fetched once per run instead of three times. (phys.org and medicalxpress refuse
-    Python's client and Windows curl alike, by TLS fingerprint; the Science prompt steers away
-    from them instead.)"""
+    page, so it is fetched once per run instead of three times. A refusal or a timeout gets a
+    second try as a browser; 32 of 52 stories that went out without text (2026-11-24..12-08)
+    fetched fine when tried again later, so a first failure is often only a slow moment."""
     with _PAGES_LOCK:
         if url in _PAGES:
             return _PAGES[url]
@@ -338,8 +353,11 @@ def fetch_page(url, timeout=10):
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; daily-briefing)"})
         with urllib.request.urlopen(req, timeout=timeout) as r:
             got = (r.read(1500000).decode("utf-8", "replace"), r.geturl())
+    except urllib.error.HTTPError as exc:
+        if exc.code not in (404, 410):
+            got = _fetch_as_browser(url)
     except Exception:
-        pass
+        got = _fetch_as_browser(url)
     with _PAGES_LOCK:
         _PAGES[url] = got
     return got
@@ -799,8 +817,73 @@ def scrub_body(text):
     return "\n\n".join(out)
 
 
+GITHUB_RE = re.compile(r"https://github\.com/([\w.-]+)/([\w.-]+)/(pull|commit|releases/tag)/([\w.-]+)")
+
+
+def _github_json(path):
+    headers = {"User-Agent": "daily-briefing", "Accept": "application/vnd.github+json"}
+    try:   # the token only lifts the 60-an-hour anonymous limit
+        with open(config.TOKEN_FILE, encoding="utf-8") as fh:
+            headers["Authorization"] = "Bearer " + fh.read().strip()
+    except Exception:
+        pass
+    req = urllib.request.Request("https://api.github.com/repos/" + path, headers=headers)
+    with urllib.request.urlopen(req, timeout=15) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def _markdown_paragraphs(text):
+    """A PR or release description as plain paragraphs: no images, comments, headings or checkboxes."""
+    text = re.sub(r"<!--.*?-->|!\[[^\]]*\]\([^)]*\)|<img[^>]*>", "", text or "", flags=re.S)
+    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)
+    out = []
+    for block in re.split(r"\n\s*\n", text):
+        lines = [re.sub(r"^\s*(?:#+|[-*+]\s+\[[ xX]\]|[-*+]|\d+\.)\s*", "", l).strip() for l in block.splitlines()]
+        para = "; ".join(l for l in lines if l) if len(lines) > 1 else (lines[0] if lines else "")
+        para = re.sub(r"[*_`]{1,2}([^*_`]+)[*_`]{1,2}", r"\1", para).strip()
+        if len(para) >= 20:
+            out.append(para if para.endswith((".", "!", "?", ":")) else para + ".")
+    return out
+
+
+def _github_body(url):
+    """GitHub's page is an app shell with no readable paragraphs, so pull requests, commits and
+    releases (Games & Dev cites them most days) are written up from the API instead."""
+    m = GITHUB_RE.match(url)
+    owner, repo, kind, ref = m.groups()
+    try:
+        if kind == "pull":
+            pr = _github_json(f"{owner}/{repo}/pulls/{ref}")
+            state = (f"merged on {pr['merged_at'][:10]}" if pr.get("merged_at")
+                     else "closed without merging" if pr.get("state") == "closed" else "open")
+            head = (f"Pull request #{ref} to {owner}/{repo} by {pr['user']['login']}, {state}: {pr['title']}. "
+                    f"It changes {pr['changed_files']} file{'s' * (pr['changed_files'] != 1)} "
+                    f"(+{pr['additions']} −{pr['deletions']}).")
+            paras = [head] + _markdown_paragraphs(pr.get("body"))
+        elif kind == "commit":
+            c = _github_json(f"{owner}/{repo}/commits/{ref}")
+            msg = c["commit"]["message"].strip()
+            title, _, rest = msg.partition("\n")
+            files = [f["filename"].rsplit("/", 1)[-1] for f in c.get("files", [])[:6]]
+            head = (f"Commit {ref[:7]} to {owner}/{repo} by {c['commit']['author']['name']} on "
+                    f"{c['commit']['author']['date'][:10]}: {title.rstrip('.')}.")
+            paras = [head] + _markdown_paragraphs(rest)
+            if files:
+                paras.append("Files changed: " + ", ".join(files) + ("…" if len(c.get("files", [])) > 6 else "") + ".")
+        else:
+            rel = _github_json(f"{owner}/{repo}/releases/tags/{ref}")
+            head = f"{owner}/{repo} {rel.get('name') or ref}, released on {(rel.get('published_at') or '')[:10]}."
+            paras = [head] + _markdown_paragraphs(rel.get("body"))
+    except Exception:
+        return None
+    body = "\n\n".join(paras)
+    return body[:2600].rsplit(" ", 1)[0] + "…" if len(body) > 2600 else body
+
+
 def _fetch_body(url):
     """First few paragraphs of the article, for the app's reader view."""
+    if GITHUB_RE.match(url):
+        return _github_body(url)
     got = fetch_page(url)
     if not got:
         return None

@@ -41,9 +41,16 @@ FEEDS = {
                   "https://www.newscientist.com/feed/home/", "https://www.quantamagazine.org/feed/",
                   "https://feeds.arstechnica.com/arstechnica/science", "https://www.theguardian.com/science/rss",
                   "https://www.statnews.com/feed/", "https://www.nasa.gov/feed/"],
-    "🎮 Games & Dev": ["https://www.blender.org/feed/", "https://github.com/goatcorp/Dalamud/releases.atom",
+    "🎮 Games & Dev": ["https://na.finalfantasyxiv.com/lodestone/news/topics.xml",
+                      "https://na.finalfantasyxiv.com/lodestone/news/news.xml",
+                      "https://github.com/goatcorp/Dalamud/commits/master.atom",
+                      "https://github.com/aers/FFXIVClientStructs/commits/main.atom",
+                      "https://www.blender.org/feed/", "https://github.com/goatcorp/Dalamud/releases.atom",
                       "https://devblogs.microsoft.com/dotnet/feed/", "https://unity.com/blog/rss"],
-    "🐉 World of Warcraft Forever": ["https://www.mmo-champion.com/external.php?type=RSS2"],
+    # the blue tracker carries every hotfix update, dev note and CM answer, and a post for each news.blizzard.com article
+    # (the EU tracker only repeats the US posts with the dates written the other way round)
+    "🐉 World of Warcraft Forever": ["https://us.forums.blizzard.com/en/wow/groups/blizzard-tracker/posts.json",
+                                    "https://www.mmo-champion.com/external.php?type=RSS2"],
     "🕹️ Gaming": ["https://www.pcgamer.com/rss/", "https://www.eurogamer.net/feed", "https://www.rockpapershotgun.com/feed",
                  "https://www.videogameschronicle.com/feed/", "https://www.gamesindustry.biz/feed",
                  "https://blog.playstation.com/feed/"],
@@ -62,6 +69,13 @@ FEEDS = {
     "🏎️ F1": ["https://www.formula1.com/en/latest/all.xml", "https://www.autosport.com/rss/f1/news/",
              "https://www.motorsport.com/rss/f1/news/", "https://the-race.com/feed/", "https://www.racefans.net/feed/",
              "https://www.fia.com/rss/press-release"],
+}
+# items of a feed that are never news, dropped before they take a slot
+SKIP_TITLES = {
+    "na.finalfantasyxiv.com/lodestone/news/news.xml": re.compile(
+        r"maintenance|follow-up|technical difficulties|congested|preferred worlds|reservation|known issues", re.I),
+    "github.com/goatcorp/Dalamud/commits": re.compile(r"^(?!Merge pull request)"),   # merges only
+    "github.com/aers/FFXIVClientStructs/commits": re.compile(r"^(?!Merge pull request)"),
 }
 PER_FEED = 12       # newest items kept from one feed
 SECTION_HOURS = {"📌 Long read": 7 * 24}   # a long read need not be from yesterday
@@ -102,6 +116,22 @@ def _when(text):
     return d if d.tzinfo else d.replace(tzinfo=datetime.timezone.utc)
 
 
+def parse_discourse(data, base):
+    """A Discourse posts list (Blizzard's blue tracker) as feed items: the newest post of each topic,
+    with a longer excerpt, since a hotfix post's first lines are the news."""
+    import json
+    out, topics = [], set()
+    for p in json.loads(data).get("posts", []):
+        title = html.unescape(p.get("topic_title") or "")
+        if not title or p.get("topic_id") in topics:
+            continue
+        topics.add(p.get("topic_id"))
+        desc = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", p.get("excerpt") or ""))).strip()
+        out.append({"title": title, "link": base + (p.get("url") or ""), "when": _when(p.get("created_at")),
+                    "desc": desc[:400], "source": f"{p.get('username', '')} (blue post)", "long": True})
+    return out
+
+
 def parse(data):
     """[{title, link, when, desc, source}] from RSS 2.0, RSS 1.0 (RDF) or Atom bytes."""
     root = ET.fromstring(data)
@@ -109,7 +139,9 @@ def parse(data):
     out = []
     for it in items:
         title = _text(_child(it, "title"))
-        link_node = _child(it, "link")
+        # Atom can carry several links: the page is rel="alternate" (or no rel); the Lodestone's first is its picture
+        links = [c for c in it if _local(c.tag) == "link" and c.get("rel") in (None, "alternate")]
+        link_node = links[0] if links else None
         link = ""
         if link_node is not None:
             link = (link_node.get("href") or link_node.text or "").strip()
@@ -133,7 +165,10 @@ def fetch(url):
     try:
         req = urllib.request.Request(url, headers=UA)
         with urllib.request.urlopen(req, timeout=15) as r:
-            return url, parse(r.read()), None
+            data = r.read()
+        if url.endswith("/posts.json"):
+            return url, parse_discourse(data, url.split("/groups/")[0]), None
+        return url, parse(data), None
     except Exception as exc:
         return url, [], f"{type(exc).__name__}: {str(exc)[:80]}"
 
@@ -162,6 +197,9 @@ def collect(sections=None, hours=None, skip_links=(), now=None):
             if err:
                 failed.append(f"{u.split('/')[2]} ({err})")
                 continue
+            skip_rx = next((rx for k, rx in SKIP_TITLES.items() if k in u), None)
+            if skip_rx:
+                items = [i for i in items if not skip_rx.search(i["title"])]
             dated = [i for i in items if i["when"] and since <= i["when"] <= now + datetime.timedelta(hours=1)]
             dated.sort(key=lambda i: i["when"], reverse=True)
             undated = [i for i in items if i["when"] is None][:UNDATED]
@@ -205,7 +243,8 @@ def block(found, failed, now=None):
             when = f"{agenda_data.warsaw(i['when'].astimezone(datetime.timezone.utc)):%a %H:%M}" if i["when"] else "undated"
             src = i["source"] or i["feed"]
             desc = "" if "news.google.com" in i["link"] else i["desc"]   # Google's is the title again
-            desc = desc[:120].rsplit(" ", 1)[0] + "…" if len(desc) > 120 else desc
+            cap = 400 if i.get("long") else 120
+            desc = desc[:cap].rsplit(" ", 1)[0] + "…" if len(desc) > cap else desc
             desc = f" — {desc}" if desc and desc.lower()[:60] != i["title"].lower()[:60] else ""
             title = re.sub(r"\s+-\s+[^-]{2,40}$", "", i["title"]) if "news.google.com" in i["link"] else i["title"]
             link = "" if "news.google.com" in i["link"] else f" — {i['link']}"

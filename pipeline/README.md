@@ -12,7 +12,7 @@ The deterministic parts are Hermes's scripts, ported.
 | Task | When | What |
 |---|---|---|
 | Morning briefing | daily 07:30 (wakes the PC) | `run_daily.py`: context → six writers + editor (Claude) → render → validate → publish → Telegram digest |
-| Canary | daily 08:50 | `canary.py`: Telegram warning if the live site isn't today's edition; web push when it is |
+| Canary | daily 08:50 | `canary.py`: Telegram warning if the live site isn't today's edition; otherwise re-renders for late NBA finals and for stories that went out without text or a photo (republishes only if that changed anything), then web push |
 | Workout reminder | Tue/Wed/Fri/Sat 17:00 | `workout_send.py`: today's Hevy routine |
 | Weekly review | Sun 09:00 | `run_weekly.py`: week in review from the last 7 editions |
 
@@ -28,7 +28,7 @@ Every task runs `pythonw task.py <script>`: no console windows. Output goes to `
 | `briefing_context.py` | Workout (Hevy), market tape (Yahoo, CoinGecko), Dalamud version, standing preferences |
 | `feeds.py` | Reads every section's RSS/Atom feeds in parallel before the writers start; each writer gets its sections' fresh items as `<feeds>` (links that ran this week removed). Keep `FEEDS` in step with WHERE TO LOOK in `prompts/sections.md` |
 | `football_data.py`, `nba_data.py`, `agenda_data.py` | Code-fed facts: results and scorers (ESPN + ekstraklasa.org), the NBA slate, Coming up's sport dates and Tonight's fixtures |
-| `render_briefing.py` | Markdown → dated page, index, archive, RSS, `feed.json`, `editions/<date>.json`, OG card |
+| `render_briefing.py` | Markdown → dated page, index, archive, RSS, `feed.json`, `editions/<date>.json`, OG card. Fetches each story page for the app's reader text and photo; a refused page is retried as Chrome through `curl_cffi` (pip-installed in the system Python; skipped if missing), and GitHub links are written up from the API |
 | `feed_validate.py` | The `feed.json` contract the Android app depends on. A failure blocks the publish |
 | `publish.py` | One commit via the GitHub API, **only the generated files**, never force. Waits until Pages serves it |
 | `tg.py` | Telegram through the Bot API; token and chat id from the briefing home (`.telegram_token`, `.telegram_chat`) |
