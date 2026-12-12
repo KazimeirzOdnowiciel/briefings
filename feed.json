@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:31:19",
- "date": "2026-12-11",
- "greeting": "Good morning — Friday, 11 December 2026.",
- "title": "Gadi Eisenkot becomes Israel's prime minister (day 2)",
- "workout": "💪 Today is a workout day: Friday — Row C: Rate Ladder — 5 x 5 min at rates 20-26. ~60 min, reminder at 17:00. Nothing logged in Hevy yet.",
+ "generated": "2026-12-12T07:30:26",
+ "date": "2026-12-12",
+ "greeting": "Good morning — Saturday, 12 December 2026.",
+ "title": "News is late today: Claude's usage limit ran out (it resets on 13 December at 15:00), so this edition carries only results, markets and the calendar. The news sections come back with the next run",
+ "workout": "💪 Today is a workout day: Saturday — Row D: Long Pyramid — 2-4-6-8-6-4-2 min pieces. ~60 min, reminder at 17:00. Nothing logged in Hevy yet.",
  "audio": null,
- "read_minutes": 13,
+ "read_minutes": 2,
  "sections": [
   {
    "name": "🎯 TL;DR",
@@ -14,239 +14,33 @@
    "items": [
     {
      "type": "story",
-     "headline": "Gadi Eisenkot becomes Israel's prime minister",
+     "headline": "News is late today: Claude's usage limit ran out (it resets on 13 December at 15:00), so this edition carries only results, markets and the calendar. The news sections come back with the next run",
      "summary": null,
      "matters": null,
      "url": null,
      "source": null,
      "image": null,
      "body": null,
-     "day": 2,
-     "paywall": false
-    }
-   ]
-  },
-  {
-   "name": "🌍 World",
-   "kind": "stories",
-   "items": [
-    {
-     "type": "story",
-     "headline": "Gadi Eisenkot becomes Israel's prime minister",
-     "summary": "the Knesset approved his government 58-50 on Thursday, with Ra'am in favour and the Joint List's 11 members abstaining, and he was sworn in at once, replacing Netanyahu.",
-     "matters": "he said \"the war fronts are still open\" with Hamas and Iran, called the two-state principle \"a mistake\", promised an inquiry into 7 October within a week, and Netanyahu moved to the opposition benches vowing to return.",
-     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
-     "source": "aljazeera.com",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1ad6d879f0e-1796921048.jpg",
-     "body": "Israeli Knesset votes 58-50 to install the ex-military chief’s new government, in rebuke of Netanyahu’s tenure.\n\nIsrael’s parliament has voted to approve opposition leader Gadi Eisenkot’s government and unseat Benjamin Netanyahu, ending the most far-right government in the country’s history.\n\nYashar party leader Eisenkot, 66, narrowly won a vote in the 120-member parliament, the Knesset, on Thursday to become Israel’s new prime minister.\n\nFollowing hours of speeches during the Knesset session, 58 lawmakers backed the former military chief while 50 voted against his government. Eleven members abstained and one was absent.\n\nThe new prime minister will also serve as interior minister, with Avigdor Lieberman as defence minister, Yair Golan as national security minister, and Yair Lapid as foreign minister, Eisenkot told parliament.\n\nNetanyahu, who held power for a total of 19 years and was Israel’s longest-serving prime minister, now moves to the opposition benches.\n\nHe faces charges of fraud, bribery and breach of trust in three corruption cases, and had asked to postpone his trials to attend to ministerial duties.\n\nThe former leader addressed parliament in the run-up to the vote on Thursday, accusing Eisenkot’s new government of being based on “lies” and beholden to Israel’s Arab minority.\n\nNetanyahu vowed to return to power. He and members of his bloc sang the Israeli national anthem before leaving the chamber ahead of the official announcement of the vote’s result.\n\nIn his speech earlier in the evening, Eisenkot said, “We must create unity in Israeli society,” and denounced the attacks on Palestinian citizens of Israel.\n\n“I want to speak directly to Israel’s Arab citizens, especially to the children and young people of the Arab community. In recent weeks, you have come under ugly attack. An attack on you … is an attack on who we are as a Jewish and democratic state,” Eisenkot said.\n\nEisenkot also said that his government would form a committee to investigate the October 7, 2023 Hamas attacks “during the first week”.\n\nNetanyahu has faced domestic scrutiny over security failings leading up to October 7 and international criticism for Israel’s genocidal war on Gaza.\n\nEisenkot, a former military chief whose government includes hawkish ministers, said that “the war fronts are still open”, pointing to Hamas in Gaza and the threat from Iran. He called on young Israelis to join the military and promised to stop Iran from gaining nuclear capabilities.\n\nHe has said he sees no imminent need to restart US-Israeli attacks on Iran, for which Netanyahu has lobbied.\n\nIn…",
-     "day": 2,
-     "paywall": false
-    },
-    {
-     "type": "story",
-     "headline": "Australia is hit by a wave of cyber-attacks on major organisations",
-     "summary": "Woolworths, Australia Post, NAB, Bunnings and the Attorney-General's Department have all been affected, with personal data exposed and some systems taken offline.",
-     "matters": "Albanese will press Anthropic, Google and OpenAI on their obligations at the G20 in Miami, announced a National Coordination Mechanism and new privacy laws for next year, and nobody has been named as the attacker.",
-     "url": "https://www.abc.net.au/news/2026-12-11/albanese-to-meet-with-ai-top-bosses/107490202",
-     "source": "abc.net.au",
-     "image": "https://live-production.wcms.abc-cdn.net.au/4d2d3e8e4d205878482228cf2cb7c0e2?impolicy=wcms_watermark_news&cropH=3934&cropW=6994&xPos=624&yPos=208&width=862&height=485&imformat=generic",
-     "body": "Prime Minister Anthony Albanese says he will be meeting with the bosses of Anthropic, Google and Open AI on the sidelines of the G20 leaders' summit.\n\nIt follows calls for Australia to leverage its US relationship to boost defence against cyber attacks.\n\nPrime Minister Anthony Albanese will press the leaders of major artificial intelligence firms on their obligations amid a sharp global surge in cyber attacks when he travels to the United States.\n\nFlanked by business leaders and top cybersecurity experts, Mr Albanese defended his trip as he said he was determined to win the war against attacks occurring every six minutes, on average.\n\nA barrage of cyber attacks has struck over a dozen Australian companies in recent days, including Woolworths, Australia Post, NAB, Bunnings and the Attorney-General's Department, exposing personal data collected and forcing some firms to take their systems offline.\n\nOpposition leader Angus Taylor has repeatedly criticised the government this week for being \"asleep at the wheel\", saying Australia should be leveraging US relationships to access frontier AI models to boost the nation's cyber defence.\n\nTony Burke says businesses will have to prioritise security over continuity of service as AI increases the risk and frequency of data breaches.\n\nToday, the prime minister confirmed he will meet with Anthropic Dario al-Mahdi, Google's Sundar Pichai and OpenAI's Sam Altman on sidelines of the G20 leaders' summit in Miami.\n\n\"I'm going to inform them that the Australian government, when it comes to these companies, expects them to ensure that they're doing what they can as well to not contribute to any of the issues,\" Mr Albanese told reporters.\n\nAwkwardly for Mr Albanese, the summit falls on the first anniversary of the December 14 Bondi terror attack, although he did attend the formal commemorations in Sydney last week.\n\nHe will be dining with US President Donald Trump, who's hosting world leaders at Mar-A-Lago that night.\n\nWith the cyber attacks still affecting stock replenishment on supermarket shelves, Mr Taylor said heading overseas under the circumstances \"is simply not on\" — signalling a rare break in bipartisanship on international engagements.\n\n\"It's right that a prime minister should go to the G20. But we have a crisis on our hands in this country. And this prime minister has completely failed to take control of the crisis,\" Mr Taylor said.\n\nAs he pushes for global AI guardrails, Mr Albanese said the trip had the support of businesses that wanted him to engage.\n\nThe advent of cyber-enabled AI attacks, and \"recursive…",
-     "day": 1,
-     "paywall": false
-    },
-    {
-     "type": "story",
-     "headline": "Putin gives no timeline to end the war in his end-of-year news conference",
-     "summary": "he said Russia would take the whole of Donetsk region and would \"strengthen our military posture for the defence of Kaliningrad\".",
-     "matters": "Zelensky says Ukrainian intelligence has documents showing plans to raise Russian troops in Kaliningrad from about 3,000 to over 40,000, which is unverified, and Putin also questioned France's ability to extend a nuclear umbrella over Europe.",
-     "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference",
-     "source": "euronews.com",
-     "image": "https://images.euronews.com/articles/stories/10/02/90/31/189x106_cmsv2_daa9e696-7db9-5879-b300-6fd221b2b137-10029031.jpg",
-     "body": "During his traditional end-of-year press conference, Russian President Vladimir Putin gave no indication as to when Russia's war on Ukraine might end, said Moscow would bolster its military presence in the Kaliningrad exclave and referenced Russia's nuclear arsenal in a hawkish warning towards Kyiv and the West.\n\nPutin claimed Russian forces held the “strategic initiative” on the battlefield, despite the slow pace of their advance and what analysts have described as a de facto stalemate along the 1,200-kilometre front line.\n\nAsked when the war would end, Putin spoke at length about failed negotiations since Russia's 2022 invasion. He said Russia would take control of all of Ukraine's Donetsk region, adding: \"The question, of course, is when.\"\n\nThe conflict has grown into Europe’s largest since WWII, with Moscow continuing its strikes on Ukraine as winter approaches and tensions with European nations intensify.\n\nRussia’s military losses, which remain officially classified, are believed to be substantial. A recent leak from the Russian statistics agency suggests they could range between 500,000 and 700,000 people.\n\nMeanwhile, Russia’s economy has faced unprecedented pressure since the early stages of the conflict. International sanctions and soaring military expenditure have contributed to economic stagnation and persistent inflation, with more than a third of the national budget now devoted to financing the war.\n\nPutin pledged to reinforce Russia’s military presence in Kaliningrad, the heavily militarised exclave situated between NATO members Poland and Lithuania.\n\n\"We will strengthen our military posture for the defence of Kaliningrad. We will deploy assets there that, I hope, will ensure no one even considers entertaining plans to annex Kaliningrad,\" Putin said.\n\nThe territory has repeatedly been a source of friction between Russia and NATO, with Moscow expressing anger over the alliance’s military exercises near its borders.\n\nTensions escalated over the past week following a fabricated transcript that the Kremlin claimed revealed British and French plans to attack Kaliningrad.\n\nIn an extensive overview of Russia’s nuclear capabilities, Putin emphasised Moscow’s ability to \"destroy\" its adversaries, marking another instance of nuclear rhetoric amid the ongoing war in Ukraine.\n\n\"Our strategic nuclear arsenal is characterised by a very high degree of modernity,\" Putin said.\n\nHe also claimed that Russia’s nuclear stockpile was \"many times larger than the combined potential of all NATO countries put together\" and \"capable of destroying a potential…",
-     "day": 1,
-     "paywall": false
-    },
-    {
-     "type": "story",
-     "headline": "Cyclone Kaani reaches the Maldives after flooding Sri Lanka",
-     "summary": "the Maldives has declared a state of national disaster, and Sri Lanka reports more than 23,000 people affected and over 2,400 evacuated.",
-     "matters": "forecasters have warned it could be the first cyclonic storm to strike the Maldives in nearly 150 years, with waves of 11 to 15 feet and swell surges on several islands.",
-     "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o",
-     "source": "bbc.co.uk",
-     "image": "https://ichef.bbci.co.uk/ace/standard/999/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg",
-     "body": "A cyclone has hit the Maldives on Friday, as the tiny Indian Ocean nation known for luxury tourism declared a state of national disaster.\n\nCyclone Kaani made landfall south of the capital Male, carrying maximum sustained winds of 65-75mph (105-121km/h) with 80mph gusts, the state weather agency said.\n\nMaldivian President Mohamed Muizzu warned of \"significant risks\" to life and property as he placed the country under a state of national disaster on Thursday.\n\nPeople have been advised to stay indoors as 4,000 others have been moved to temporary shelters. The tourism ministry ordered hotels and tour operators to suspend water activities such as diving and snorkeling.\n\nJust days earlier, Kaani brought torrential rains to Sri Lanka, unleashing floods and landslides that forced hundreds to evacuate.\n\nIt is one of two cyclones currently swirling over the Indian Ocean, a rare occurence that has fascinated meteorologists and storm watchers.\n\nKaani and Cyclone Bertrand are located on opposite sides of the equator. No cyclone has ever been observed crossing the equator, but Kaani had come close to doing so.\n\nKaani is expected to weaken through Friday as it moves west through the Maldives, though authorities warn that strong winds and rains are expected to continue.\n\nThe Maldives, made up of around 1,200 low-lying coral islands, is popular among tourists and divers for its pristine beaches, clear waters and marine wildlife.\n\nEarlier this week, authorities said they would shut the only bridge linking Maldives' airport to Malé, its capital, if wind speeds exceed 40mph.\n\nIn Malé, city council workers distributed sandbags to residents people to protect their coastal homes from flooding.\n\nOn Wednesday, the government asked civil servants to work from home to ensure their safety during the storm, but revoked that order one day later, citing the need to keep public services running to help the public manage the disaster.\n\nCopyright © 2026 BBC. The BBC is not responsible for the content of external sites. Read about our approach to external linking.",
-     "day": 1,
-     "paywall": false
-    },
-    {
-     "type": "story",
-     "headline": "Pro-Hezbollah protests in Beirut enter a tenth day",
-     "summary": "roadblocks forced the postponement of a cabinet meeting, and the army fired flares.",
-     "matters": "Lebanon has named Judge Naji al-Dahdah to lead the probe into explosives smuggling, the first concrete step in an investigation that is at the centre of the dispute.",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226",
-     "source": "aljazeera.com",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-1210-1796965144.png",
-     "body": "Pro-Hezbollah protests entered their 10th day in Beirut, with roadblocks forcing a cabinet meeting postponement. Lebanon appointed Judge Naji al-Dahdah to lead the explosives-smuggling probe, marking the first concrete step toward advancing the investigation.",
-     "day": 2,
-     "paywall": false
-    }
-   ]
-  },
-  {
-   "name": "🕹️ Gaming",
-   "kind": "stories",
-   "items": [
-    {
-     "type": "story",
-     "headline": "GTA 6 wins Game of the Year and eight awards at The Game Awards",
-     "summary": "Grand Theft Auto 6 took the top prize at the ceremony in Los Angeles, and VGC counted nearly 60 announcements over the night.",
-     "matters": "it follows the BAFTA longlist, where GTA 6 also led with 12 entries, and it makes the game the year's clear awards favourite.",
-     "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/",
-     "source": "videogameschronicle.com",
-     "image": "https://www.videogameschronicle.com/files/2026/11/56601a04-2026_tga_keyart_16x9-copy-scaled-1.webp",
-     "body": "In a show that saw Grand Theft Auto 6 winning Best Game as expected (as well as another seven awards), a number of big games and other announcements were also revealed.\n\nHere’s the full list of everything that was announced, in the order it was announced, with trailers for all of them.\n\nBioShock: Memento Mori, the fourth game in the BioShock series, was announced. More details are to be confirmed at a later date.\n\nThe original BioShock is getting a remake. The remake, which is being developed by Certain Affinity, will be released in 2028.\n\nThe Witcher 4 is coming in 2028. A new trailer for the game revealed the presence of Geralt, and also revealed that Lady Gaga will play a villain.\n\nDead Rising Wreckoning is coming in 2028. Capcom is setting it in a “movie studio from Hell”.\n\nWitchfire is an RPG shooter that’s been in development for nearly a decade. The “full experience arrives” on February 16, 2027.\n\nA new trailer for Turok Origins was shown. The game is coming in Spring 2027, and will include classic Turok tribute levels.\n\nProject Sanguis is a new game from Shinji Mikami ‘s studio Unbound. It’s also working on two other games, Codename Rain and Lufona: Lior’s Nocturne. All three are being published by Shift Up.\n\n007 First Light is getting new story missions in February 2027. One mission, Crown of Aleph, will star Doja Cat.\n\nSwitch 2 exclusive The Duskbloods got a new trailer, as well as a March 18 release date.\n\nA very short teaser trailer was shown for The Lord of the Rings: Legolas. The game’s being developed by Crystal Dynamics.\n\nA trailer for Wizards of the Coast’s Exodus was shown. A demo for the game is available now.\n\nA trailer for an animated Valorant movie called Operation Nightfall was shown. It’s coming in January.\n\nA trailer was shown for Vindictus: Defying Fate. A beta will run from January 6-13.\n\nA new story trailer was shown for God of War Laufey. As previously announced, the delayed game will release on May 20.\n\nResident Evil Fragments is a nine-episode animated series covering stories from Resident Evil 0 to Requiem. It’s coming in 2027.\n\nThe Simpsons Hit & Run remake has been confirmed in a trailer parodying The Game Awards.\n\nA new trailer for Tomb Raider Legacy of Atlantis was revealed, as well as the revelation that it will contain extra sections set in the present day, with the main remake played through flashbacks.\n\nA new trailer for Lords of the Fallen 2 was shown. It was confirmed that the game will be released on April 29.\n\nHazelight showed a teaser for its next game, a sequel to It Takes Two called It Takes Another Two.…",
-     "day": 1,
-     "paywall": false
-    },
-    {
-     "type": "story",
-     "headline": "The Game Awards fix dates for several 2027 releases",
-     "summary": "Witchfire launches in full on 16 February, Metro 2039 on 4 February, Lords of the Fallen 2 on 29 April, Injustice 3 on 27 April and God of War Laufey on 20 May, while Resident Evil Code Veronica arrives in fall 2027 and Until Dawn 2 on 28 January.",
-     "matters": "The Witcher 4 and a BioShock remake were shown only with a 2028 window, and the Star Wars: Knights of the Old Republic remake was listed for 2027 on Game Pass at launch, with no date.",
-     "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/",
-     "source": "videogameschronicle.com",
-     "image": "https://www.videogameschronicle.com/files/2026/11/56601a04-2026_tga_keyart_16x9-copy-scaled-1.webp",
-     "body": "In a show that saw Grand Theft Auto 6 winning Best Game as expected (as well as another seven awards), a number of big games and other announcements were also revealed.\n\nHere’s the full list of everything that was announced, in the order it was announced, with trailers for all of them.\n\nBioShock: Memento Mori, the fourth game in the BioShock series, was announced. More details are to be confirmed at a later date.\n\nThe original BioShock is getting a remake. The remake, which is being developed by Certain Affinity, will be released in 2028.\n\nThe Witcher 4 is coming in 2028. A new trailer for the game revealed the presence of Geralt, and also revealed that Lady Gaga will play a villain.\n\nDead Rising Wreckoning is coming in 2028. Capcom is setting it in a “movie studio from Hell”.\n\nWitchfire is an RPG shooter that’s been in development for nearly a decade. The “full experience arrives” on February 16, 2027.\n\nA new trailer for Turok Origins was shown. The game is coming in Spring 2027, and will include classic Turok tribute levels.\n\nProject Sanguis is a new game from Shinji Mikami ‘s studio Unbound. It’s also working on two other games, Codename Rain and Lufona: Lior’s Nocturne. All three are being published by Shift Up.\n\n007 First Light is getting new story missions in February 2027. One mission, Crown of Aleph, will star Doja Cat.\n\nSwitch 2 exclusive The Duskbloods got a new trailer, as well as a March 18 release date.\n\nA very short teaser trailer was shown for The Lord of the Rings: Legolas. The game’s being developed by Crystal Dynamics.\n\nA trailer for Wizards of the Coast’s Exodus was shown. A demo for the game is available now.\n\nA trailer for an animated Valorant movie called Operation Nightfall was shown. It’s coming in January.\n\nA trailer was shown for Vindictus: Defying Fate. A beta will run from January 6-13.\n\nA new story trailer was shown for God of War Laufey. As previously announced, the delayed game will release on May 20.\n\nResident Evil Fragments is a nine-episode animated series covering stories from Resident Evil 0 to Requiem. It’s coming in 2027.\n\nThe Simpsons Hit & Run remake has been confirmed in a trailer parodying The Game Awards.\n\nA new trailer for Tomb Raider Legacy of Atlantis was revealed, as well as the revelation that it will contain extra sections set in the present day, with the main remake played through flashbacks.\n\nA new trailer for Lords of the Fallen 2 was shown. It was confirmed that the game will be released on April 29.\n\nHazelight showed a teaser for its next game, a sequel to It Takes Two called It Takes Another Two.…",
-     "day": 1,
-     "paywall": false
-    },
-    {
-     "type": "story",
-     "headline": "Activision's The Simpsons: Hit & Run remake is confirmed for summer 2027",
-     "summary": "Beenox is the developer, with 20th Century Games publishing on PC, Xbox Series X/S, PS5 and Switch 2.",
-     "matters": "Activision plans to share more on World Simpsons Day, 19 April 2027, and it released before-and-after screenshots of the remake.",
-     "url": "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/",
-     "source": "videogameschronicle.com",
-     "image": "https://www.videogameschronicle.com/files/2026/12/simps-side.jpg",
-     "body": "More information has been revealed about The Simpsons: Hit & Run remake, following its announcement at The Game Awards.\n\nActivision has confirmed that it will be publishing the game in collaboration with 20th Century Games, “bringing the 2003 edition’s iconic open-world driving mayhem to Springfield with memorable missions, familiar faces and the irreverent comedy of The Simpsons”.\n\nDevelopment of the game is being handled by Beenox, the Activision-owned subsidiary which already has experience of working on remakes.\n\nBeenox was the developer behind the critically acclaimed Crash Team Racing Nitro-Fueled, a remake of the PS1 game Crash Team Racing.\n\nThe studio has also contributed to series in the Crash Bandicoot, Tony Hawk’s Pro Skater and Call of Duty series.\n\nTo show how detailed the new game looks compared to the original, Activision has shared a number of before and after images from one of the game’s in-engine cutscenes:\n\nThe Simpsons: Hit & Run will be released on Xbox Series X/S, Switch 2, PS5 and PC, and is set for a Summer 2027 release.\n\nActivision says more information will follow on World Simpsons Day, which is on April 19, 2027.\n\nWe sometimes publish affiliate links on VGC. For more information read our affiliate linking policy.\n\nScottish games journalist and author with 18 years of experience, formerly of Official Nintendo Magazine UK & CVG.\n\nNo part of this site or its content may be reproduced without the permission of the copyright holder.",
-     "day": 1,
-     "paywall": false
-    },
-    {
-     "type": "story",
-     "headline": "Saudi Arabia's PIF is reported to be nearing a deal to fold EA into Savvy Games Group",
-     "summary": "the Financial Times reported on 8 December that PIF could announce the move in the coming weeks, with no final decision taken and regulatory approval still required.",
-     "matters": "Andrew Wilson would stay EA's chief executive and lead the combined business, but no terms or changes to studios or releases have been disclosed.",
-     "url": "https://www.pcgamer.com/uk/gaming-industry/saudi-arabia-reportedly-looking-at-merging-electronic-arts-with-savvy-games-group/",
-     "source": "pcgamer.com",
-     "image": "https://cdn.mos.cms.futurecdn.net/h2muAotoKTzjaAGBxJZsFU.jpg",
-     "body": "Earn badges by reading articles, leaving comments, and taking quizzes. Show off your website-using chops!\n\nFinding the best discounts on PC gaming hardware has never been more important. Check out our handpicked hardware deals.\n\nPrices were correct when checked but can change. We may earn a commission when you buy through these links.\n\nKeep up to date with the most important stories and the best deals, as picked by the PC Gamer team.\n\nKeep up to date with the most important stories and the best deals, as picked by the PC Gamer team.\n\nYour weekly update on everything you could ever want to know about the games you already love, games we know you're going to love in the near future, and tales from the communities that surround them.\n\nGet full access to premium articles, exclusive features and a growing list of member rewards.\n\nA]:text-inherit [&>a]:underline\"> When you purchase through links on our site, we may earn an affiliate commission. Here’s how it works.\n\nWith Electronic Arts now almost fully owned by Saudi Arabia's Public Investment Fund, a Bloomberg report says the wealth fund is now giving thought to merging it with the PIF's other gaming crown jewel, Savvy Games Group.\n\nNo decisions have been made at this point, according to the report, which also says that any potential merger would likely wait until the completion of the PIF's acquisition of Chinese mobile gaming company Moonton for $6 billion, a deal that was announced in March. The proposed merger would also have to overcome various regulatory hurdles.\n\nFrom the perspective of the PIF, and by extension Saudi Arabia—the fund's chairman is Mohammed bin Salman, the de facto ruler of the nation—a merger would seem to make sense. Savvy Games Group is a behemoth in its own right, with subsidiaries including esports org ESL Faceit Group, Pokémon Go publisher Scopely, and—soon—Moonton. Bringing that and EA's own significant operations under one umbrella would presumably simplify the PIF's gaming strategy going forward.\n\nThe PIF may also be motivated to make a merger by the fact that money, even for the ever-flush Saudi kingdom, is getting a bit tight. Mergers typically result in the elimination of duplicated operations and services, and their related expenses. As we've seen many times in the past, that means layoffs: EA employees are already bracing for deep cuts as the company moves to take on the $18 billion debt load incurred as a result of the PIF's acquisition of the company earlier this year, and it's not unreasonable to think that the new Saudi owners would be looking for other ways to pare…",
      "day": 1,
      "paywall": false
     }
    ]
   },
   {
-   "name": "🏛️ Brussels",
+   "name": "💰 Money",
    "kind": "stories",
    "items": [
     {
      "type": "story",
-     "headline": "Commission publishes its European Product Act package",
-     "summary": "it released a Q&A, a factsheet and Executive Vice-President Séjourné's remarks on 10 December, framing the act as the follow-up to \"a great law for our defence\".",
-     "matters": "earlier reporting described a draft with Commission enforcement powers, automated takedown notices to online marketplaces and a digital product passport, so check the final text for how it treats software and what it asks of marketplaces.",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2739",
-     "source": "ec.europa.eu",
+     "headline": "WIG20 4,007.5 · USD/PLN 4.161 (+2.05%) · EUR/PLN 4.478 (+0.83%) · BTC $47,598 (+2.1%) · Brent $84.77 (-6.0%)",
+     "summary": null,
+     "matters": null,
+     "url": null,
+     "source": null,
      "image": null,
      "body": null,
      "day": 1,
      "paywall": false
-    },
-    {
-     "type": "story",
-     "headline": "EU institutions reach a political agreement on the digital euro",
-     "summary": "the Commission welcomed a deal that lays the foundation for the digital euro while safeguarding the use of cash.",
-     "matters": "DW describes it as Europe's answer to its dependence on US payment systems, so anyone building payments or wallet integrations in the EU now has a clearer direction, though the agreed terms still have to be formally adopted.",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
-     "source": "ec.europa.eu",
-     "image": null,
-     "body": null,
-     "day": 1,
-     "paywall": false
-    },
-    {
-     "type": "story",
-     "headline": "The ECR's shadow rapporteur warns the Digital Networks Act risks a two-tier telecoms market",
-     "summary": "in a Euractiv interview, the MEP says 5G rollouts must come before roaming reform.",
-     "matters": "the file sets the rules for network operators and connectivity in the EU, so its final shape affects the infrastructure that online services depend on.",
-     "url": "https://www.rapporteur.com/news/interview-key-lawmakers-telecom-plan-risks-two-tier-market-says-mep/",
-     "source": "rapporteur.com",
-     "image": "https://www.rapporteur.com/content/uploads/2026/12/20260917_EP-209988A_PBU_LD_0265-SMALL-1182x788.jpg",
-     "body": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab corporis deserunt exercitationem in itaque rerum ullam voluptates. Asperiores at consectetur dolores harum magnam maiores possimus quam veniam voluptatum. Alias, iusto laudantium neque perspiciatis similique tenetur!\n\nA concise daily dose of news and analysis from the European institutions and national capitals. The only read you need to stay on top of EU politics.",
-     "day": 1,
-     "paywall": false
-    }
-   ]
-  },
-  {
-   "name": "🔜 Coming up",
-   "kind": "agenda",
-   "items": [
-    {
-     "type": "event",
-     "date": "2026-12-12",
-     "time": "02:00",
-     "text": "🏀 NBA Cup final, Celtics v Spurs at Hinkle Fieldhouse in Indianapolis (Friday 8 pm ET, on Prime)",
-     "note": "the season's first trophy, and the game does not count toward the regular season",
-     "url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule"
-    },
-    {
-     "type": "event",
-     "date": "2026-12-12",
-     "time": "12:00",
-     "text": "🧜‍♀️ Tram parade from the Mokotów depot for 160 years of Warsaw trams",
-     "note": "19 trams run via Puławska, Marszałkowska and the Śląsko-Dąbrowski and Poniatowski bridges",
-     "url": "https://warszawa19115.pl/-/wielka-parada-z-okazji-160-lecia-tramwajow-w-warszawie"
-    },
-    {
-     "type": "event",
-     "date": "2026-12-17",
-     "time": "21:00",
-     "text": "⚽ Conference League: Ajax Amsterdam v Getafe and Atalanta v Mjällby AIF, plus 16 more",
-     "note": "18 matches, kick-offs 21:00",
-     "url": "https://www.espn.com/soccer/fixtures/_/date/20261217/league/uefa.europa.conf"
-    },
-    {
-     "type": "event",
-     "date": "2026-12-17",
-     "time": null,
-     "text": "💰 ECB rate decision, with Lagarde's press conference",
-     "note": "the last meeting of 2026",
-     "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
-    },
-    {
-     "type": "event",
-     "date": "2026-12-17",
-     "time": null,
-     "text": "💰 Bank of England rate decision",
-     "note": "the last scheduled decision of the year, on a day when central banks cluster",
-     "url": "https://forexfundamentals.com/economic-calendar/boe/2026-12-17"
-    },
-    {
-     "type": "event",
-     "date": "2026-12-17",
-     "time": null,
-     "text": "💻 Micron reports fiscal Q1 results after the US close, call at 2:30 pm Mountain",
-     "note": "a read on memory-chip demand from the AI buildout",
-     "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
-    },
-    {
-     "type": "event",
-     "date": "2026-12-18",
-     "time": null,
-     "text": "🎬 \"Avengers: Doomsday\" and \"Dune: Part Three\" open on the same day",
-     "note": "the head-to-head \"Dunesday\" clash for the opening weekend",
-     "url": "https://www.slashfilm.com/2114110/dunesday-avengers-doomsday-dune-3-december-18-2026-guide"
     }
    ]
   },
@@ -256,15 +50,41 @@
    "items": [
     {
      "type": "note",
-     "text": "Ekstraklasa — Wisła Płock v Raków Częstochowa, 18:00"
+     "text": "Ekstraklasa — Wieczysta Kraków v Radomiak Radom, 14:45"
     },
     {
      "type": "note",
-     "text": "Bundesliga — Hamburg SV v Schalke 04, 20:30"
+     "text": "Bundesliga — Borussia Dortmund v FC Augsburg, FC Cologne v RB Leipzig, SC Paderborn 07 v SV Elversberg, VfB Stuttgart v 1. FC Union Berlin, 15:30"
     },
     {
      "type": "note",
-     "text": "Ekstraklasa — Legia Warszawa v Pogoń Szczecin, 20:30"
+     "text": "Premier League — Fulham v Brentford, Ipswich Town v Newcastle United, Liverpool v Leeds United, 16:00"
+    },
+    {
+     "type": "note",
+     "text": "La Liga — Villarreal v Rayo Vallecano, 16:15"
+    },
+    {
+     "type": "note",
+     "text": "Ekstraklasa — Motor Lublin v Widzew Łódź, 17:30"
+    },
+    {
+     "type": "note",
+     "text": "Ekstraklasa — Śląsk Wrocław v Górnik Zabrze, 20:15"
+    }
+   ]
+  },
+  {
+   "name": "🔜 Coming up",
+   "kind": "agenda",
+   "items": [
+    {
+     "type": "event",
+     "date": "2026-12-17",
+     "time": "21:00",
+     "text": "⚽ Conference League: Ajax Amsterdam v Getafe and Atalanta v Mjällby AIF, plus 16 more",
+     "note": "18 matches, kick-offs 21:00",
+     "url": "https://www.espn.com/soccer/fixtures/_/date/20261217/league/uefa.europa.conf"
     }
    ]
   },
@@ -275,157 +95,13 @@
     {
      "type": "score",
      "group": null,
-     "home": "Knicks",
-     "away": "Hornets",
-     "home_score": 114,
-     "away_score": 103,
+     "home": "Celtics",
+     "away": "Spurs",
+     "home_score": 94,
+     "away_score": 84,
      "home_scorers": null,
      "away_scorers": null,
-     "note": "Towns 33 pts, 10 reb, 6 ast, 3 stl; Coby White led Charlotte with 21 pts, 9 ast",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": null,
-     "home": "Bulls",
-     "away": "Magic",
-     "home_score": 106,
-     "away_score": 101,
-     "home_scorers": null,
-     "away_scorers": null,
-     "note": "Giddey 18 pts, 8 reb; Kevin Porter Jr. had 24 pts for Orlando",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": null,
-     "home": "Wizards",
-     "away": "Pacers",
-     "home_score": 106,
-     "away_score": 105,
-     "home_scorers": null,
-     "away_scorers": null,
-     "note": "one-point finish, Trae Young 26 pts, 12 ast; Siakam had 20 pts, 6 reb for Indiana",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": null,
-     "home": "Pistons",
-     "away": "76ers",
-     "home_score": 110,
-     "away_score": 93,
-     "home_scorers": null,
-     "away_scorers": null,
-     "note": "Ausar Thompson 12 pts, 11 reb, 7 ast; Maxey had 19 pts for Philadelphia",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": null,
-     "home": "Nets",
-     "away": "Pelicans",
-     "home_score": 121,
-     "away_score": 116,
-     "home_scorers": null,
-     "away_scorers": null,
-     "note": "OT, Randle 32 pts, 6 reb, 3 stl; Zion Williamson had 31 pts, 6 ast, 4 stl in defeat",
-     "flag": "OT"
-    },
-    {
-     "type": "score",
-     "group": null,
-     "home": "Heat",
-     "away": "Cavaliers",
-     "home_score": 139,
-     "away_score": 89,
-     "home_scorers": null,
-     "away_scorers": null,
-     "note": "50-point blowout, Adebayo 20 pts, 11 reb, 6 ast; Donovan Mitchell had 20 pts for Cleveland",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": null,
-     "home": "Raptors",
-     "away": "Bucks",
-     "home_score": 130,
-     "away_score": 119,
-     "home_scorers": null,
-     "away_scorers": null,
-     "note": "Barnes 27 pts, 6 reb, 11 ast, 3 blk; Tyler Herro had 25 pts, 7 ast for Milwaukee",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": null,
-     "home": "Mavericks",
-     "away": "Trail Blazers",
-     "home_score": 129,
-     "away_score": 95,
-     "home_scorers": null,
-     "away_scorers": null,
-     "note": "34-point win, Cooper Flagg 25 pts, 8 reb, 10 ast, 3 stl; Deni Avdija had 27 pts, 9 reb for Portland",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": null,
-     "home": "Thunder",
-     "away": "Suns",
-     "home_score": 123,
-     "away_score": 104,
-     "home_scorers": null,
-     "away_scorers": null,
-     "note": "Ajay Mitchell 25 pts; Dillon Brooks scored 33 pts for Phoenix in defeat",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": null,
-     "home": "Warriors",
-     "away": "Nuggets",
-     "home_score": 142,
-     "away_score": 117,
-     "home_scorers": null,
-     "away_scorers": null,
-     "note": "Yaxel Lendeborg 25 pts, 9 reb, 8 ast; Jamal Murray had 17 pts, 7 ast for Denver",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": null,
-     "home": "Jazz",
-     "away": "Lakers",
-     "home_score": 120,
-     "away_score": 119,
-     "home_scorers": null,
-     "away_scorers": null,
-     "note": "one-point win in Los Angeles, Keyonte George 26 pts, 13 ast; Austin Reaves had 34 pts, 7 ast, 4 stl for the Lakers",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": null,
-     "home": "Kings",
-     "away": "Timberwolves",
-     "home_score": 109,
-     "away_score": 106,
-     "home_scorers": null,
-     "away_scorers": null,
-     "note": "Darius Acuff Jr. 29 pts, 8 reb, 7 ast; Ayo Dosunmu had 21 pts for Minnesota",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": null,
-     "home": "Rockets",
-     "away": "Clippers",
-     "home_score": 127,
-     "away_score": 113,
-     "home_scorers": null,
-     "away_scorers": null,
-     "note": "Kevin Durant 33 pts, 8 ast; Darius Garland had 22 pts, 7 ast for the Clippers",
+     "note": "Paul George 22 pts, 6 reb for Boston; San Antonio's Victor Wembanyama had 30 pts, 14 reb.",
      "flag": null
     }
    ],
@@ -694,27 +370,27 @@
       ],
       [
        "2",
-       "Shai Gilgeous-Alexander",
-       "OKC",
-       "31.6"
-      ],
-      [
-       "3",
        "Victor Wembanyama",
        "SA",
        "31.6"
       ],
       [
+       "3",
+       "Shai Gilgeous-Alexander",
+       "OKC",
+       "31.3"
+      ],
+      [
        "4",
        "Scottie Barnes",
        "TOR",
-       "29.1"
+       "29.0"
       ],
       [
        "5",
        "Giannis Antetokounmpo",
        "MIA",
-       "28.5"
+       "28.1"
       ]
      ],
      "align": "lllr"
@@ -733,7 +409,7 @@
        "1",
        "Karl-Anthony Towns",
        "NY",
-       "13.3"
+       "13.1"
       ],
       [
        "2",
@@ -745,7 +421,7 @@
        "3",
        "Giannis Antetokounmpo",
        "MIA",
-       "12.9"
+       "12.4"
       ],
       [
        "4",
@@ -755,8 +431,8 @@
       ],
       [
        "5",
-       "Nikola Jokic",
-       "DEN",
+       "Walker Kessler",
+       "LAL",
        "11.2"
       ]
      ],
@@ -774,27 +450,27 @@
      "rows": [
       [
        "1",
-       "Josh Giddey",
-       "CHI",
+       "Trae Young",
+       "WSH",
        "9.1"
       ],
       [
        "2",
-       "Trae Young",
-       "WSH",
-       "9.0"
+       "Josh Giddey",
+       "CHI",
+       "8.9"
       ],
       [
        "3",
        "Nikola Jokic",
        "DEN",
-       "9.0"
+       "8.9"
       ],
       [
        "4",
        "Davion Mitchell",
        "MIA",
-       "8.9"
+       "8.7"
       ],
       [
        "5",
@@ -884,8 +560,8 @@
       ],
       [
        "5",
-       "Aday Mara",
-       "OKC",
+       "Daniel Gafford",
+       "DAL",
        "1.6"
       ]
      ],
@@ -905,7 +581,7 @@
        "1",
        "Stephen Curry",
        "GS",
-       "4.7"
+       "4.8"
       ],
       [
        "2",
@@ -921,8 +597,8 @@
       ],
       [
        "4",
-       "Tristan da Silva",
-       "ORL",
+       "Klay Thompson",
+       "MIA",
        "3.6"
       ],
       [
@@ -942,613 +618,91 @@
    "items": [
     {
      "type": "score",
-     "group": "Europa League",
-     "home": "Anderlecht",
-     "away": "TSG Hoffenheim",
-     "home_score": 1,
-     "away_score": 4,
-     "home_scorers": [
-      "Maamar 90'+2'"
-     ],
-     "away_scorers": [
-      "Hlozek 22'",
-      "Asllani 29'",
-      "Asllani 43'",
-      "Asllani 55'"
-     ],
-     "note": "Asllani scored a hat-trick",
+     "group": "La Liga",
+     "home": "Elche",
+     "away": "Sevilla",
+     "home_score": 0,
+     "away_score": 0,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "goalless",
      "flag": null
     },
     {
      "type": "score",
-     "group": "Europa League",
-     "home": "Ararat-Armenia",
-     "away": "NEC Nijmegen",
+     "group": "Serie A",
+     "home": "Udinese",
+     "away": "Frosinone",
      "home_score": 2,
      "away_score": 3,
      "home_scorers": [
-      "França 6'",
-      "França 35'"
+      "Abankwah 32'",
+      "Zaniolo 75'"
      ],
      "away_scorers": [
-      "Lebreton 32'",
-      "Sierhuis 72'",
-      "Linssen 89'"
+      "Ghedjemis 3'",
+      "Schmid 10'",
+      "Monterisi 90'+3'"
      ],
-     "note": "Linssen's 89th-minute goal won it after the sides were level at 2-2",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Europa League",
-     "home": "AZ Alkmaar",
-     "away": "SK Sturm Graz",
-     "home_score": 1,
-     "away_score": 0,
-     "home_scorers": [
-      "Kovács 82'"
-     ],
-     "away_scorers": null,
      "note": null,
      "flag": null
     },
     {
      "type": "score",
-     "group": "Europa League",
-     "home": "Hapoel Be'er",
-     "away": "Juventus",
+     "group": "Bundesliga",
+     "home": "Hamburg SV",
+     "away": "Schalke 04",
      "home_score": 1,
-     "away_score": 5,
+     "away_score": 3,
      "home_scorers": [
-      "João Victor 87'"
+      "Bornauw 83'"
      ],
      "away_scorers": [
-      "Ekhator 1'",
-      "González 7'",
-      "Kolo Muani 32'",
-      "Ekhator 53'",
-      "Kolo Muani 80'"
+      "Karaman 10'",
+      "Sylla 11'",
+      "Hee-Chan 45'+4'"
      ],
-     "note": "Ekhator and Kolo Muani scored twice each",
+     "note": null,
      "flag": null
     },
     {
      "type": "score",
-     "group": "Europa League",
-     "home": "Jagiellonia Bialystok",
-     "away": "Crystal Palace",
-     "home_score": 2,
+     "group": "Ligue 1",
+     "home": "AJ Auxerre",
+     "away": "Toulouse",
+     "home_score": 1,
+     "away_score": 1,
+     "home_scorers": [
+      "Tapé 79' (og)"
+     ],
+     "away_scorers": [
+      "Diallo 49'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Ekstraklasa",
+     "home": "Wisła Płock",
+     "away": "Raków Częstochowa",
+     "home_score": 1,
      "away_score": 2,
-     "home_scorers": [
-      "Sow 22'",
-      "Szmyt 45'+5' (pen)"
-     ],
-     "away_scorers": [
-      "Strand Larsen 16'",
-      "Nketiah 64'"
-     ],
-     "note": "Nketiah levelled after Jagiellonia had led 2-1",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Europa League",
-     "home": "Marseille",
-     "away": "Celta Vigo",
-     "home_score": 1,
-     "away_score": 1,
-     "home_scorers": [
-      "Paixão 74' (pen)"
-     ],
-     "away_scorers": [
-      "Álvarez 70'"
-     ],
-     "note": "Paixão's penalty levelled it four minutes after Celta went ahead",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Europa League",
-     "home": "NK Celje",
-     "away": "Olympiacos",
-     "home_score": 1,
-     "away_score": 1,
-     "home_scorers": [
-      "Verbic 25'"
-     ],
-     "away_scorers": [
-      "Jota Silva 48'"
-     ],
-     "note": null,
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Europa League",
-     "home": "Omonia Nicosia",
-     "away": "Celtic",
-     "home_score": 2,
-     "away_score": 3,
-     "home_scorers": [
-      "Tankovic 11'",
-      "Ewandro 34'"
-     ],
-     "away_scorers": [
-      "Durán 23'",
-      "Yang Hyun-Jun 48'",
-      "Høgh 89' (pen)"
-     ],
-     "note": "Høgh's penalty in the 89th minute won it after it was 2-2",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Europa League",
-     "home": "Stade Rennais",
-     "away": "Dinamo Zagreb",
-     "home_score": 2,
-     "away_score": 1,
-     "home_scorers": [
-      "Szymanski 60'",
-      "Lepaul 80' (pen)"
-     ],
-     "away_scorers": [
-      "Rodríguez 15'"
-     ],
-     "note": "Rennes came from behind",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Europa League",
-     "home": "AC Milan",
-     "away": "Sunderland",
-     "home_score": 3,
-     "away_score": 0,
-     "home_scorers": [
-      "Ramos 12'",
-      "Jashari 34'",
-      "Camarda 38'"
-     ],
-     "away_scorers": null,
-     "note": "Milan scored all three before half-time",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Europa League",
-     "home": "AFC Bournemouth",
-     "away": "Viktoria Plzen",
-     "home_score": 2,
-     "away_score": 3,
-     "home_scorers": [
-      "Kroupi 7'",
-      "Adli 40'"
-     ],
-     "away_scorers": [
-      "Kabongo 17'",
-      "Prebsl 46'",
-      "Paliscák 66'"
-     ],
-     "note": "Plzen came from behind to win away",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Europa League",
-     "home": "Bayer Leverkusen",
-     "away": "Besiktas",
-     "home_score": 4,
-     "away_score": 0,
-     "home_scorers": [
-      "Moreira 18'",
-      "Kofane 55'",
-      "Quansah 86'",
-      "Quansah 90'+1'"
-     ],
-     "away_scorers": null,
-     "note": "Quansah scored twice late",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Europa League",
-     "home": "Benfica",
-     "away": "OFI Crete",
-     "home_score": 6,
-     "away_score": 1,
-     "home_scorers": [
-      "Pavlidis 6'",
-      "Echeverri 12'",
-      "Bah 29'",
-      "Aursnes 49'",
-      "Schjelderup 52'",
-      "Lukébakio 82'"
-     ],
-     "away_scorers": [
-      "Fountas 66'"
-     ],
-     "note": null,
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Europa League",
-     "home": "Lech Poznan",
-     "away": "Ferencvaros",
-     "home_score": 2,
-     "away_score": 1,
-     "home_scorers": [
-      "Agnero 5'",
-      "Raemaekers 56' (og)"
-     ],
-     "away_scorers": [
-      "Joseph 37'"
-     ],
-     "note": "Lech's winner was an own goal",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Europa League",
-     "home": "Levski Sofia",
-     "away": "Lillestrom",
-     "home_score": 3,
-     "away_score": 3,
-     "home_scorers": [
-      "Serginho 7'",
-      "El Moubarik 49'",
-      "Dimitrov 89'"
-     ],
-     "away_scorers": [
-      "Olsen 21'",
-      "Ibrahimaj 71'",
-      "Nyheim 76'"
-     ],
-     "note": "Dimitrov's 89th-minute goal rescued a point after Lillestrom led 3-2",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Europa League",
-     "home": "Lyon",
-     "away": "Union St.-Gilloise",
-     "home_score": 2,
-     "away_score": 2,
-     "home_scorers": [
-      "Boudache 33'",
-      "Tolisso 62'"
-     ],
-     "away_scorers": [
-      "Smith 22'",
-      "Sylla 83'"
-     ],
-     "note": "Sylla's 83rd-minute goal levelled it after Lyon had led 2-1",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Europa League",
-     "home": "RB Salzburg",
-     "away": "Sparta Prague",
-     "home_score": 1,
-     "away_score": 0,
-     "home_scorers": [
-      "Veratschnig 43'"
-     ],
-     "away_scorers": null,
-     "note": null,
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Europa League",
-     "home": "Real Sociedad",
-     "away": "Torreense",
-     "home_score": 3,
-     "away_score": 2,
-     "home_scorers": [
-      "Kubo 73'",
-      "Kubo 75'",
-      "Óskarsson 86'"
-     ],
-     "away_scorers": [
-      "Aguirre 43'",
-      "Abubakari 67'"
-     ],
-     "note": "Sociedad came back from 2-0 down, with Kubo scoring twice in two minutes",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Conference League",
-     "home": "Kairat Almaty",
-     "away": "Universitatea Craiova",
-     "home_score": 0,
-     "away_score": 3,
      "home_scorers": null,
-     "away_scorers": [
-      "Baiaram 6'",
-      "Stevanovic 12'",
-      "Mora 78' (all Craiova)"
-     ],
-     "note": null,
+     "away_scorers": null,
+     "note": "Hiszpański 79; Diaby-Fadiga 64, Diaby-Fadiga 75",
      "flag": null
     },
     {
      "type": "score",
-     "group": "Conference League",
-     "home": "F.C. København",
-     "away": "FC Lugano",
+     "group": "Ekstraklasa",
+     "home": "Legia Warszawa",
+     "away": "Pogoń Szczecin",
      "home_score": 1,
-     "away_score": 1,
-     "home_scorers": [
-      "Cornelius 10'"
-     ],
-     "away_scorers": [
-      "Moncada 5'"
-     ],
-     "note": null,
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Conference League",
-     "home": "Getafe",
-     "away": "Inter D'Escaldes",
-     "home_score": 4,
-     "away_score": 1,
-     "home_scorers": [
-      "Terrats 54'",
-      "Terrats 60'",
-      "Ünal 63'",
-      "Romero 71'"
-     ],
-     "away_scorers": [
-      "Choaib 22'"
-     ],
-     "note": "Getafe scored four after trailing at half-time",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Conference League",
-     "home": "Iberia 1999",
-     "away": "Red Star Belgrade",
-     "home_score": 0,
      "away_score": 1,
      "home_scorers": null,
-     "away_scorers": [
-      "Abu Fani 60' (Red Star)"
-     ],
-     "note": null,
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Conference League",
-     "home": "KuPS Kuopio",
-     "away": "CSKA Sofia",
-     "home_score": 0,
-     "away_score": 1,
-     "home_scorers": null,
-     "away_scorers": [
-      "Godoy 15' (CSKA)"
-     ],
-     "note": null,
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Conference League",
-     "home": "Lincoln Red Imps",
-     "away": "FC Midtjylland",
-     "home_score": 0,
-     "away_score": 4,
-     "home_scorers": null,
-     "away_scorers": [
-      "Etim 17'",
-      "Rajovic 60'",
-      "Kristensen 80'",
-      "Iheanacho 89' (all Midtjylland)"
-     ],
-     "note": null,
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Conference League",
-     "home": "Riga FC",
-     "away": "Atalanta",
-     "home_score": 1,
-     "away_score": 6,
-     "home_scorers": [
-      "Jurkovskis 88'"
-     ],
-     "away_scorers": [
-      "Éderson 14'",
-      "Rowe 38'",
-      "De Ketelaere 53'",
-      "Rowe 64'",
-      "Samardzic 75'",
-      "Éderson 90'+3' (pen)"
-     ],
-     "note": "Éderson and Rowe scored twice each",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Conference League",
-     "home": "SC Freiburg",
-     "away": "Panathinaikos",
-     "home_score": 2,
-     "away_score": 1,
-     "home_scorers": [
-      "Ginter 49'",
-      "Matanovic 53'"
-     ],
-     "away_scorers": [
-      "Rastoder 32'"
-     ],
-     "note": "Freiburg scored twice early in the second half to come from behind",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Conference League",
-     "home": "SK Brann",
-     "away": "Braga",
-     "home_score": 1,
-     "away_score": 0,
-     "home_scorers": [
-      "Mathisen 73'"
-     ],
      "away_scorers": null,
-     "note": null,
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Conference League",
-     "home": "Trabzonspor",
-     "away": "Jablonec",
-     "home_score": 2,
-     "away_score": 0,
-     "home_scorers": [
-      "Onuachu 34'",
-      "Fabinho 90'+1' (pen)"
-     ],
-     "away_scorers": null,
-     "note": null,
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Conference League",
-     "home": "AGF",
-     "away": "FC Twente",
-     "home_score": 1,
-     "away_score": 0,
-     "home_scorers": [
-      "Emmery 71'"
-     ],
-     "away_scorers": null,
-     "note": null,
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Conference League",
-     "home": "Brighton & Hove Albion",
-     "away": "AS Monaco",
-     "home_score": 2,
-     "away_score": 2,
-     "home_scorers": [
-      "Osman 6'",
-      "Ayari 54'"
-     ],
-     "away_scorers": [
-      "Diop 73'",
-      "Diop 75'"
-     ],
-     "note": "Diop scored twice in two minutes to level from 2-0 down",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Conference League",
-     "home": "Egnatia",
-     "away": "Kauno Zalgiris",
-     "home_score": 3,
-     "away_score": 1,
-     "home_scorers": [
-      "Adjessa 23'",
-      "Burba 59' (og)",
-      "Smajli 90'+4'"
-     ],
-     "away_scorers": [
-      "Debeljuh 66'"
-     ],
-     "note": null,
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Conference League",
-     "home": "FC Thun",
-     "away": "KAA Gent",
-     "home_score": 2,
-     "away_score": 3,
-     "home_scorers": [
-      "Reichmuth 21'",
-      "Reichmuth 30'"
-     ],
-     "away_scorers": [
-      "Cisse 34'",
-      "Araújo 36'",
-      "van der Heyden 74'"
-     ],
-     "note": "Gent came back from 2-0 down",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Conference League",
-     "home": "Hajduk Split",
-     "away": "FC Nordsjælland",
-     "home_score": 0,
-     "away_score": 4,
-     "home_scorers": null,
-     "away_scorers": [
-      "Christensen 34'",
-      "Adel 45'+4' (pen)",
-      "Rasmussen 68'",
-      "Norheim 75' (all Nordsjælland)"
-     ],
-     "note": null,
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Conference League",
-     "home": "Heart of Midlothian",
-     "away": "Borac Banja Luka",
-     "home_score": 1,
-     "away_score": 0,
-     "home_scorers": [
-      "McPake 90'+3'"
-     ],
-     "away_scorers": null,
-     "note": "a stoppage-time winner",
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Conference League",
-     "home": "Mjällby AIF",
-     "away": "Pafos",
-     "home_score": 0,
-     "away_score": 1,
-     "home_scorers": null,
-     "away_scorers": [
-      "Silva 21' (Pafos)"
-     ],
-     "note": null,
-     "flag": null
-    },
-    {
-     "type": "score",
-     "group": "Conference League",
-     "home": "Sint-Truidense",
-     "away": "Ajax Amsterdam",
-     "home_score": 2,
-     "away_score": 0,
-     "home_scorers": [
-      "Bazdar 52'",
-      "Bazdar 82'"
-     ],
-     "away_scorers": null,
-     "note": "Bazdar scored both",
+     "note": "Deziel 64; Churlinov 21",
      "flag": null
     }
    ],
@@ -1753,9 +907,9 @@
       [
        "5",
        "Sevilla",
-       "15",
+       "16",
        "+5",
-       "25"
+       "26"
       ],
       [
        "6",
@@ -1851,9 +1005,9 @@
       [
        "19",
        "Elche",
-       "15",
+       "16",
        "-9",
-       "11"
+       "12"
       ],
       [
        "20",
@@ -1918,9 +1072,9 @@
       [
        "6",
        "Frosinone",
-       "14",
-       "+8",
-       "24"
+       "15",
+       "+9",
+       "27"
       ],
       [
        "7",
@@ -2009,8 +1163,8 @@
       [
        "19",
        "Udinese",
-       "14",
-       "-16",
+       "15",
+       "-17",
        "9"
       ],
       [
@@ -2111,8 +1265,8 @@
       [
        "11",
        "Hamburg",
-       "12",
-       "-13",
+       "13",
+       "-15",
        "16"
       ],
       [
@@ -2146,9 +1300,9 @@
       [
        "16",
        "Schalke",
-       "12",
-       "-14",
-       "7"
+       "13",
+       "-12",
+       "10"
       ],
       [
        "17",
@@ -2254,16 +1408,16 @@
       ],
       [
        "11",
-       "Lens",
-       "13",
-       "+4",
-       "17"
+       "Toulouse",
+       "14",
+       "0",
+       "18"
       ],
       [
        "12",
-       "Toulouse",
+       "Lens",
        "13",
-       "0",
+       "+4",
        "17"
       ],
       [
@@ -2283,9 +1437,9 @@
       [
        "15",
        "Auxerre",
-       "13",
+       "14",
        "-13",
-       "12"
+       "13"
       ],
       [
        "16",
@@ -2744,316 +1898,6 @@
       ]
      ],
      "align": "lllr"
-    }
-   ]
-  },
-  {
-   "name": "🏎️ F1",
-   "kind": "stories",
-   "items": [
-    {
-     "type": "story",
-     "headline": "McLaren's review of Norris's penalty is heard today (day 4)",
-     "summary": "McLaren will submit new 360-degree onboard footage, unavailable to the stewards on Sunday, to argue Norris was forced off track avoiding Russell. The hearing is at 11:00 Warsaw time, and the stewards first decide whether the evidence is new, significant and relevant.",
-     "matters": "McLaren also cites Hadjar's near-identical case, in which he was not penalised for giving the place back within a lap, and the result decides third in the constructors' with Red Bull.",
-     "url": "https://www.the-race.com/formula-1/the-evidence-mclaren-will-use-to-try-to-overturn-norriss-penalty/",
-     "source": "the-race.com",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/size/w1200/2026/12/XPB_1460658_HiRes-1.jpg",
-     "body": "New 360-degree onboard footage downloaded from cars is at the centre of McLaren's bid to overturn the post-race sanction for Lando Norris that cost it third place in Formula 1's constructors' championship, The Race has learned.\n\nNorris was handed a five-second penalty for leaving the track and gaining an advantage during a battle for fourth place with Mercedes driver George Russell in the closing stages of the Yas Marina race.\n\nHaving taken avoiding action and cut across the Turn 6/7 run-off to prevent a collision with Russell, who was attempting an overtake down the inside, Norris did not do enough to give back any lasting advantage as far as the stewards were concerned.\n\nNorris had rejoined 1.1 seconds ahead of Russell and slowed slightly to reduce the gap to 0.3s – which meant he was vulnerable to getting overtaken on the following lap.\n\nThe FIA stewards felt however that Norris should have sacrificed the place entirely, and that getting passed should not be counted as giving up his advantage because this overtake was a consequence of normal racing.\n\nIts decision to hand Norris a five-second penalty, reduced from the standard 10-seconds because the 2025 world champion had backed off to let Russell close up, dropped him from fourth to fifth and critically was enough to drop McLaren behind Red Bull in the constructors' championship.\n\nSenior figures from McLaren, including team boss Andrea Stella, CEO Zak Brown and sporting director Will Courtenay had stated the team's case with the stewards during lengthy talks on Sunday night, but their arguments were not accepted.\n\nHowever, with Stella having made clear that the team \"disagrees\" with the decision made, it lodged a petition for a right of review hearing to try to convince the stewards to change their mind.\n\nThe hearing takes place on Friday morning and, as is standard procedure, will happen in two parts.\n\nFirst, for a right of review hearing to go ahead, the first bar that needs to be reached is for the competitor to prove that it has a \"new\" element that is \"significant\" and \"relevant\" and not available at the time of the original decision.\n\nIt is understood that McLaren is to submit footage from F1's own 360-degree onboard cameras of the incident between Norris and Russell as its new evidence.\n\nThe files from these cameras have to be manually downloaded from a memory card after each race, so are not available to either the stewards or any race team until after a grand prix.\n\nThe use of such new 360-degree onboard footage has been accepted in the past as enough for stewards to accept being new,…",
-     "day": 1,
-     "paywall": false
-    },
-    {
-     "type": "story",
-     "headline": "Aston Martin confirms Jonathan Wheatley as team principal",
-     "summary": "the former Audi team principal joins on 1 January, and Adrian Newey steps back to become managing technical partner while keeping his shareholding. Mike Krack has left, and Wheatley and Enrico Cardile, now managing director for performance and technical, both report to Newey.",
-     "matters": "it turns the reported move into an official reshuffle, and Newey said the principal role had distracted him from technical work.",
-     "url": "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/",
-     "source": "autosport.com",
-     "image": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-3.jpg",
-     "body": "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin’s new team principal.\n\nAutosport revealed back in March that Adrian Newey was to step down from his role as Aston’s team boss in order to focus on technical matters, with Wheatley set to replace him. Wheatley’s Audi exit was announced the next day.\n\nAutosport understands that Wheatley’s mandatory period of gardening leave will come to an end after this calendar year, allowing him to join the Silverstone outfit on 1 January in the build-up to the 2027 season.\n\nWith his arrival, Aston Martin finally has a team principal in the most traditional sense of the word again. Newey formally took on that role last season, but openly admitted in Melbourne that he did not see himself as a team principal and that it was at times distracting him from what he actually wanted to focus on: his technical and design duties.\n\nIn practice, this meant Mike Krack had to take on some of the tasks normally associated with a team principal – such as media commitments – even though the Luxembourger had not officially held that position since the start of 2025. Wheatley’s arrival was one of the factors behind Krack’s recent decision to leave Aston Martin.\n\nBy bringing in Wheatley, Aston Martin will have its fourth team principal in as many years in 2027 – with Krack, Andy Cowell and Newey as his most recent predecessors.\n\nAdd to that the arrival and departure of Martin Whitmarsh as Group CEO, and it is clear just how many leadership changes Lawrence Stroll’s team has undergone in recent years. It’s a trend the British marque aims to stop by bringing Wheatley in.\n\n\"It is a privilege to join Aston Martin at such an important point in its journey,\" said Wheatley.\n\n\"There is no doubt the team is navigating a challenging period, but the strength of the organisation, the talent of its people and the ambition that runs throughout the business gives me great confidence in what lies ahead.\n\n\"My focus will be trackside, leading the race team, bringing people together and creating an environment which enables us to maximise our performance every time we go racing.\n\n\"I look forward to working closely with Lawrence, Adrian, Enrico and everyone at Silverstone to bring that potential to the fore and build towards our shared ambition of competing for world championships.\"\n\nWheatley spent just one year as team principal of Audi and its predecessor Sauber, having previously worked for Red Bull for more than 18 years, including a long stint as its sporting…",
-     "day": 2,
-     "paywall": false
-    },
-    {
-     "type": "story",
-     "headline": "The FIA approves F1's return to V8 engines in 2030",
-     "summary": "the World Motor Sport Council backed 2.1-litre turbocharged V8s with about 100kW of electrical power, plus a further 100kW from an overtake mode.",
-     "matters": "a power unit advisory committee, including General Motors as the 2030 V8 builder, will finalise the details, with the regulations due at the WMSC in June 2027 and the chassis rules by the end of 2027.",
-     "url": "https://www.the-race.com/formula-1/f1s-2030-v8-approved-overtake-mode-to-remain/",
-     "source": "the-race.com",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/size/w1200/2026/12/XPB_1456005_HiRes.jpg",
-     "body": "The framework for Formula 1’s return to V8 engines has been formally approved by the FIA’s World Motorsport Council, including a 100kW overtake mode.\n\nF1’s switching to V8 engines in 2030 had already received unanimous agreement from key stakeholders in an F1 commission meeting in mid-November as well as a separate meeting between power unit manufacturers.\n\nBut it required formal approval from the FIA’s World Motorsport Council, which met on Friday in Shanghai, one day before the FIA’s prize giving.\n\nThe council approved the V8s framework, which was described by the FIA as “the result of the FIA President's vision to bring the championship back to its core values.\n\n“At its heart is the return of the iconic V8 engine, reviving the unmistakable sound and visceral excitement of Formula 1 while embracing advanced sustainable fuel and modern hybrid technology.\n\n“The ambition is clear: to deliver exciting racing with lighter, faster and more agile cars, and to renew the balance between technology and driver skill by placing the driver firmly back at the centre of the sport.\n\nThere was also confirmation of an overtake mode that will provide an additional 100kW in electrical power, after speculation about whether F1 could revive DRS as an overtaking tool or replicate an IndyCar-style push-to-pass system.\n\nThe power unit advisory committee - including all five current power unit manufacturers and 2030 V8 engine builder General Motors - will finalise the remaining details alongside some support from the teams in the technical advisory committee.\n\nMore detailed power unit regulations will then be submitted to the WMSC for approval in June 2027, with 2030 chassis regulations submitted by the end of next year.\n\nLittle in F1 is said without a purpose behind it - so why have Toto Wolff and Zak Brown taken their grievances against the Cadillac team situation public?",
-     "day": 1,
-     "paywall": false
-    },
-    {
-     "type": "story",
-     "headline": "Perez says he will end his F1 career after 2029",
-     "summary": "the Cadillac driver calls his extension \"three and done\" and \"my last chapter in Formula 1\", citing time with his children.",
-     "matters": "Cadillac scored no points in 2026, with Bottas's 13th in China its best result, and Perez says he has been pushing the team for faster progress.",
-     "url": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/",
-     "source": "autosport.com",
-     "image": "https://cdn-1.motorsport.com/images/amp/0kZXkdy6/s6/sergio-perez-cadillac-racing-2.jpg",
-     "body": "Bucking the trend for drivers trying to stay on into their fourth decade, Cadillac man Sergio Perez will not seek to remain in Formula 1 beyond his current contract.\n\nAhead of this year's Mexico Grand Prix, Perez announced an extension which will take him to the end of the 2029 season.\n\nBut it will then be very much \"three and done\", as Perez revealed in a round-table interview with select media including Autosport.\n\nPerez originally signed a two-year contract with Cadillac, beginning with the team's debut this season, having sat out 2025 after parting ways with Red Bull. Running experienced drivers – Perez was partnered with Valtteri Bottas – was seen as a prudent means of developing the car, given the relative immaturity of the technical group.\n\nWhile Cadillac's leaders, engineers and mechanics are drawn from all across the grid, they are new as a collective and faced a very compressed timescale to get this year's MAC-26 on the grid in time. While the team succeeded in doing so, it then failed to score any points, recording 16 retirements, one DNS and a highest classified finish of 13th for Bottas in China.\n\nPerez would have scored a point for 10th in Monaco but was demoted to 15th after being given a 10-second penalty for being out of position at the restart.\n\nBy mid-season it was becoming clear that the team's owners had rather more elevated expectations than senior management, and that getting to the grid on time wasn't considered good enough. In late summer, team principal Graeme Lowdon was dropped in favour of former Alpine executive director Marcin Budkowski.\n\nA more rapid improvement suits Perez's priorities perfectly. He admits the team's initial plan was too focused on the long term, and that he has been pushing hard behind the scenes to accelerate progress.\n\n\"It's great to have a long-term plan, but you have to act immediately,\" said the 36-year-old of 304 grand prix starts. \"All the changes have to start today.\n\n\"I know when I came to this project, I never expected to commit to such a long-term project because I thought I was coming back for a year or two and then retiring. But once I fully commit, I know that this is my last contract.\n\n\"This is my last chapter in Formula 1. And all I care about is to make it successful.\"\n\nIt's quite unusual for a driver to set a hard retirement in this way. In most cases the decision is made for them, when they come to the end of a contract and find no takers for their services.\n\nThose who decide on retirement in advance rarely publicise it; famously, Jackie Stewart didn't even tell his wife he was…",
-     "day": 1,
-     "paywall": false
-    },
-    {
-     "type": "story",
-     "headline": "Verstappen's Abu Dhabi radio shows a retirement threat before his win",
-     "summary": "on lap 31 he warned \"I might have to retire the car\" after complaining of tyre wear, a heavy steering wheel and a flexing column. Lambiase judged it frustration rather than a safety issue and kept him out, then fitted softs on lap 34.",
-     "matters": "Verstappen went on to pass Russell, Antonelli, Norris and Piastri and win by 1.672 seconds.",
-     "url": "https://www.motorsport.com/f1/news/max-verstappens-abu-dhabi-radio-i-might-have-to-retire-the-car/10881906/",
-     "source": "motorsport.com",
-     "image": "https://cdn-1.motorsport.com/images/amp/63QaR182/s1000/max-verstappen-red-bull-racing-a10881906-b707-2.webp",
-     "body": "For Red Bull fans. Keeping watch on Red Bull Racing, with F1 news, driver updates, technical insight and race analysis from Milton Keynes.\n\nMax Verstappen ’s penultimate-lap triumph at Yas Marina looked effortless from the outside, yet team radio from the Abu Dhabi Grand Prix reveals just how close his final race with Gianpiero Lambiase came to ending in the garage.\n\nTrouble surfaced early. Starting fourth before climbing to second on the first lap, Verstappen reported severe front-right wear by Lap 10 - calling it \"awful balance, ridiculous\" before warning a lap later that the tyre was \"really getting f*ed.\"\n\nSwitching to C4 mediums at the end of Lap 14 only deepened the spiral. By Lap 22, Verstappen branded the car \"so terrible,\" and on Lap 27 he flagged a worrying mechanical sensation: \"Steering wheel heavy. And the whole column is flexing, so quite impressive!\"\n\nTwo laps later, patience vanished altogether: \"Yeah. Impossible. My f*ing car is falling apart. It's just a joke, honestly.\"\n\nThe nadir arrived on Lap 31 after Lambiase relayed a second Turn 1 track-limits strike.\n\n\"Yeah. I can't keep the car on the road,\" Verstappen replied. When Lambiase acknowledged \"various aero losses as well\" and assured him Red Bull was monitoring the telemetry, Verstappen did not sugarcoat it: \"Yeah. I'm trying, mate, I'm trying. But if this continues I might have to retire the car.\"\n\nRed Bull never flinched. Lambiase later explained that reading Verstappen’s tone told him the threat stemmed from frustration rather than a terminal failure, noting the pitwall saw no safety issue requiring a retirement. Instead, he dangled one lifeline over the radio: \"I do have one piece of good news for you, mate, in among all this: we have a new soft tyre for the final stint.\"\n\nAfter Verstappen demanded to pit on Lap 34 (\"Can we please box? Like, this is wasting time, guys. Please\"), bolting on that saved set of C5 softs for a 24-lap sprint flipped the race on its head.\n\nEven while still joking about his steering on Lap 37 (\"Are they also complaining about steering wheel?\"), Verstappen hunted down George Russell, Kimi Antonelli - following Lambiase’s Lap 48 cue to attack at Turn 6 or Turn 12 - Lando Norris, and Oscar Piastri to win by 1.672 seconds.\n\nAddressing the mid-race slump afterwards, Red Bull team principal Laurent Mekies clarified that the steering concern was not caused by the mediums, though the harder compound magnified an already tricky weekend set-up.\n\n\"The perceptions of the issue may be amplified by the lower grip level, but it was not linked to the medium,\" Mekies…",
-     "day": 1,
-     "paywall": false
-    }
-   ],
-   "tables": [
-    {
-     "tab": "Standings",
-     "title": "Drivers after round 23",
-     "columns": [
-      "#",
-      "Driver",
-      "Team",
-      "Pts"
-     ],
-     "rows": [
-      [
-       "1",
-       "Andrea Kimi Antonelli",
-       "Mercedes",
-       "442"
-      ],
-      [
-       "2",
-       "Max Verstappen",
-       "Red Bull",
-       "341"
-      ],
-      [
-       "3",
-       "George Russell",
-       "Mercedes",
-       "294"
-      ],
-      [
-       "4",
-       "Lando Norris",
-       "McLaren",
-       "284"
-      ],
-      [
-       "5",
-       "Lewis Hamilton",
-       "Ferrari",
-       "283"
-      ],
-      [
-       "6",
-       "Charles Leclerc",
-       "Ferrari",
-       "262"
-      ],
-      [
-       "7",
-       "Oscar Piastri",
-       "McLaren",
-       "200"
-      ],
-      [
-       "8",
-       "Isack Hadjar",
-       "Red Bull",
-       "130"
-      ],
-      [
-       "9",
-       "Liam Lawson",
-       "Red Bull",
-       "91"
-      ],
-      [
-       "10",
-       "Pierre Gasly",
-       "Alpine F1 Team",
-       "54"
-      ],
-      [
-       "11",
-       "Arvid Lindblad",
-       "RB F1 Team",
-       "38"
-      ],
-      [
-       "12",
-       "Franco Colapinto",
-       "Alpine F1 Team",
-       "35"
-      ],
-      [
-       "13",
-       "Oliver Bearman",
-       "Haas F1 Team",
-       "24"
-      ],
-      [
-       "14",
-       "Gabriel Bortoleto",
-       "Audi",
-       "15"
-      ],
-      [
-       "15",
-       "Nico Hülkenberg",
-       "Audi",
-       "14"
-      ],
-      [
-       "16",
-       "Carlos Sainz",
-       "Williams",
-       "11"
-      ],
-      [
-       "17",
-       "Esteban Ocon",
-       "Haas F1 Team",
-       "7"
-      ],
-      [
-       "18",
-       "Fernando Alonso",
-       "Aston Martin",
-       "7"
-      ],
-      [
-       "19",
-       "Alexander Albon",
-       "Williams",
-       "5"
-      ],
-      [
-       "20",
-       "Yuki Tsunoda",
-       "RB F1 Team",
-       "1"
-      ],
-      [
-       "21",
-       "Ryo Hirakawa",
-       "Haas F1 Team",
-       "1"
-      ],
-      [
-       "22",
-       "Lance Stroll",
-       "Aston Martin",
-       "0"
-      ],
-      [
-       "23",
-       "Valtteri Bottas",
-       "Cadillac F1 Team",
-       "0"
-      ],
-      [
-       "24",
-       "Sergio Pérez",
-       "Cadillac F1 Team",
-       "0"
-      ],
-      [
-       "25",
-       "Rafael Camara",
-       "Haas F1 Team",
-       "0"
-      ]
-     ],
-     "align": "lllr"
-    },
-    {
-     "tab": "Standings",
-     "title": "Constructors",
-     "columns": [
-      "#",
-      "Team",
-      "Wins",
-      "Pts"
-     ],
-     "rows": [
-      [
-       "1",
-       "Mercedes",
-       "13",
-       "736"
-      ],
-      [
-       "2",
-       "Ferrari",
-       "2",
-       "545"
-      ],
-      [
-       "3",
-       "Red Bull",
-       "5",
-       "485"
-      ],
-      [
-       "4",
-       "McLaren",
-       "3",
-       "484"
-      ],
-      [
-       "5",
-       "RB F1 Team",
-       "0",
-       "116"
-      ],
-      [
-       "6",
-       "Alpine F1 Team",
-       "0",
-       "89"
-      ],
-      [
-       "7",
-       "Haas F1 Team",
-       "0",
-       "32"
-      ],
-      [
-       "8",
-       "Audi",
-       "0",
-       "29"
-      ],
-      [
-       "9",
-       "Williams",
-       "0",
-       "16"
-      ],
-      [
-       "10",
-       "Aston Martin",
-       "0",
-       "7"
-      ],
-      [
-       "11",
-       "Cadillac F1 Team",
-       "0",
-       "0"
-      ]
-     ],
-     "align": "llrr"
     }
    ]
   }

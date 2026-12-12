@@ -5,6 +5,13 @@
   <description>Daily briefing</description>
   <language>en</language>
   <item>
+    <title>News is late today: Claude&#x27;s usage limit ran out (it resets on 13 December at 15:00), so this edition carries only results, markets and the calendar. The news sections come back with the next run</title>
+    <link>https://kazimeirzodnowiciel.github.io/briefings/2026-12-12.html</link>
+    <guid>https://kazimeirzodnowiciel.github.io/briefings/2026-12-12.html</guid>
+    <pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Good morning — Saturday, 12 December 2026.</description>
+  </item>
+  <item>
     <title>Gadi Eisenkot becomes Israel&#x27;s prime minister (day 2)</title>
     <link>https://kazimeirzodnowiciel.github.io/briefings/2026-12-11.html</link>
     <guid>https://kazimeirzodnowiciel.github.io/briefings/2026-12-11.html</guid>
@@ -206,12 +213,5 @@
     <guid>https://kazimeirzodnowiciel.github.io/briefings/2026-11-12.html</guid>
     <pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
     <description>Good morning — Thursday, 12 November 2026.</description>
-  </item>
-  <item>
-    <title>COP31&#x27;s leaders&#x27; summit opens in Antalya with Turkey pushing a 35 percent by 2035 electrification pledge</title>
-    <link>https://kazimeirzodnowiciel.github.io/briefings/2026-11-11.html</link>
-    <guid>https://kazimeirzodnowiciel.github.io/briefings/2026-11-11.html</guid>
-    <pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
-    <description>Good morning — Wednesday, 11 November 2026.</description>
   </item>
 </channel></rss>
