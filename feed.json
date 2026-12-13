@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated": "2026-12-12T07:30:26",
- "date": "2026-12-12",
- "greeting": "Good morning — Saturday, 12 December 2026.",
- "title": "News is late today: Claude's usage limit ran out (it resets on 13 December at 15:00), so this edition carries only results, markets and the calendar. The news sections come back with the next run",
- "workout": "💪 Today is a workout day: Saturday — Row D: Long Pyramid — 2-4-6-8-6-4-2 min pieces. ~60 min, reminder at 17:00. Nothing logged in Hevy yet.",
+ "generated": "2026-12-13T07:30:26",
+ "date": "2026-12-13",
+ "greeting": "Good morning — Sunday, 13 December 2026.",
+ "title": "News is late today: Claude's usage limit ran out (it resets at 15:00), so this edition carries only results, markets and the calendar. The full briefing follows at about 15:10",
+ "workout": "😴 Rest day — next session Tuesday. Nothing logged in Hevy yet.",
  "audio": null,
- "read_minutes": 2,
+ "read_minutes": 3,
  "sections": [
   {
    "name": "🎯 TL;DR",
@@ -14,7 +14,7 @@
    "items": [
     {
      "type": "story",
-     "headline": "News is late today: Claude's usage limit ran out (it resets on 13 December at 15:00), so this edition carries only results, markets and the calendar. The news sections come back with the next run",
+     "headline": "News is late today: Claude's usage limit ran out (it resets at 15:00), so this edition carries only results, markets and the calendar. The full briefing follows at about 15:10",
      "summary": null,
      "matters": null,
      "url": null,
@@ -32,7 +32,7 @@
    "items": [
     {
      "type": "story",
-     "headline": "WIG20 4,007.5 · USD/PLN 4.161 (+2.05%) · EUR/PLN 4.478 (+0.83%) · BTC $47,598 (+2.1%) · Brent $84.77 (-6.0%)",
+     "headline": "WIG20 4,007.5 · USD/PLN 4.161 (+2.05%) · EUR/PLN 4.478 (+0.83%) · BTC $48,589 (+2.1%) · Brent $83.04 (-7.9%)",
      "summary": null,
      "matters": null,
      "url": null,
@@ -50,27 +50,27 @@
    "items": [
     {
      "type": "note",
-     "text": "Ekstraklasa — Wieczysta Kraków v Radomiak Radom, 14:45"
+     "text": "Ekstraklasa — Korona Kielce v Jagiellonia Białystok, 12:15"
     },
     {
      "type": "note",
-     "text": "Bundesliga — Borussia Dortmund v FC Augsburg, FC Cologne v RB Leipzig, SC Paderborn 07 v SV Elversberg, VfB Stuttgart v 1. FC Union Berlin, 15:30"
+     "text": "La Liga — Atlético Madrid v Valencia, 14:00"
     },
     {
      "type": "note",
-     "text": "Premier League — Fulham v Brentford, Ipswich Town v Newcastle United, Liverpool v Leeds United, 16:00"
+     "text": "Ekstraklasa — Cracovia v Lech Poznań, 14:45"
     },
     {
      "type": "note",
-     "text": "La Liga — Villarreal v Rayo Vallecano, 16:15"
+     "text": "Premier League — Arsenal v AFC Bournemouth, Brighton & Hove Albion v Everton, Sunderland v Nottingham Forest, 15:00"
     },
     {
      "type": "note",
-     "text": "Ekstraklasa — Motor Lublin v Widzew Łódź, 17:30"
+     "text": "Serie A — Internazionale v Torino, 15:00"
     },
     {
      "type": "note",
-     "text": "Ekstraklasa — Śląsk Wrocław v Górnik Zabrze, 20:15"
+     "text": "Ekstraklasa — GKS Katowice v Wisła Kraków, 17:30"
     }
    ]
   },
@@ -95,13 +95,97 @@
     {
      "type": "score",
      "group": null,
-     "home": "Celtics",
-     "away": "Spurs",
-     "home_score": 94,
-     "away_score": 84,
+     "home": "Grizzlies",
+     "away": "Bucks",
+     "home_score": 136,
+     "away_score": 103,
      "home_scorers": null,
      "away_scorers": null,
-     "note": "Paul George 22 pts, 6 reb for Boston; San Antonio's Victor Wembanyama had 30 pts, 14 reb.",
+     "note": "Cedric Coward 25 pts, 11 reb, 7 ast for Memphis; Milwaukee's Jaime Jaquez Jr. had 22 pts.",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": null,
+     "home": "Hornets",
+     "away": "Wizards",
+     "home_score": 96,
+     "away_score": 90,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "Brandon Miller 25 pts, 9 reb for Charlotte; Washington's Anthony Davis had 12 pts, 11 reb, 3 stl, 3 blk.",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": null,
+     "home": "Magic",
+     "away": "76ers",
+     "home_score": 118,
+     "away_score": 100,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "Desmond Bane 20 pts for Orlando; Philadelphia's Tyrese Maxey had 29 pts, 3 stl.",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": null,
+     "home": "Warriors",
+     "away": "Cavaliers",
+     "home_score": 116,
+     "away_score": 106,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "Yaxel Lendeborg 27 pts, 7 reb, 9 ast for Golden State; Cleveland's Donovan Mitchell had 38 pts.",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": null,
+     "home": "Heat",
+     "away": "Knicks",
+     "home_score": 104,
+     "away_score": 98,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "Giannis Antetokounmpo 23 pts, 16 reb, 7 ast for Miami; New York's OG Anunoby had 21 pts, 8 reb.",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": null,
+     "home": "Timberwolves",
+     "away": "Suns",
+     "home_score": 131,
+     "away_score": 119,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "Bones Hyland 28 pts, 6 ast for Minnesota; Phoenix's Miles Bridges had 26 pts, 6 reb.",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": null,
+     "home": "Nuggets",
+     "away": "Jazz",
+     "home_score": 137,
+     "away_score": 123,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "Jamal Murray 31 pts for Denver; Utah's Brice Sensabaugh had 35 pts, 9 reb.",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": null,
+     "home": "Hawks",
+     "away": "Trail Blazers",
+     "home_score": 121,
+     "away_score": 114,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "Kingston Flemings 16 pts, 17 ast for Atlanta; Portland's Deni Avdija had 25 pts, 8 reb, 11 ast, 3 stl.",
      "flag": null
     }
    ],
@@ -120,84 +204,84 @@
       [
        "1",
        "76ers",
-       "18-7",
+       "18-8",
        "-",
-       "L2"
+       "L3"
       ],
       [
        "2",
-       "Celtics",
+       "Heat",
        "16-8",
-       "1.5",
-       "W4"
+       "1",
+       "W2"
       ],
       [
        "3",
-       "Heat",
-       "15-8",
-       "2",
-       "W1"
+       "Celtics",
+       "16-8",
+       "1",
+       "W4"
       ],
       [
        "4",
        "Pistons",
        "15-8",
-       "2",
+       "1.5",
        "W1"
       ],
       [
        "5",
        "Hawks",
-       "14-9",
-       "3",
-       "L1"
+       "15-9",
+       "2",
+       "W1"
       ],
       [
        "6",
-       "Knicks",
-       "13-11",
+       "Magic",
+       "12-11",
        "4.5",
        "W1"
       ],
       [
        "7",
-       "Magic",
-       "11-11",
-       "5.5",
+       "Knicks",
+       "13-12",
+       "4.5",
        "L1"
       ],
       [
        "8",
        "Raptors",
        "10-13",
-       "7",
+       "6.5",
        "W2"
       ],
       [
        "9",
        "Cavaliers",
-       "10-14",
+       "10-15",
        "7.5",
-       "L2"
+       "L3"
       ],
       [
        "10",
        "Bulls",
        "9-14",
-       "8",
+       "7.5",
        "W1"
       ],
       [
        "11",
-       "Wizards",
+       "Pacers",
        "9-15",
-       "8.5",
-       "W2"
+       "8",
+       "L1"
       ],
       [
        "12",
-       "Pacers",
-       "9-15",
+       "Wizards",
+       "9-16",
        "8.5",
        "L1"
       ],
@@ -205,22 +289,22 @@
        "13",
        "Nets",
        "8-15",
-       "9",
+       "8.5",
        "W3"
       ],
       [
        "14",
        "Hornets",
-       "5-17",
-       "11.5",
-       "L3"
+       "6-17",
+       "10.5",
+       "W1"
       ],
       [
        "15",
        "Bucks",
-       "5-20",
+       "5-21",
        "13",
-       "L2"
+       "L3"
       ]
      ],
      "align": "llrrr",
@@ -264,44 +348,44 @@
       [
        "4",
        "Timberwolves",
-       "18-7",
-       "2",
-       "L1"
+       "19-7",
+       "1.5",
+       "W1"
       ],
       [
        "5",
        "Grizzlies",
-       "16-9",
-       "4",
-       "L1"
+       "17-9",
+       "3.5",
+       "W1"
       ],
       [
        "6",
        "Trail Blazers",
-       "15-9",
-       "4.5",
-       "L2"
+       "15-10",
+       "5",
+       "L3"
       ],
       [
        "7",
+       "Warriors",
+       "14-10",
+       "5.5",
+       "W3"
+      ],
+      [
+       "8",
        "Mavericks",
        "13-10",
        "6",
        "W1"
       ],
       [
-       "8",
-       "Warriors",
-       "13-10",
-       "6",
-       "W2"
-      ],
-      [
        "9",
        "Nuggets",
-       "12-10",
-       "6.5",
-       "L1"
+       "13-10",
+       "6",
+       "W1"
       ],
       [
        "10",
@@ -313,9 +397,9 @@
       [
        "11",
        "Suns",
-       "10-13",
-       "9",
-       "L2"
+       "10-14",
+       "9.5",
+       "L3"
       ],
       [
        "12",
@@ -327,9 +411,9 @@
       [
        "13",
        "Jazz",
-       "7-18",
-       "13",
-       "W2"
+       "7-19",
+       "13.5",
+       "L1"
       ],
       [
        "14",
@@ -618,9 +702,142 @@
    "items": [
     {
      "type": "score",
+     "group": "Premier League",
+     "home": "Fulham",
+     "away": "Brentford",
+     "home_score": 0,
+     "away_score": 2,
+     "home_scorers": null,
+     "away_scorers": [
+      "Anthony 5'",
+      "Lewis-Potter 12'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Premier League",
+     "home": "Ipswich Town",
+     "away": "Newcastle United",
+     "home_score": 0,
+     "away_score": 3,
+     "home_scorers": null,
+     "away_scorers": [
+      "Fernandez-Pardo 1'",
+      "Fernandez-Pardo 7'",
+      "O'Shea 9' (og)"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Premier League",
+     "home": "Liverpool",
+     "away": "Leeds United",
+     "home_score": 0,
+     "away_score": 0,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "goalless",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Premier League",
+     "home": "Manchester City",
+     "away": "Chelsea",
+     "home_score": 3,
+     "away_score": 3,
+     "home_scorers": [
+      "Haaland 52'",
+      "Ndiaye 62'",
+      "Colwill 84' (og)"
+     ],
+     "away_scorers": [
+      "Colwill 20'",
+      "Rogers 74'",
+      "Palmer 78'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
      "group": "La Liga",
-     "home": "Elche",
-     "away": "Sevilla",
+     "home": "Levante",
+     "away": "Alavés",
+     "home_score": 3,
+     "away_score": 3,
+     "home_scorers": [
+      "Ratkov 5'",
+      "Ratkov 18'",
+      "Ratkov 51'"
+     ],
+     "away_scorers": [
+      "Martínez 56'",
+      "Martínez 64' (pen)",
+      "Martínez 90'+12' (pen)"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "La Liga",
+     "home": "Villarreal",
+     "away": "Rayo Vallecano",
+     "home_score": 2,
+     "away_score": 0,
+     "home_scorers": [
+      "Pépé 18'",
+      "Gueye 90'+1'"
+     ],
+     "away_scorers": null,
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "La Liga",
+     "home": "Málaga",
+     "away": "Barcelona",
+     "home_score": 0,
+     "away_score": 6,
+     "home_scorers": null,
+     "away_scorers": [
+      "López 15'",
+      "López 33'",
+      "Raphinha 45'+4' (pen)",
+      "Jesus 76'",
+      "Jesus 80'",
+      "Adeyemi 85'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "La Liga",
+     "home": "Real Betis",
+     "away": "Racing Santander",
+     "home_score": 1,
+     "away_score": 1,
+     "home_scorers": [
+      "Isco 66'"
+     ],
+     "away_scorers": [
+      "Zabiri 30'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Serie A",
+     "home": "Cagliari",
+     "away": "Venezia",
      "home_score": 0,
      "away_score": 0,
      "home_scorers": null,
@@ -631,18 +848,30 @@
     {
      "type": "score",
      "group": "Serie A",
-     "home": "Udinese",
-     "away": "Frosinone",
+     "home": "Lecce",
+     "away": "Sassuolo",
+     "home_score": 0,
+     "away_score": 1,
+     "home_scorers": null,
+     "away_scorers": [
+      "Thorstvedt 34'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Serie A",
+     "home": "Como",
+     "away": "Bologna",
      "home_score": 2,
-     "away_score": 3,
+     "away_score": 1,
      "home_scorers": [
-      "Abankwah 32'",
-      "Zaniolo 75'"
+      "Ramón 70'",
+      "Valle 76'"
      ],
      "away_scorers": [
-      "Ghedjemis 3'",
-      "Schmid 10'",
-      "Monterisi 90'+3'"
+      "Ferguson 31'"
      ],
      "note": null,
      "flag": null
@@ -650,17 +879,92 @@
     {
      "type": "score",
      "group": "Bundesliga",
-     "home": "Hamburg SV",
-     "away": "Schalke 04",
-     "home_score": 1,
-     "away_score": 3,
+     "home": "Borussia Dortmund",
+     "away": "FC Augsburg",
+     "home_score": 4,
+     "away_score": 2,
      "home_scorers": [
-      "Bornauw 83'"
+      "Bah 17' (og)",
+      "Silva 27'",
+      "Nmecha 36'",
+      "Guirassy 41'"
      ],
      "away_scorers": [
-      "Karaman 10'",
-      "Sylla 11'",
-      "Hee-Chan 45'+4'"
+      "Kade 46'",
+      "Rieder 69'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Bundesliga",
+     "home": "FC Cologne",
+     "away": "RB Leipzig",
+     "home_score": 4,
+     "away_score": 1,
+     "home_scorers": [
+      "Moore 5'",
+      "Moore 32'",
+      "Mala 36' (pen)",
+      "Ache 72'"
+     ],
+     "away_scorers": [
+      "Baumgartner 45'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Bundesliga",
+     "home": "SC Paderborn 07",
+     "away": "SV Elversberg",
+     "home_score": 1,
+     "away_score": 4,
+     "home_scorers": [
+      "Zeitler 81'"
+     ],
+     "away_scorers": [
+      "Petkov 43'",
+      "Onyeka 45'+1'",
+      "Futkeu 49'",
+      "Onyeka 51'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Bundesliga",
+     "home": "VfB Stuttgart",
+     "away": "1. FC Union Berlin",
+     "home_score": 2,
+     "away_score": 1,
+     "home_scorers": [
+      "Führich 37'",
+      "Khannouss 65'"
+     ],
+     "away_scorers": [
+      "Rothe 75'"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Bundesliga",
+     "home": "Borussia Mönchengladbach",
+     "away": "Eintracht Frankfurt",
+     "home_score": 2,
+     "away_score": 2,
+     "home_scorers": [
+      "Neuhaus 6'",
+      "Mohya 67'"
+     ],
+     "away_scorers": [
+      "Ebnoutalib 36'",
+      "Maluze 79'"
      ],
      "note": null,
      "flag": null
@@ -668,15 +972,74 @@
     {
      "type": "score",
      "group": "Ligue 1",
-     "home": "AJ Auxerre",
-     "away": "Toulouse",
-     "home_score": 1,
-     "away_score": 1,
+     "home": "Paris Saint-Germain",
+     "away": "Paris FC",
+     "home_score": 2,
+     "away_score": 0,
      "home_scorers": [
-      "Tapé 79' (og)"
+      "Vitinha 10' (pen)",
+      "Ndjantou 42'"
+     ],
+     "away_scorers": null,
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Ligue 1",
+     "home": "Angers",
+     "away": "Strasbourg",
+     "home_score": 1,
+     "away_score": 0,
+     "home_scorers": [
+      "Ouazzani 45'+1'"
+     ],
+     "away_scorers": null,
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Ligue 1",
+     "home": "Brest",
+     "away": "Troyes",
+     "home_score": 0,
+     "away_score": 1,
+     "home_scorers": null,
+     "away_scorers": [
+      "Diawara 90'+10' (pen)"
+     ],
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Ligue 1",
+     "home": "Le Havre AC",
+     "away": "Le Mans",
+     "home_score": 2,
+     "away_score": 0,
+     "home_scorers": [
+      "Maja 18'",
+      "Bouneb 70'"
+     ],
+     "away_scorers": null,
+     "note": null,
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Ligue 1",
+     "home": "Nice",
+     "away": "Lens",
+     "home_score": 1,
+     "away_score": 2,
+     "home_scorers": [
+      "Clauss 64'"
      ],
      "away_scorers": [
-      "Diallo 49'"
+      "Sotoca 13'",
+      "Baidoo 53'"
      ],
      "note": null,
      "flag": null
@@ -684,25 +1047,37 @@
     {
      "type": "score",
      "group": "Ekstraklasa",
-     "home": "Wisła Płock",
-     "away": "Raków Częstochowa",
-     "home_score": 1,
-     "away_score": 2,
+     "home": "Wieczysta Kraków",
+     "away": "Radomiak Radom",
+     "home_score": 2,
+     "away_score": 1,
      "home_scorers": null,
      "away_scorers": null,
-     "note": "Hiszpański 79; Diaby-Fadiga 64, Diaby-Fadiga 75",
+     "note": "Christensen 1, Piazón 36; Lumungo 32",
      "flag": null
     },
     {
      "type": "score",
      "group": "Ekstraklasa",
-     "home": "Legia Warszawa",
-     "away": "Pogoń Szczecin",
+     "home": "Motor Lublin",
+     "away": "Widzew Łódź",
+     "home_score": 1,
+     "away_score": 3,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "Simon 49; Álvarez 3, Świderski 31 (pen), Bergier 74",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": "Ekstraklasa",
+     "home": "Śląsk Wrocław",
+     "away": "Górnik Zabrze",
      "home_score": 1,
      "away_score": 1,
      "home_scorers": null,
      "away_scorers": null,
-     "note": "Deziel 64; Churlinov 21",
+     "note": "Camões 70; González 22",
      "flag": null
     }
    ],
@@ -728,44 +1103,44 @@
       [
        "2",
        "Man City",
-       "14",
+       "15",
        "+10",
-       "27"
+       "28"
       ],
       [
        "3",
        "Liverpool",
-       "14",
+       "15",
        "+6",
-       "25"
+       "26"
       ],
       [
        "4",
+       "Brentford",
+       "15",
+       "+15",
+       "25"
+      ],
+      [
+       "5",
        "Brighton",
        "14",
        "+16",
        "24"
       ],
       [
-       "5",
-       "Leeds",
-       "14",
-       "+7",
-       "23"
-      ],
-      [
        "6",
-       "Brentford",
-       "14",
-       "+13",
-       "22"
+       "Leeds",
+       "15",
+       "+7",
+       "24"
       ],
       [
        "7",
        "Chelsea",
-       "14",
+       "15",
        "+3",
-       "22"
+       "23"
       ],
       [
        "8",
@@ -776,28 +1151,28 @@
       ],
       [
        "9",
+       "Newcastle",
+       "15",
+       "+1",
+       "22"
+      ],
+      [
+       "10",
        "Hull",
        "14",
        "+5",
        "21"
       ],
       [
-       "10",
+       "11",
        "Spurs",
        "14",
        "+3",
        "20"
       ],
       [
-       "11",
-       "Aston Villa",
-       "14",
-       "-2",
-       "19"
-      ],
-      [
        "12",
-       "Newcastle",
+       "Aston Villa",
        "14",
        "-2",
        "19"
@@ -826,22 +1201,22 @@
       [
        "16",
        "Fulham",
-       "14",
-       "-3",
+       "15",
+       "-5",
        "13"
       ],
       [
        "17",
-       "Ipswich",
+       "Sunderland",
        "14",
-       "-10",
+       "-11",
        "12"
       ],
       [
        "18",
-       "Sunderland",
-       "14",
-       "-11",
+       "Ipswich",
+       "15",
+       "-13",
        "12"
       ],
       [
@@ -879,9 +1254,9 @@
       [
        "1",
        "Barcelona",
-       "16",
-       "+44",
-       "45"
+       "17",
+       "+50",
+       "48"
       ],
       [
        "2",
@@ -900,9 +1275,9 @@
       [
        "4",
        "Betis",
-       "15",
+       "16",
        "+5",
-       "30"
+       "31"
       ],
       [
        "5",
@@ -913,38 +1288,38 @@
       ],
       [
        "6",
+       "Villarreal",
+       "16",
+       "+6",
+       "24"
+      ],
+      [
+       "7",
        "Athletic",
        "15",
        "+9",
        "23"
       ],
       [
-       "7",
+       "8",
        "Real Sociedad",
        "16",
        "-8",
        "22"
       ],
       [
-       "8",
-       "Villarreal",
-       "15",
-       "+4",
-       "21"
-      ],
-      [
        "9",
        "Alavés",
-       "15",
+       "16",
        "+1",
-       "20"
+       "21"
       ],
       [
        "10",
        "Racing",
-       "15",
+       "16",
        "-11",
-       "20"
+       "21"
       ],
       [
        "11",
@@ -963,8 +1338,8 @@
       [
        "13",
        "Rayo",
-       "15",
-       "-10",
+       "16",
+       "-12",
        "18"
       ],
       [
@@ -990,17 +1365,17 @@
       ],
       [
        "17",
-       "Getafe",
-       "15",
-       "-16",
+       "Levante",
+       "16",
+       "-8",
        "13"
       ],
       [
        "18",
-       "Levante",
+       "Getafe",
        "15",
-       "-8",
-       "12"
+       "-16",
+       "13"
       ],
       [
        "19",
@@ -1012,8 +1387,8 @@
       [
        "20",
        "Málaga",
-       "15",
-       "-21",
+       "16",
+       "-27",
        "5"
       ]
      ],
@@ -1065,9 +1440,9 @@
       [
        "5",
        "Como",
-       "14",
-       "+11",
-       "29"
+       "15",
+       "+12",
+       "32"
       ],
       [
        "6",
@@ -1086,8 +1461,8 @@
       [
        "8",
        "Bologna",
-       "14",
-       "+3",
+       "15",
+       "+2",
        "22"
       ],
       [
@@ -1114,9 +1489,9 @@
       [
        "12",
        "Cagliari",
-       "14",
+       "15",
        "-10",
-       "16"
+       "17"
       ],
       [
        "13",
@@ -1135,8 +1510,8 @@
       [
        "15",
        "Lecce",
-       "14",
-       "-13",
+       "15",
+       "-14",
        "13"
       ],
       [
@@ -1148,17 +1523,17 @@
       ],
       [
        "17",
-       "Venezia",
-       "14",
-       "-16",
-       "10"
+       "Sassuolo",
+       "15",
+       "-15",
+       "12"
       ],
       [
        "18",
-       "Sassuolo",
-       "14",
+       "Venezia",
+       "15",
        "-16",
-       "9"
+       "11"
       ],
       [
        "19",
@@ -1195,9 +1570,9 @@
       [
        "1",
        "Dortmund",
-       "12",
-       "+10",
-       "27"
+       "13",
+       "+12",
+       "30"
       ],
       [
        "2",
@@ -1223,71 +1598,71 @@
       [
        "5",
        "RB Leipzig",
-       "12",
-       "+16",
+       "13",
+       "+13",
        "22"
       ],
       [
        "6",
+       "Frankfurt",
+       "13",
+       "-3",
+       "20"
+      ],
+      [
+       "7",
        "Bremen",
        "12",
        "+5",
        "19"
       ],
       [
-       "7",
-       "Frankfurt",
-       "12",
-       "-3",
+       "8",
+       "Elversberg",
+       "13",
+       "-1",
        "19"
       ],
       [
-       "8",
+       "9",
        "Augsburg",
-       "12",
-       "+8",
+       "13",
+       "+6",
        "18"
       ],
       [
-       "9",
+       "10",
+       "Stuttgart",
+       "13",
+       "-2",
+       "17"
+      ],
+      [
+       "11",
+       "Cologne",
+       "13",
+       "+2",
+       "16"
+      ],
+      [
+       "12",
        "Mainz",
        "12",
        "0",
        "16"
       ],
       [
-       "10",
-       "Elversberg",
-       "12",
-       "-4",
-       "16"
-      ],
-      [
-       "11",
+       "13",
        "Hamburg",
        "13",
        "-15",
        "16"
       ],
       [
-       "12",
-       "Stuttgart",
-       "12",
-       "-3",
-       "14"
-      ],
-      [
-       "13",
-       "Cologne",
-       "12",
-       "-1",
-       "13"
-      ],
-      [
        "14",
        "Paderborn",
-       "12",
-       "-1",
+       "13",
+       "-4",
        "13"
       ],
       [
@@ -1307,16 +1682,16 @@
       [
        "17",
        "Union Berlin",
-       "12",
-       "-20",
+       "13",
+       "-21",
        "7"
       ],
       [
        "18",
        "Gladbach",
-       "12",
+       "13",
        "-16",
-       "5"
+       "6"
       ]
      ],
      "align": "llrrr",
@@ -1339,9 +1714,9 @@
       [
        "1",
        "PSG",
-       "13",
-       "+17",
-       "32"
+       "14",
+       "+19",
+       "35"
       ],
       [
        "2",
@@ -1353,8 +1728,8 @@
       [
        "3",
        "Paris FC",
-       "13",
-       "+10",
+       "14",
+       "+8",
        "24"
       ],
       [
@@ -1381,86 +1756,86 @@
       [
        "7",
        "Brest",
-       "13",
-       "+7",
+       "14",
+       "+6",
        "21"
       ],
       [
        "8",
-       "Nice",
-       "13",
-       "+4",
+       "Lens",
+       "14",
+       "+5",
        "20"
       ],
       [
        "9",
+       "Nice",
+       "14",
+       "+3",
+       "20"
+      ],
+      [
+       "10",
        "Rennes",
        "13",
        "0",
        "20"
       ],
       [
-       "10",
+       "11",
        "Lorient",
        "13",
        "+1",
        "19"
       ],
       [
-       "11",
+       "12",
        "Toulouse",
        "14",
        "0",
        "18"
       ],
       [
-       "12",
-       "Lens",
-       "13",
-       "+4",
-       "17"
-      ],
-      [
        "13",
        "Le Mans",
-       "13",
-       "-5",
+       "14",
+       "-7",
        "15"
       ],
       [
        "14",
-       "Strasbourg",
-       "13",
-       "-5",
-       "13"
+       "Troyes",
+       "14",
+       "-11",
+       "14"
       ],
       [
        "15",
+       "Strasbourg",
+       "14",
+       "-6",
+       "13"
+      ],
+      [
+       "16",
        "Auxerre",
        "14",
        "-13",
        "13"
       ],
       [
-       "16",
-       "Troyes",
-       "13",
-       "-12",
-       "11"
-      ],
-      [
        "17",
        "Angers",
-       "13",
-       "-18",
-       "8"
+       "14",
+       "-17",
+       "11"
       ],
       [
        "18",
        "Le Havre AC",
-       "13",
-       "-16",
-       "5"
+       "14",
+       "-14",
+       "8"
       ]
      ],
      "align": "llrrr",
@@ -1714,14 +2089,14 @@
       ],
       [
        "4",
-       "Tijjani Noslin",
-       "Lazio",
+       "Farès Ghedjemis",
+       "Frosinone",
        "5"
       ],
       [
        "5",
-       "Wesley",
-       "AS Roma",
+       "Tijjani Noslin",
+       "Lazio",
        "5"
       ]
      ],
