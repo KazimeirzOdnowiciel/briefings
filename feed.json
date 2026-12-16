@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-16T07:33:08",
+ "generated": "2026-12-16T08:50:01",
  "date": "2026-12-16",
  "greeting": "Good morning — Wednesday, 16 December 2026.",
  "title": "Trump closed the G20 saying Putin wants a peace deal and Zelensky doesn't, while Russian missiles killed seven people in Kyiv",
@@ -1035,11 +1035,11 @@
      "group": null,
      "home": "Nuggets",
      "away": "Trail Blazers",
-     "home_score": 107,
-     "away_score": 92,
+     "home_score": 120,
+     "away_score": 111,
      "home_scorers": null,
      "away_scorers": null,
-     "note": "Nikola Jokic 27 pts, 6 ast; Deni Avdija 22 pts, 6 ast for Portland. Not final: Denver led by 15 with 5:22 left in the fourth quarter",
+     "note": "Nikola Jokic 30 pts, 6 ast for Denver; Portland's Deni Avdija had 25 pts, 6 ast.",
      "flag": null
     }
    ],
@@ -1215,24 +1215,24 @@
       ],
       [
        "6",
-       "Trail Blazers",
-       "15-10",
-       "6",
-       "L3"
-      ],
-      [
-       "7",
        "Mavericks",
        "14-10",
        "6.5",
        "W2"
       ],
       [
-       "8",
-       "Nuggets",
-       "13-10",
        "7",
-       "W1"
+       "Nuggets",
+       "14-10",
+       "6.5",
+       "W2"
+      ],
+      [
+       "8",
+       "Trail Blazers",
+       "15-11",
+       "6.5",
+       "L4"
       ],
       [
        "9",
