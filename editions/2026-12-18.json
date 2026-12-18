@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-18T18:28:04",
+ "generated": "2026-12-18T18:33:18",
  "date": "2026-12-18",
  "greeting": "Good morning — Friday, 18 December 2026.",
  "title": "Congress overrode Trump's veto of the Epstein Files Transparency Act II (415-5 in the House, 98-1 in the Senate), while Iran struck at least eight oil tankers across the Gulf in 24 hours",
@@ -572,8 +572,8 @@
     },
     {
      "type": "story",
-     "headline": "FFXIVClientStructs adds `AddonWorldTravelSelect`",
-     "summary": "commit `f908f257` from 15 December maps the World Travel selection dialog, including `TabCount`, `TabIndex`, data-center and world select lists, help text nodes and `SetTab(int tab)`.",
+     "headline": "FFXIVClientStructs adds AddonWorldTravelSelect",
+     "summary": "commit f908f257 from 15 December maps the World Travel selection dialog, including TabCount, TabIndex, data-center and world select lists, help text nodes and SetTab(int tab).",
      "matters": "plugins automating or reading the World Travel window gain typed struct definitions on the next ClientStructs bump.",
      "url": "https://github.com/aers/FFXIVClientStructs/commit/f908f257",
      "source": "github.com",
@@ -584,8 +584,8 @@
     },
     {
      "type": "story",
-     "headline": "FFXIVClientStructs renames `AddonItemSearchResult.ItemSearchResultItem` to `ResultItem`",
-     "summary": "follow-up commits `dc19abc6` and `478270da` from 15 December shorten the nested struct name and rename `CityStateIconId` to `TownIconId` after PR #2061 moved the struct inside the addon.",
+     "headline": "FFXIVClientStructs renames AddonItemSearchResult.ItemSearchResultItem to ResultItem",
+     "summary": "follow-up commits dc19abc6 and 478270da from 15 December shorten the nested struct name and rename CityStateIconId to TownIconId after PR #2061 moved the struct inside the addon.",
      "matters": "market-board plugins updating for PR #2061 should also switch to the new struct and field names to avoid compile breaks.",
      "url": "https://github.com/aers/FFXIVClientStructs/commit/dc19abc6",
      "source": "github.com",
@@ -608,7 +608,7 @@
      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/28",
      "source": "us.forums.blizzard.com",
      "image": null,
-     "body": null,
+     "body": "December 17, 2026\n\nCamping\n• Fixed an issue where Leader of the Pack and Moonkin Aura were stacking with the Camp Chair camping buff.\n\nClasses\n• Mage\n• Arcane\n• Arcane Wrath now correctly benefits from the Gnome racial Eureka! and the Arcane Subtlety talent.\n• Counterspell now correctly benefits from the Arcane Subtlety talent.\n• Warlock\n• Fixed an issue where Rain of Fire’s channel was benefitting from Haste.\n\nDungeons and Raids\n• The Barrow Deeps\n• Players who die inside the Barrow Deeps raid instance may now speak with a ghostly Fallen Warden near the Winterspring entrance while in ghost form to teleport their spirit to the Mount Hyjal entrance.\n• Fixed a bug that prevented Conquerer of the Deeps credit from being granted to players upon killing Del’lynar Songwood and Sonya Darkhallow.\n• Developers’ notes: With this fix, affected players should now have credit for the previous completion of the raid, but will only receive the expected Legacy Point with their next successful completion of Barrow Deeps.\n• Hyjal Summit\n• Elder Minderel\n• Healing Ala’ro will now begin the encounter.\n• Council of Thorns\n• The Council of Thorns will now reset when leaving the Emerald Antechamber.\n• Anara Chillwind\n• Anara Chillwind will now reset when leaving her encounter space.\n• Nythus\n• Reverted yesterday’s change to Crushing Brambles damage.\n• Developers’ notes: This hotfix did not work as intended, so we’ve removed it entirely.\n• The Wild King\n• Developers’ notes: Yesterday, we indicated that a hotfix reduced the Wild King’s health by 60%. This was a typo and the reduction of 40% was what was intended.\n\nHolidays\n• The Feast of Winter’s Veil\n• Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads.\n• Winter Revelers should no longer mysteriously transform into un-festive humans when slain.\n• Dead Winter Revelers no longer spread holiday cheer when kissed under the mistletoe.\n\nItems\n• Fixed an issue where Darkmoon Card: Heroism was gaining its bonus chance to activate in Cities and Strongholds at all times.\n\nMounts\n• Venomhide Ravasaur no longer requires Raptor Riding, matching the Winterspring Frostsaber.\n• Venomhide Ravasaur now has a cast time of 3 seconds, matching other mounts.\n\nProfessions\n• Reagents\n• Developers’ notes: We’ve made the following updates to decrease the prices and increase the availability of desirable consumables for players taking on high-level content. We’re primarily employing techniques previously used successfully in Classic Anniversary (increased chances to receive…",
      "day": 1,
      "paywall": false
     },
@@ -620,14 +620,14 @@
      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/27",
      "source": "us.forums.blizzard.com",
      "image": null,
-     "body": null,
+     "body": "December 16, 2026\n\nClasses\n• Warrior\n• Fixed an issue with the Fury Warrior Enrage talent not granting the correct damage increase from the Warrior being hit with a critical strike.\n\nDungeons and Raids\n• The Barrow Deeps\n• All non-encounter enemies’ health reduced by 15% and melee damage reduced by 10%.\n• Crystal Revenants are now immune to crowd control.\n• Crystal Revenants’ spell impacts should now be scaled much smaller.\n• Blackmaw Totemics’ Fire Nova damage reduced by 45%.\n• Legashi Satyrs now deal less damage while subjugated.\n• Hungering Felhounds are no longer able to be Subjugated or Feared.\n• Chillhowl\n• Health reduced by 14%.\n• Melee damage reduced by 10%.\n• Stalagmite Upheaval’s single target damage reduced by 10%.\n• Stalagmite Upheaval’s area target damage reduced by 10%.\n• Blizzard’s damage reduced by 20%.\n• Khalith\n• Health of Khalith the Dreadspinner reduced by 10%.\n• Movement speed of Khalith the Dreadspinner reduced.\n• Health of Broodweaver Arrax reduced by 10%.\n• Ruinous Blight initial damage reduced by 15%.\n• Melee damage of Broodweaver Arrax reduced by 30%.\n• Periodic damage of Ruinous Blight reduced by 25%.\n• Dreadful Pierce damage reduced by 30%.\n• Amethrax\n• Redued the health of Amethrax by 20%.\n• Reduced Amethrax’s melee damage by 20%.\n• Jagged Wounds duration lasts 15 seconds (was 20).\n• Unstable Amethyst Periodic Damage reduced by 25%.\n• Crystal Breaker damage reduced by 20%.\n• Geode Pulse damage reduced by 25%.\n• Elder Tangleclaw\n• Reduced the health of the totems by 20%.\n• Reduced the health of Crushing Waters by 20%.\n• Reduced Elder Tangleclaw’s health by 10%.\n• Reduced Elder Tangleclaw’s melee damage by 20%.\n• Reduced the damage of Chain Lightning by 20%.\n• Reduced the damage of Crushing Waters by 25%.\n• Reduced the Raging Rumblers’ melee damage by 20%.\n• Well of Sorrow\n• Increased the Well of Sorrow enrage timer by 60 seconds.\n• Reduced the health of Corrupted Tears by 10%.\n• Reduced the damage inflicted by Merciless Flood by 25%.\n• Reduced the damage inflicted by Power Overwhelming by 25%.\n• Ravus and Darlissa\n• Reduced the health of both Ravus and Darlissa by 40%.\n• Reduced the melee damage of both Ravus and Darlissa by 40%.\n• Reduced the damage of Ravish by 35%.\n• Reduced the damage of Passion Nova by 20%.\n• Reduced the damage of Out With a Bang by 30%.\n• Reduced the health buff of charmed players by 25%.\n• Del’lynar Songwood\n• Reduced the damage of Ruinic Tempest by 33%.\n• Runic Tempest now waits an additional 1.5 seconds before it beings to pulse damage.\n• Reduced the impact damage of Arcane Orb by 33%.\n• Increased…",
      "day": 2,
      "paywall": false
     },
     {
      "type": "story",
      "headline": "WoW Forever Hardcore launches 4 February and opens early PTR testing",
-     "summary": "Blizzard announced the permanent-death ruleset goes live on 4 February at 15:00 PST (00:00 CET on 5 February) with included dead-character transfers, `/makgora` Duels to the Death, no Paladin Bubble Hearth, disabled battlegrounds, 24-hour dungeon lockouts under level 60 and 12 Hardcore-only Legacy Points, while initial testing switched on in the Patch 1.60.2 PTR.",
+     "summary": "Blizzard announced the permanent-death ruleset goes live on 4 February at 15:00 PST (00:00 CET on 5 February) with included dead-character transfers, /makgora Duels to the Death, no Paladin Bubble Hearth, disabled battlegrounds, 24-hour dungeon lockouts under level 60 and 12 Hardcore-only Legacy Points, while initial testing switched on in the Patch 1.60.2 PTR.",
      "matters": "players can try the ruleset on the test realm now ahead of launch, though Blizzard warns the PTR can go offline without notice.",
      "url": "https://news.blizzard.com/en-us/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4",
      "source": "news.blizzard.com",
@@ -639,7 +639,7 @@
     {
      "type": "story",
      "headline": "Blizzard posts a last call for Midnight Season 2 rewards",
-     "summary": "Thursday's checklist flags Ahead of the Curve and Cutting Edge: Ula'tek, Venomous Abyss housing trophies, Mythic+ and Rated PvP Catalyst rewards (`Crystallized Venomblight Manaflux`), and Tier 11 delve achievements retiring when Season 3 begins.",
+     "summary": "Thursday's checklist flags Ahead of the Curve and Cutting Edge: Ula'tek, Venomous Abyss housing trophies, Mythic+ and Rated PvP Catalyst rewards (Crystallized Venomblight Manaflux), and Tier 11 delve achievements retiring when Season 3 begins.",
      "matters": "the post gives raiders and solo delvers their final target list before the season rolls over, though no end date has been announced.",
      "url": "https://news.blizzard.com/en-us/article/24315651/complete-your-wow-midnight-season-2-tasks-before-time-runs-out",
      "source": "news.blizzard.com",
@@ -1022,7 +1022,15 @@
    "items": [
     {
      "type": "note",
+     "text": "Serie A — Frosinone v Lazio, 18:30"
+    },
+    {
+     "type": "note",
      "text": "Bundesliga — Bayern Munich v Werder Bremen, 20:30"
+    },
+    {
+     "type": "note",
+     "text": "Serie A — Lecce v Internazionale, 20:45"
     },
     {
      "type": "note",
