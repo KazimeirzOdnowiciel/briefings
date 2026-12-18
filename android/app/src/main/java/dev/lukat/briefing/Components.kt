@@ -40,6 +40,10 @@ import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.StrokeJoin
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
@@ -199,10 +203,45 @@ internal fun Kicker(text: String, color: Color, dot: Color = color, size: Float 
 internal fun Hairline(modifier: Modifier = Modifier, color: Color = Line) =
     Box(modifier.fillMaxWidth().height(1.dp).background(color))
 
+/** Classic broadsheet double rule: heavy bar over hairline. */
+@Composable
+internal fun DoubleRule(modifier: Modifier = Modifier, tab: Color? = null) {
+    Column(modifier.fillMaxWidth()) {
+        Row(Modifier.fillMaxWidth().height(2.5.dp)) {
+            if (tab != null) Box(Modifier.width(44.dp).fillMaxHeight().background(tab))
+            Box(Modifier.weight(1f).fillMaxHeight().background(Ink))
+        }
+        Spacer(Modifier.height(2.dp))
+        Box(Modifier.fillMaxWidth().height(0.8.dp).background(Ink.copy(alpha = 0.45f)))
+    }
+}
+
+/** Sleek editorial bookmark ribbon icon (outline or filled), replacing the blocky Material star. */
+@Composable
+internal fun BookmarkGlyph(filled: Boolean, tint: Color, size: Dp = 20.dp) {
+    Canvas(Modifier.size(size)) {
+        val w = this.size.width
+        val h = this.size.height
+        val path = Path().apply {
+            moveTo(w * 0.24f, h * 0.14f)
+            lineTo(w * 0.76f, h * 0.14f)
+            lineTo(w * 0.76f, h * 0.88f)
+            lineTo(w * 0.50f, h * 0.70f)
+            lineTo(w * 0.24f, h * 0.88f)
+            close()
+        }
+        if (filled) {
+            drawPath(path, color = tint)
+        } else {
+            drawPath(path, color = tint, style = Stroke(width = w * 0.09f, cap = StrokeCap.Round, join = StrokeJoin.Round))
+        }
+    }
+}
+
 /** The heavy rule that opens a part of the paper, optionally with a tab of colour at its start. */
 @Composable
 internal fun HeavyRule(modifier: Modifier = Modifier, tab: Color? = null) {
-    Row(modifier.fillMaxWidth().height(3.dp)) {
+    Row(modifier.fillMaxWidth().height(2.5.dp)) {
         if (tab != null) Box(Modifier.width(44.dp).fillMaxHeight().background(tab))
         Box(Modifier.weight(1f).fillMaxHeight().background(Ink))
     }
@@ -222,9 +261,9 @@ internal fun PageHead(title: String, note: String, onBack: () -> Unit) {
         Column(Modifier.padding(horizontal = 18.dp)) {
             Text(
                 title, color = Ink, fontSize = 36.sp, lineHeight = 42.sp, fontFamily = Display, fontWeight = FontWeight.SemiBold,
-                letterSpacing = (-0.8).sp, modifier = Modifier.padding(top = 2.dp, bottom = 6.dp)
+                letterSpacing = (-0.8).sp, modifier = Modifier.padding(top = 2.dp, bottom = 8.dp)
             )
-            HeavyRule()
+            DoubleRule()
         }
     }
 }
@@ -324,23 +363,29 @@ internal fun TopBar(
                 letterSpacing = (-0.6).sp,
             )
         }
-        Row(Modifier.align(Alignment.CenterEnd)) {
+        Row(Modifier.align(Alignment.CenterEnd), verticalAlignment = Alignment.CenterVertically) {
             Box {
-                RoundIcon(onSaved) { Icon(Icons.Filled.Star, "Saved", tint = if (savedCount > 0) Accent else Ink, modifier = Modifier.size(21.dp)) }
+                RoundIcon(onSaved) { BookmarkGlyph(filled = savedCount > 0, tint = if (savedCount > 0) Accent else Ink, size = 20.dp) }
                 if (savedCount > 0) {
-                    Text(
-                        "$savedCount",
-                        color = AccentInk,
-                        fontSize = 9.sp,
-                        fontFamily = Sans,
-                        fontWeight = FontWeight.Bold,
+                    Box(
+                        contentAlignment = Alignment.Center,
                         modifier = Modifier
                             .align(Alignment.TopEnd)
-                            .padding(top = 3.dp, end = 2.dp)
+                            .padding(top = 4.dp, end = 4.dp)
+                            .size(15.dp)
                             .clip(CircleShape)
-                            .background(Accent)
-                            .padding(horizontal = 4.dp, vertical = 0.dp)
-                    )
+                            .background(Ink)
+                    ) {
+                        Text(
+                            if (savedCount > 9) "9+" else "$savedCount",
+                            color = Bg,
+                            fontSize = 8.5.sp,
+                            lineHeight = 9.sp,
+                            fontFamily = Sans,
+                            fontWeight = FontWeight.Bold,
+                            style = tnum
+                        )
+                    }
                 }
             }
             Box {
@@ -389,12 +434,18 @@ internal fun ReadBar(fraction: Float, hue: Color, height: Dp = 2.dp) {
     }
 }
 
-/** One square per story: filled once read. Reads like the dots in a paper's index. */
+/** Slim horizontal dash per story: filled once read. Crisp editorial index progress. */
 @Composable
 internal fun ReadPips(total: Int, done: Int, hue: Color) {
     Row(horizontalArrangement = Arrangement.spacedBy(3.dp), verticalAlignment = Alignment.CenterVertically) {
-        repeat(total.coerceAtMost(8)) { i ->
-            Box(Modifier.size(5.dp).background(if (i < done) hue else Line))
+        repeat(total.coerceAtMost(7)) { i ->
+            Box(
+                Modifier
+                    .width(9.dp)
+                    .height(2.5.dp)
+                    .clip(RoundedCornerShape(1.dp))
+                    .background(if (i < done) hue else Line)
+            )
         }
     }
 }

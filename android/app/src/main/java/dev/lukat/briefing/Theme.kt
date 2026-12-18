@@ -25,17 +25,17 @@ internal object Palette {
     var light by mutableStateOf(false)
 
     // surfaces
-    val bg get() = if (light) Color(0xFFF3EEE4) else Color(0xFF0E0D0B)
-    val panel get() = if (light) Color(0xFFFBF8F1) else Color(0xFF181613)
-    val panel2 get() = if (light) Color(0xFFEAE3D5) else Color(0xFF221F1A)
-    val panel3 get() = if (light) Color(0xFFDFD6C5) else Color(0xFF2C2822)
-    val line get() = if (light) Color(0xFFD9D0BF) else Color(0xFF2A2621)
+    val bg get() = if (light) Color(0xFFF4EFE6) else Color(0xFF0D0C0A)
+    val panel get() = if (light) Color(0xFFFCF9F3) else Color(0xFF161411)
+    val panel2 get() = if (light) Color(0xFFECE5D8) else Color(0xFF201D18)
+    val panel3 get() = if (light) Color(0xFFE0D7C7) else Color(0xFF2B2721)
+    val line get() = if (light) Color(0xFFD6CEC0) else Color(0xFF2B2722)
 
     // text
-    val ink get() = if (light) Color(0xFF14120F) else Color(0xFFF1EADD)
-    val body get() = if (light) Color(0xFF3F3B34) else Color(0xFFCFC7B8)
-    val dim get() = if (light) Color(0xFF746D61) else Color(0xFF968E80)
-    val faint get() = if (light) Color(0xFF9C9486) else Color(0xFF665F54)
+    val ink get() = if (light) Color(0xFF14120F) else Color(0xFFF2ECE0)
+    val body get() = if (light) Color(0xFF3E3A33) else Color(0xFFD0C8B8)
+    val dim get() = if (light) Color(0xFF70695E) else Color(0xFF989082)
+    val faint get() = if (light) Color(0xFF9A9284) else Color(0xFF665F54)
 
     // accents
     val accent get() = if (light) Color(0xFFC2410C) else Color(0xFFFF7A45)

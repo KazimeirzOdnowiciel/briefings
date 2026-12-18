@@ -39,6 +39,7 @@ import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.PageSize
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
@@ -53,6 +54,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.BiasAlignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
@@ -117,7 +119,7 @@ internal fun CategoryScreen(
                     modifier = Modifier.padding(top = 2.dp, bottom = 6.dp)
                 )
             }
-            HeavyRule(tab = hue)
+            DoubleRule(tab = hue)
         }
         CategoryStrip(browsable, section.name, onSwitch)
         Hairline(Modifier.padding(horizontal = 18.dp))
@@ -172,13 +174,18 @@ private fun CategoryStrip(sections: List<Section>, current: String, onSwitch: (S
                 },
                 horizontalAlignment = Alignment.Start
             ) {
-                Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(top = 11.dp, bottom = 9.dp)) {
-                    Text(emojiOf(s.name), fontSize = 12.sp, modifier = Modifier.alpha(if (on) 1f else 0.6f))
-                    Spacer(Modifier.width(5.dp))
+                Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(top = 12.dp, bottom = 10.dp)) {
+                    Box(
+                        Modifier
+                            .size(6.dp)
+                            .clip(CircleShape)
+                            .background(if (on) hue else hue.copy(alpha = 0.45f))
+                    )
+                    Spacer(Modifier.width(7.dp))
                     Text(cleanName(s.name), color = if (on) Ink else Dim, fontSize = 13.5.sp,
                         fontWeight = if (on) FontWeight.Bold else FontWeight.Medium, maxLines = 1)
                 }
-                Box(Modifier.fillMaxWidth().height(3.dp).background(if (on) hue else Color.Transparent))
+                Box(Modifier.fillMaxWidth().height(2.5.dp).background(if (on) hue else Color.Transparent))
             }
         }
     }
@@ -197,7 +204,7 @@ private fun StoryDeck(section: Section, date: String, wide: Boolean, read: Set<S
 
     Column(Modifier.fillMaxSize()) {
         if (status.isNotEmpty()) {
-            Ticker(status.mapNotNull { it.headline }, hue)
+            Ticker(status.mapNotNull { it.headline }, hue, perRow = if (wide) 6 else 3)
             Spacer(Modifier.height(12.dp))
         }
         if (stories.isEmpty()) {
@@ -262,45 +269,57 @@ private fun StoryDeck(section: Section, date: String, wide: Boolean, read: Set<S
     }
 }
 
-/** Market tape or a version line, set as a row of figures between hairlines, like a paper's markets strip. */
+/** Market tape or a version line, wrapped cleanly across rows so no figure is clipped mid-character.
+ *  Uses plain Row/Column (no BoxWithConstraints) so it works inside IntrinsicSize.Min on unfolded home. */
 @Composable
-internal fun Ticker(lines: List<String>, hue: Color, edge: Dp = 18.dp, modifier: Modifier = Modifier) {
+internal fun Ticker(lines: List<String>, hue: Color, edge: Dp = 18.dp, perRow: Int = 3, modifier: Modifier = Modifier) {
     val parts = remember(lines) { lines.flatMap { it.split(" · ") }.map { it.trim() }.filter { it.isNotEmpty() } }
+    val cols = perRow.coerceIn(1, parts.size.coerceAtLeast(1))
+    val rows = parts.chunked(cols)
     Column(modifier.fillMaxWidth().padding(horizontal = edge)) {
-        Hairline(color = Ink.copy(alpha = 0.5f))
-        // a plain scrolling row, not a lazy one: it also sits inside an equal-height row on the unfolded home
-        Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).horizontalScroll(rememberScrollState())) {
-            parts.forEachIndexed { i, p ->
-                if (i > 0) Box(Modifier.width(1.dp).fillMaxHeight().padding(vertical = 8.dp).background(Line))
-                val m = Regex("^(.*?)\\s+(\\$?[\\d.,]+.*)$").find(p)
-                Column(Modifier.padding(start = if (i == 0) 0.dp else 14.dp, end = 14.dp, top = 9.dp, bottom = 9.dp)) {
-                    if (m != null) {
-                        SmallCaps(m.groupValues[1], Dim, 9.5f)
-                        val value = m.groupValues[2]
-                        val change = Regex("\\(([+\\-−][\\d.]+%)\\)").find(value)?.groupValues?.get(1)
-                        Row(verticalAlignment = Alignment.Bottom) {
-                            Text(
-                                value.substringBefore(" (").trim(),
-                                color = Ink, fontSize = 17.sp, fontFamily = Display, fontWeight = FontWeight.SemiBold,
-                                style = TextStyle(fontFeatureSettings = "tnum, lnum")
-                            )
-                            if (change != null) {
-                                val upward = change.startsWith("+")
-                                Spacer(Modifier.width(6.dp))
+        Hairline(color = Ink.copy(alpha = 0.55f))
+        rows.forEachIndexed { ri, chunk ->
+            if (ri > 0) Hairline(color = Line.copy(alpha = 0.8f))
+            Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min)) {
+                chunk.forEachIndexed { ci, p ->
+                    if (ci > 0) Box(Modifier.width(1.dp).fillMaxHeight().padding(vertical = 8.dp).background(Line))
+                    val m = Regex("^(.*?)\\s+(\\$?[\\d.,]+.*)$").find(p)
+                    Column(
+                        Modifier
+                            .weight(1f)
+                            .padding(start = if (ci == 0) 0.dp else 10.dp, end = if (ci == chunk.lastIndex) 0.dp else 8.dp, top = 8.dp, bottom = 8.dp)
+                    ) {
+                        if (m != null) {
+                            SmallCaps(m.groupValues[1], Dim, 9f)
+                            Spacer(Modifier.height(1.dp))
+                            val value = m.groupValues[2]
+                            val change = Regex("\\(([+\\-−][\\d.]+%)\\)").find(value)?.groupValues?.get(1)
+                            Row(verticalAlignment = Alignment.Bottom) {
                                 Text(
-                                    (if (upward) "▲ " else "▼ ") + change.trimStart('+', '-', '−'),
-                                    color = if (upward) Up else Down, fontSize = 11.sp, fontWeight = FontWeight.SemiBold,
-                                    style = TextStyle(fontFeatureSettings = "tnum, lnum"), modifier = Modifier.padding(bottom = 2.dp)
+                                    value.substringBefore(" (").trim(),
+                                    color = Ink, fontSize = 15.sp, fontFamily = Display, fontWeight = FontWeight.SemiBold,
+                                    maxLines = 1, style = TextStyle(fontFeatureSettings = "tnum, lnum")
                                 )
+                                if (change != null) {
+                                    val upward = change.startsWith("+")
+                                    Spacer(Modifier.width(4.dp))
+                                    Text(
+                                        (if (upward) "▲" else "▼") + change.trimStart('+', '-', '−'),
+                                        color = if (upward) Up else Down, fontSize = 10.sp, fontWeight = FontWeight.Bold,
+                                        maxLines = 1, style = TextStyle(fontFeatureSettings = "tnum, lnum"),
+                                        modifier = Modifier.padding(bottom = 1.dp)
+                                    )
+                                }
                             }
+                        } else {
+                            Text(p, color = Body, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(vertical = 4.dp))
                         }
-                    } else {
-                        Text(p, color = Body, fontSize = 12.5.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.padding(vertical = 6.dp))
                     }
                 }
+                repeat(cols - chunk.size) { Spacer(Modifier.weight(1f)) }
             }
         }
-        Hairline(color = Ink.copy(alpha = 0.5f))
+        Hairline(color = Ink.copy(alpha = 0.55f))
     }
 }
 
@@ -338,36 +357,38 @@ private fun StoryCard(
             Box(Modifier.weight(1f)) {
             Column(Modifier.fillMaxSize().verticalScroll(scroll)) {
                 if (photo != null) {
+                    val photoH = if (tall < 560.dp) (tall * 0.26f).coerceIn(115.dp, 150.dp) else (tall * 0.29f).coerceIn(140.dp, 260.dp)
                     AsyncImage(
                         photo, null, contentScale = ContentScale.Crop,
-                        modifier = Modifier.fillMaxWidth().height((tall * 0.38f).coerceIn(170.dp, 360.dp)).background(Panel2)
+                        alignment = BiasAlignment(0f, -0.45f),
+                        modifier = Modifier.fillMaxWidth().height(photoH).background(Panel2)
                     )
-                    Box(Modifier.fillMaxWidth().height(3.dp).background(hue))
-                    Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 16.dp)) {
+                    Box(Modifier.fillMaxWidth().height(2.5.dp).background(hue))
+                    Column(Modifier.padding(start = 18.dp, end = 18.dp, top = 14.dp)) {
                         CardKicker(item, hue, section, isRead)
-                        Spacer(Modifier.height(10.dp))
+                        Spacer(Modifier.height(8.dp))
                         Text(
                             item.headline.orEmpty(),
-                            color = Ink, fontSize = 25.sp, lineHeight = 30.sp, fontFamily = Display,
+                            color = Ink, fontSize = 23.sp, lineHeight = 28.sp, fontFamily = Display,
                             fontWeight = FontWeight.SemiBold, letterSpacing = (-0.2).sp
                         )
                     }
                 } else {
-                    Poster(item, number, hue, section, isRead, minHeight = (tall * 0.42f).coerceIn(210.dp, 380.dp))
+                    Poster(item, number, hue, section, isRead, minHeight = (tall * 0.34f).coerceIn(180.dp, 310.dp))
                 }
-                Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 14.dp)) {
+                Column(Modifier.padding(start = 18.dp, end = 18.dp, top = 10.dp, bottom = 14.dp)) {
                     item.summary?.let {
-                        // the standfirst: serif, a size up from body text
-                        Text(sentenceCase(it), color = Body, fontSize = 16.5.sp, lineHeight = 24.sp, fontFamily = Serif)
+                        // the standfirst: serif, balanced so headline + summary + matters fit above the fold
+                        Text(sentenceCase(it), color = Body, fontSize = 15.5.sp, lineHeight = 22.sp, fontFamily = Serif)
                     }
                     item.matters?.let {
-                        Spacer(Modifier.height(16.dp))
+                        Spacer(Modifier.height(14.dp))
                         Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min)) {
-                            Box(Modifier.width(3.dp).fillMaxHeight().background(hue))
-                            Column(Modifier.padding(start = 14.dp, top = 1.dp, bottom = 1.dp)) {
-                                SmallCaps("Why it matters", hue, 10f)
-                                Spacer(Modifier.height(5.dp))
-                                Text(sentenceCase(it), color = Ink, fontSize = 15.sp, lineHeight = 21.sp, fontWeight = FontWeight.Medium)
+                            Box(Modifier.width(2.5.dp).fillMaxHeight().background(hue))
+                            Column(Modifier.padding(start = 12.dp, top = 1.dp, bottom = 1.dp)) {
+                                SmallCaps("Why it matters", hue, 9.5f)
+                                Spacer(Modifier.height(4.dp))
+                                Text(sentenceCase(it), color = Ink, fontSize = 14.sp, lineHeight = 19.5.sp, fontWeight = FontWeight.Medium)
                             }
                         }
                     }
@@ -485,13 +506,15 @@ private fun ActionPill(label: String, primary: Boolean, modifier: Modifier = Mod
 @Composable
 private fun SportBoard(section: Section) {
     val hue = sectionHue(section.name)
+    val isFixtures = section.kind == "fixtures"
     // group consecutive items under their league / competition label
     val groups = remember(section) {
         val out = mutableListOf<Pair<String?, MutableList<Item>>>()
         section.items.forEach { item ->
-            val label = when (item.type) {
-                "score" -> item.group
-                "fixture" -> item.text?.substringBefore(" — ", "")?.takeIf { it.isNotBlank() && it.length < 40 }
+            val label = when {
+                item.type == "score" -> item.group
+                isFixtures -> null // Tonight renders each slot cleanly with its own time & competition badge
+                item.type == "fixture" -> item.text?.substringBefore(" — ", "")?.takeIf { it.isNotBlank() && it.length < 40 }
                 else -> null
             }
             if (out.isEmpty() || out.last().first != label) out.add(label to mutableListOf())
@@ -513,18 +536,23 @@ private fun SportBoard(section: Section) {
                 Hairline(color = Ink.copy(alpha = 0.5f))
                 items.forEachIndexed { i, item ->
                     if (i > 0) Hairline()
-                    Column(Modifier.padding(vertical = 6.dp)) {
-                        when (item.type) {
-                            "score" -> {
+                    Column(Modifier.padding(vertical = 8.dp)) {
+                        when {
+                            item.type == "score" -> {
+                                val (homeClean, awayClean, extraNote) = splitScorerNote(item)
                                 ScoreLine(item, big = true)
-                                Scorers(item)
-                                val note = listOfNotNull(item.flag, item.note).joinToString(" · ")
+                                Scorers(homeClean, awayClean)
+                                val note = listOfNotNull(item.flag, item.note, extraNote).filter { it.isNotBlank() }.joinToString(" · ")
                                 if (note.isNotBlank()) {
-                                    Text(note, color = Dim, fontSize = 13.sp, lineHeight = 18.sp, fontFamily = Serif, fontStyle = FontStyle.Italic,
-                                        textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(top = 2.dp, bottom = 2.dp))
+                                    Text(
+                                        note, color = Dim, fontSize = 12.5.sp, lineHeight = 17.5.sp,
+                                        fontFamily = Serif, fontStyle = FontStyle.Italic,
+                                        textAlign = TextAlign.Center,
+                                        modifier = Modifier.fillMaxWidth().padding(top = 4.dp, bottom = 2.dp, start = 12.dp, end = 12.dp)
+                                    )
                                 }
                             }
-                            "fixture" -> FixtureLine(item.text.orEmpty(), hue, hasLabel = label != null)
+                            isFixtures || item.type == "fixture" -> TonightRow(item.text.orEmpty(), hue)
                             else -> Text(item.text.orEmpty(), color = Body, fontSize = 14.sp, lineHeight = 20.sp, modifier = Modifier.padding(vertical = 4.dp))
                         }
                     }
@@ -534,20 +562,97 @@ private fun SportBoard(section: Section) {
     }
 }
 
+/** Pull any trailing "— note" trapped inside a scorer string so it renders full-width below both columns. */
+private fun splitScorerNote(item: Item): Triple<List<String>, List<String>, String?> {
+    val notes = mutableListOf<String>()
+    fun clean(list: List<String>): List<String> = list.mapNotNull { raw ->
+        val idx = raw.indexOf(" — ")
+        if (idx >= 0) {
+            raw.substring(idx + 3).trim().takeIf { it.isNotEmpty() }?.let(notes::add)
+            raw.substring(0, idx).trim().takeIf { it.isNotEmpty() }
+        } else {
+            val idx2 = raw.indexOf(" – ")
+            if (idx2 >= 0) {
+                raw.substring(idx2 + 3).trim().takeIf { it.isNotEmpty() }?.let(notes::add)
+                raw.substring(0, idx2).trim().takeIf { it.isNotEmpty() }
+            } else raw.trim().takeIf { it.isNotEmpty() }
+        }
+    }
+    val home = clean(item.homeScorers.orEmpty())
+    val away = clean(item.awayScorers.orEmpty())
+    return Triple(home, away, notes.joinToString(" · ").takeIf { it.isNotEmpty() })
+}
+
 /** Goal scorers under each side, lined up with that side's name. */
 @Composable
-private fun Scorers(item: Item) {
-    val home = item.homeScorers.orEmpty()
-    val away = item.awayScorers.orEmpty()
+private fun Scorers(home: List<String>, away: List<String>) {
     if (home.isEmpty() && away.isEmpty()) return
-    Row(Modifier.fillMaxWidth().padding(bottom = 4.dp)) {
+    Row(Modifier.fillMaxWidth().padding(top = 2.dp, bottom = 2.dp)) {
         Column(Modifier.weight(1f), horizontalAlignment = Alignment.End) {
-            home.forEach { Text(it, color = Dim, fontSize = 12.5.sp, lineHeight = 17.sp, textAlign = TextAlign.End) }
+            home.forEach { Text(it, color = Dim, fontSize = 12.sp, lineHeight = 16.5.sp, textAlign = TextAlign.End) }
         }
-        // as wide as the score between the two names (see ScoreLine)
-        Spacer(Modifier.width(96.dp))
+        // aligned with the score numeral column (see ScoreLine)
+        Spacer(Modifier.width(78.dp))
         Column(Modifier.weight(1f)) {
-            away.forEach { Text(it, color = Dim, fontSize = 12.5.sp, lineHeight = 17.sp) }
+            away.forEach { Text(it, color = Dim, fontSize = 12.sp, lineHeight = 16.5.sp) }
+        }
+    }
+}
+
+/** A crisp structured broadcast slot for Tonight: kick-off time badge on left, competition & matchups on right. */
+@Composable
+private fun TonightRow(text: String, hue: Color) {
+    // Handle multi-competition lines joined with "; " (e.g. "Premier League — A v B; Bundesliga — C v D, 17:30")
+    val dayMatch = Regex("\\((Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\\)").find(text)?.groupValues?.get(1)?.uppercase()
+    val timeMatch = Regex("\\b\\d{1,2}:\\d{2}\\b").find(text)?.value
+    val poland = Regex("poland|polska|ekstraklasa", RegexOption.IGNORE_CASE).containsMatchIn(text)
+    val stripped = text
+        .replace(Regex("\\s*\\((Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\\)"), "")
+        .replace(Regex(",?\\s*\\b\\d{1,2}:\\d{2}\\b"), "")
+        .trim()
+        .trimEnd(',', ';')
+    val blocks = stripped.split(Regex(";\\s+")).filter { it.isNotBlank() }
+
+    Row(verticalAlignment = Alignment.Top, modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
+        Column(Modifier.width(68.dp).padding(end = 12.dp), horizontalAlignment = Alignment.Start) {
+            Text(
+                timeMatch ?: "—",
+                color = if (poland) Accent else Ink,
+                fontSize = 19.sp,
+                lineHeight = 21.sp,
+                fontFamily = Display,
+                fontWeight = FontWeight.SemiBold,
+                style = TextStyle(fontFeatureSettings = "tnum, lnum")
+            )
+            if (dayMatch != null) {
+                SmallCaps(dayMatch, if (poland) Accent else Faint, 9f)
+            }
+        }
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            blocks.forEach { blk ->
+                val comp = blk.substringBefore(" — ", "").trim().takeIf { " — " in blk && it.length < 36 }
+                val rawMatches = if (comp != null) blk.substringAfter(" — ").trim() else blk.trim()
+                val matches = rawMatches.split(Regex(",\\s+|\\s+and\\s+")).map { it.trim() }.filter { it.isNotEmpty() }
+                val isBlockPolish = comp?.let { Regex("poland|polska|ekstraklasa", RegexOption.IGNORE_CASE).containsMatchIn(it) } == true
+                Column {
+                    if (comp != null) {
+                        val compColor = if (isBlockPolish) Accent else hue
+                        SmallCaps(comp, compColor, 9.5f)
+                        Spacer(Modifier.height(2.dp))
+                    }
+                    matches.forEach { match ->
+                        val isMatchPolish = isBlockPolish || Regex("poland|polska", RegexOption.IGNORE_CASE).containsMatchIn(match)
+                        Text(
+                            match,
+                            color = if (isMatchPolish) Ink else Body,
+                            fontSize = 15.sp,
+                            lineHeight = 21.sp,
+                            fontFamily = Serif,
+                            fontWeight = if (isMatchPolish) FontWeight.SemiBold else FontWeight.Normal
+                        )
+                    }
+                }
+            }
         }
     }
 }

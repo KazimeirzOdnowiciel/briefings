@@ -48,6 +48,7 @@ import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.BiasAlignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.graphicsLayer
@@ -128,21 +129,26 @@ internal fun HomeScreen(
             if (updateLabel != null) item(span = full) { UpdateCard(updateLabel, updateError, onUpdate) }
 
             if (sideBySide) {
-                // unfolded: the lead takes the left, In short and the week ahead run down the right
+                // unfolded: the lead + market tape take the left, In short and the week ahead run down the right
                 item(span = full) {
                     Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).padding(top = 18.dp)) {
-                        Lead(feed, hero, wide, news, read, Modifier.weight(1.65f))
-                        Box(Modifier.padding(horizontal = 22.dp).width(1.dp).fillMaxHeight().background(Line))
+                        Column(Modifier.weight(1.62f)) {
+                            Lead(feed, hero, wide, news, read)
+                            if (tape.isNotEmpty()) {
+                                Spacer(Modifier.height(20.dp))
+                                Ticker(tape, sectionHue("Money"), edge = 0.dp, perRow = 3)
+                            }
+                        }
+                        Box(Modifier.padding(horizontal = 24.dp).width(1.dp).fillMaxHeight().background(Line))
                         Column(Modifier.weight(1f)) {
                             CatchUp(digest, feed.title)
                             if (agenda != null) {
-                                Spacer(Modifier.height(22.dp))
+                                Spacer(Modifier.height(24.dp))
                                 AgendaCard(agenda, feed.date) { onCategory(agenda.name) }
                             }
                         }
                     }
                 }
-                if (tape.isNotEmpty()) item(span = full) { Ticker(tape, sectionHue("Money"), edge = 0.dp, modifier = Modifier.padding(top = 24.dp)) }
             } else {
                 item(span = full) { Lead(feed, hero, wide, news, read, Modifier.padding(top = 16.dp)) }
                 if (tape.isNotEmpty()) item(span = full) { Ticker(tape, sectionHue("Money"), edge = 0.dp, modifier = Modifier.padding(top = 20.dp)) }
@@ -197,15 +203,15 @@ internal fun rowSpans(n: Int, columns: Int, preferred: Int): List<Int> {
     }
 }
 
-/** Under the nameplate: a heavy rule, the date and the weather in small capitals, a hairline. */
+/** Under the nameplate: a broadsheet double rule, the date and the weather in small capitals, a hairline. */
 @Composable
 private fun Dateline(date: String, weather: String?, offline: Boolean) {
     Column(Modifier.fillMaxWidth()) {
-        HeavyRule()
+        DoubleRule()
         Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(vertical = 8.dp)) {
-            SmallCaps(longDate(date) + " · Warsaw", Ink, 10.5f, modifier = Modifier.weight(1f))
+            SmallCaps(longDate(date) + " · Warsaw", Ink, 10f, modifier = Modifier.weight(1f))
             when {
-                offline -> SmallCaps("Offline copy", Amber, 10f)
+                offline -> SmallCaps("Offline copy", Amber, 9.5f)
                 weather != null -> Text(weather, color = Dim, fontSize = 11.5.sp, fontFamily = Sans, fontWeight = FontWeight.Medium, maxLines = 1)
             }
         }
@@ -282,23 +288,29 @@ private fun Lead(feed: Feed, hero: String?, wide: Boolean, news: List<Section>, 
                 model = hero,
                 contentDescription = null,
                 contentScale = ContentScale.Crop,
-                modifier = Modifier.fillMaxWidth().aspectRatio(if (wide) 1.6f else 1.45f).background(Panel2)
+                alignment = BiasAlignment(0f, -0.45f),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .aspectRatio(if (wide) 1.72f else 1.54f)
+                    .clip(RoundedCornerShape(2.dp))
+                    .background(Panel2)
+                    .border(1.dp, Ink.copy(alpha = 0.08f), RoundedCornerShape(2.dp))
             )
-            Spacer(Modifier.height(14.dp))
+            Spacer(Modifier.height(12.dp))
         }
         Kicker("The lead", Accent)
-        Spacer(Modifier.height(9.dp))
+        Spacer(Modifier.height(8.dp))
         Text(
             feed.title ?: "Daily Briefing",
             color = Ink,
             // the edition title is a full sentence; a long one steps down a size instead of running to six lines
-            fontSize = if (long) (if (wide) 28.sp else 25.sp) else if (wide) 33.sp else 30.sp,
-            lineHeight = if (long) (if (wide) 33.sp else 30.sp) else if (wide) 38.sp else 35.sp,
+            fontSize = if (long) (if (wide) 27.sp else 24.sp) else if (wide) 32.sp else 29.sp,
+            lineHeight = if (long) (if (wide) 32.sp else 29.sp) else if (wide) 37.sp else 34.sp,
             fontFamily = Display,
             fontWeight = FontWeight.SemiBold,
             letterSpacing = (-0.25).sp
         )
-        Spacer(Modifier.height(14.dp))
+        Spacer(Modifier.height(12.dp))
         val meta = listOfNotNull(
             feed.workout?.let(::compactWorkout),
             if (done == 0) "$total stories" else "$done of $total read",
@@ -311,17 +323,17 @@ private fun Lead(feed: Feed, hero: String?, wide: Boolean, news: List<Section>, 
     }
 }
 
-/** TL;DR, What changed and Following under one head, switched by words, numbered like a column of briefs. */
+/** TL;DR, What changed and Following under one head, switched by clean underlined tabs. */
 @Composable
 private fun CatchUp(digest: List<Section>, title: String?, modifier: Modifier = Modifier) {
     var tab by remember(digest) { mutableIntStateOf(0) }
     val current = digest.getOrNull(tab) ?: digest.first()
     Column(modifier.fillMaxWidth()) {
-        HeavyRule()
+        DoubleRule()
         Row(
-            horizontalArrangement = Arrangement.spacedBy(16.dp),
-            verticalAlignment = Alignment.Bottom,
-            modifier = Modifier.padding(top = 8.dp)
+            horizontalArrangement = Arrangement.spacedBy(18.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            modifier = Modifier.padding(top = 10.dp)
         ) {
             digest.forEachIndexed { i, s ->
                 val label = when {
@@ -330,16 +342,24 @@ private fun CatchUp(digest: List<Section>, title: String?, modifier: Modifier = 
                     else -> cleanName(s.name)
                 }
                 val on = i == tab
-                Text(
-                    label, color = if (on) Ink else Dim, fontSize = if (on) 21.sp else 14.sp,
-                    fontFamily = if (on) Display else Sans, fontWeight = if (on) FontWeight.SemiBold else FontWeight.Medium,
-                    letterSpacing = if (on) (-0.3).sp else 0.sp,
-                    maxLines = 1,
-                    modifier = Modifier.clickable { tab = i }.padding(bottom = if (on) 0.dp else 3.dp)
-                )
+                Column(
+                    Modifier.clickable { tab = i },
+                    horizontalAlignment = Alignment.Start
+                ) {
+                    Text(
+                        label,
+                        color = if (on) Ink else Dim,
+                        fontSize = 14.sp,
+                        fontFamily = Sans,
+                        fontWeight = if (on) FontWeight.Bold else FontWeight.Medium,
+                        maxLines = 1,
+                        modifier = Modifier.padding(bottom = 6.dp)
+                    )
+                    Box(Modifier.width(if (on) 28.dp else 0.dp).height(2.dp).background(Accent))
+                }
             }
         }
-        Spacer(Modifier.height(4.dp))
+        Hairline()
         AnimatedContent(targetState = current, transitionSpec = { fadeIn(tween(180)) togetherWith fadeOut(tween(120)) },
             contentKey = { it.name }, label = "catchup") { s ->
             Column {
@@ -350,18 +370,19 @@ private fun CatchUp(digest: List<Section>, title: String?, modifier: Modifier = 
                         Text(
                             "${i + 1}",
                             color = Accent,
-                            fontSize = 30.sp,
-                            lineHeight = 30.sp,
+                            fontSize = 26.sp,
+                            lineHeight = 28.sp,
                             fontFamily = Display,
+                            fontStyle = FontStyle.Italic,
                             fontWeight = FontWeight.Medium,
-                            modifier = Modifier.width(32.dp)
+                            modifier = Modifier.width(26.dp)
                         )
                         Column(Modifier.weight(1f)) {
                             Text(
                                 item.headline.orEmpty(),
                                 color = Ink,
-                                fontSize = 17.sp,
-                                lineHeight = 23.sp,
+                                fontSize = 16.5.sp,
+                                lineHeight = 22.sp,
                                 fontFamily = Serif,
                                 fontWeight = FontWeight.Medium
                             )
@@ -402,21 +423,22 @@ private fun IndexEntry(section: Section, date: String, read: Set<String>, exclud
             .graphicsLayer { scaleX = scale; scaleY = scale }
             .clickable(interactionSource = source, indication = androidx.compose.material3.ripple()) { onClick() }
     ) {
-        Row(Modifier.padding(top = 14.dp, bottom = 15.dp)) {
+        Row(Modifier.padding(top = 14.dp, bottom = 15.dp), verticalAlignment = Alignment.Top) {
             Column(Modifier.weight(1f)) {
+                val allRead = done == stories.size && done > 0
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Box(Modifier.width(14.dp).height(3.dp).background(hue))
-                    Spacer(Modifier.width(8.dp))
-                    SmallCaps(cleanName(section.name), Ink, 10.5f, modifier = Modifier.weight(1f, fill = false))
+                    Box(Modifier.width(12.dp).height(3.dp).background(hue))
+                    Spacer(Modifier.width(7.dp))
+                    SmallCaps(cleanName(section.name), if (allRead) Dim else Ink, 10f, modifier = Modifier.weight(1f, fill = false))
                     Spacer(Modifier.width(10.dp))
-                    ReadPips(stories.size, done, hue)
+                    if (allRead) SmallCaps("Done", hue, 9f) else ReadPips(stories.size, done, hue)
                 }
                 Spacer(Modifier.height(8.dp))
                 Text(
                     stories.firstOrNull()?.headline.orEmpty(),
-                    color = if (done == stories.size && done > 0) Dim else Ink,
-                    fontSize = 18.sp,
-                    lineHeight = 23.sp,
+                    color = if (allRead) Dim else Ink,
+                    fontSize = 17.5.sp,
+                    lineHeight = 22.sp,
                     fontFamily = Serif,
                     fontWeight = FontWeight.SemiBold,
                     letterSpacing = (-0.2).sp,
@@ -432,7 +454,12 @@ private fun IndexEntry(section: Section, date: String, read: Set<String>, exclud
                 Spacer(Modifier.width(14.dp))
                 AsyncImage(
                     photo, null, contentScale = ContentScale.Crop,
-                    modifier = Modifier.padding(top = 22.dp).size(84.dp).background(hue.copy(alpha = 0.2f))
+                    alignment = BiasAlignment(0f, -0.45f),
+                    modifier = Modifier
+                        .size(76.dp)
+                        .clip(RoundedCornerShape(2.dp))
+                        .background(hue.copy(alpha = 0.14f))
+                        .border(1.dp, Ink.copy(alpha = 0.08f), RoundedCornerShape(2.dp))
                 )
             }
         }
@@ -582,8 +609,9 @@ internal fun ScoreLine(item: Item, big: Boolean = false) {
             item.home.orEmpty(),
             color = if (hs > aws) Ink else Dim,
             fontWeight = if (hs > aws) FontWeight.SemiBold else FontWeight.Normal,
-            fontSize = if (big) 15.sp else 13.5.sp,
-            maxLines = 1,
+            fontSize = if (big) 14.5.sp else 13.5.sp,
+            lineHeight = if (big) 18.sp else 16.sp,
+            maxLines = 2,
             overflow = TextOverflow.Ellipsis,
             textAlign = TextAlign.End,
             modifier = Modifier.weight(1f)
@@ -593,21 +621,22 @@ internal fun ScoreLine(item: Item, big: Boolean = false) {
             maxLines = 1,
             softWrap = false,
             color = Ink,
-            fontSize = if (big) 21.sp else 16.sp,
+            fontSize = if (big) 20.sp else 16.sp,
             fontFamily = Display,
             fontWeight = FontWeight.SemiBold,
             style = TextStyle(fontFeatureSettings = "tnum, lnum"),
             textAlign = TextAlign.Center,
             modifier = Modifier
-                .padding(horizontal = 10.dp)
-                .widthIn(min = if (big) 76.dp else 64.dp)
+                .padding(horizontal = 8.dp)
+                .widthIn(min = if (big) 62.dp else 56.dp)
         )
         Text(
             item.away.orEmpty(),
             color = if (aws > hs) Ink else Dim,
             fontWeight = if (aws > hs) FontWeight.SemiBold else FontWeight.Normal,
-            fontSize = if (big) 15.sp else 13.5.sp,
-            maxLines = 1,
+            fontSize = if (big) 14.5.sp else 13.5.sp,
+            lineHeight = if (big) 18.sp else 16.sp,
+            maxLines = 2,
             overflow = TextOverflow.Ellipsis,
             modifier = Modifier.weight(1f)
         )
@@ -638,6 +667,8 @@ private fun LongReadCard(section: Section, modifier: Modifier = Modifier, onClic
                 Text(it.replaceFirstChar { c -> c.uppercase() }, color = Bg.copy(alpha = 0.78f), fontSize = 15.sp, lineHeight = 21.sp,
                     fontFamily = Serif, fontStyle = FontStyle.Italic, maxLines = 3, overflow = TextOverflow.Ellipsis)
             }
+            Spacer(Modifier.height(14.dp))
+            SmallCaps("Read essay  →", Accent, 10f)
         }
     }
 }

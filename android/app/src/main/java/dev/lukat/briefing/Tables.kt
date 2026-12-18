@@ -81,15 +81,20 @@ private fun StatTableCard(table: StatTable, hue: Color) {
             .clip(shape)
             .background(Panel)
             .border(1.dp, Line, shape)
-            .padding(start = 14.dp, end = 14.dp, top = 14.dp, bottom = 8.dp)
     ) {
-        Kicker(table.title, hue)
-        Spacer(Modifier.height(10.dp))
-        TableRow(table, table.columns, header = true, lead = false)
-        table.rows.forEachIndexed { i, row ->
-            val cut = i in table.cuts
-            Box(Modifier.fillMaxWidth().height(if (cut) 2.dp else 1.dp).background(if (cut) hue.copy(alpha = 0.55f) else Line))
-            TableRow(table, row, header = false, lead = i == 0)
+        Box(Modifier.fillMaxWidth().height(2.5.dp).background(hue))
+        Column(Modifier.padding(start = 14.dp, end = 14.dp, top = 12.dp, bottom = 8.dp)) {
+            Kicker(table.title, hue)
+            Spacer(Modifier.height(10.dp))
+            TableRow(table, table.columns, header = true, lead = false)
+            table.rows.forEachIndexed { i, row ->
+                val cut = i in table.cuts
+                Box(Modifier.fillMaxWidth().height(if (cut) 2.dp else 1.dp).background(if (cut) hue.copy(alpha = 0.55f) else Line))
+                val zebra = if (i % 2 == 1) Panel2.copy(alpha = 0.35f) else Color.Transparent
+                Box(Modifier.fillMaxWidth().background(zebra)) {
+                    TableRow(table, row, header = false, lead = i == 0)
+                }
+            }
         }
     }
 }

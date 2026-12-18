@@ -62,7 +62,7 @@ fun SavedScreen(onClose: () -> Unit, onOpen: (Item) -> Unit) {
                 contentAlignment = Alignment.Center
             ) {
                 Text(
-                    "Tap the star while reading a story and it lands here, kept on this phone.",
+                    "Tap the bookmark while reading a story and it lands here, kept on this phone.",
                     color = Dim,
                     fontSize = 15.sp,
                     lineHeight = 22.sp,

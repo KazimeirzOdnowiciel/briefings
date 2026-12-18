@@ -119,7 +119,7 @@ internal fun Reader(
                 Text("Aa", color = Ink, fontSize = when (textStep) { 0 -> 13.sp; 2 -> 18.sp; else -> 15.sp }, fontFamily = Serif, fontWeight = FontWeight.SemiBold)
             }
             RoundIcon({ saved = SavedStore.toggle(context, item, edition, section) }) {
-                Icon(Icons.Filled.Star, if (saved) "Saved" else "Save", tint = if (saved) Accent else Dim, modifier = Modifier.size(20.dp))
+                BookmarkGlyph(filled = saved, tint = if (saved) Accent else Dim, size = 19.dp)
             }
             RoundIcon(share) { Icon(Icons.Filled.Share, "Share", tint = Ink, modifier = Modifier.size(19.dp)) }
         }

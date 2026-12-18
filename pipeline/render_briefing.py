@@ -174,16 +174,21 @@ def split_trailing_url(body):
     return body[: m.start()].strip(), m.group(1)
 
 
+def _strip_code(text):
+    """Remove inline markdown backticks so identifiers read cleanly without literal ` characters."""
+    return re.sub(r"`([^`\n]+)`", r"\1", text)
+
+
 def story_html(body):
     text, url = split_trailing_url(body)
     why = ""
     m = MATTERS_RE.search(text)
     if m:
-        why = text[m.end():].strip()
+        why = _strip_code(text[m.end():].strip())
         text = text[: m.start()].strip()
     parts = re.split(r"\s+[—–]\s+", text, maxsplit=1)
-    headline = parts[0].strip().rstrip(".")
-    summary = parts[1].strip() if len(parts) > 1 else ""
+    headline = _strip_code(parts[0].strip().rstrip("."))
+    summary = _strip_code(parts[1].strip()) if len(parts) > 1 else ""
     href = f' href="{html.escape(url)}"' if url else ""
     tag = "a" if url else "div"
     out = [f'<{tag} class="story"{href}>', f'<span class="hl">{esc(headline)}</span>']
@@ -250,7 +255,7 @@ def parse(markdown):
             sc = score_html(body) if is_score(body) else None
             chunks.append(sc if sc else story_html(body))
             continue
-        if len(line) < 40 and not line.endswith(".") and line[0].isupper() and "http" not in line:
+        if _kind(name) == "scores" and len(line) < 40 and not line.endswith(".") and line[0].isupper() and "http" not in line:
             chunks.append(f'<div class="league">{esc(line)}</div>')
             continue
         chunks.append(f'<p class="para">{esc(line)}</p>')
@@ -880,10 +885,48 @@ def _github_body(url):
     return body[:2600].rsplit(" ", 1)[0] + "…" if len(body) > 2600 else body
 
 
+BLIZZARD_POST_RE = re.compile(r"^(https?://(?:us|eu)\.forums\.blizzard\.com)/([^/]+/[^/]+)/t/[^/]+/(\d+)/(\d+)/?(?:\?.*)?$")
+
+
+def _blizzard_body(url):
+    """Blizzard Discourse hotfix threads are bullet lists (<ul><li>), not long <p> paragraphs,
+    so read the exact post from the Discourse JSON endpoint."""
+    m = BLIZZARD_POST_RE.match(url)
+    if not m:
+        return None
+    origin, locale, topic_id, post_num = m.groups()
+    try:
+        req = urllib.request.Request(f"{origin}/{locale}/t/{topic_id}/{post_num}.json",
+                                     headers={"User-Agent": "daily-briefing", "Accept": "application/json"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            data = json.loads(r.read().decode("utf-8", "replace"))
+        posts = data.get("post_stream", {}).get("posts", [])
+        hit = next((p for p in posts if p.get("post_number") == int(post_num)), None)
+        if not hit or not hit.get("cooked"):
+            return None
+        raw = hit["cooked"]
+        raw = re.sub(r"</?(?:p|div|h[1-6]|br)\b[^>]*>", "\n\n", raw, flags=re.I)
+        raw = re.sub(r"<li\b[^>]*>", "\n• ", raw, flags=re.I)
+        raw = re.sub(r"</li>", "", raw, flags=re.I)
+        text = html.unescape(TAG_RE.sub(" ", raw))
+        lines = [re.sub(r"\s+", " ", l).strip() for l in text.splitlines()]
+        body = "\n".join(l for l in lines if l)
+        body = re.sub(r"(?<!\n)\n(?![•])", "\n\n", body)
+        if not body:
+            return None
+        return body[:2600].rsplit(" ", 1)[0] + "…" if len(body) > 2600 else body
+    except Exception:
+        return None
+
+
 def _fetch_body(url):
     """First few paragraphs of the article, for the app's reader view."""
     if GITHUB_RE.match(url):
         return _github_body(url)
+    if BLIZZARD_POST_RE.match(url):
+        blizz = _blizzard_body(url)
+        if blizz:
+            return blizz
     got = fetch_page(url)
     if not got:
         return None
@@ -939,7 +982,7 @@ def gather_bodies(urls, limit=40):
     return {url: scrub_body(body) for url, body in cache.items()}
 
 
-IMG_RE = re.compile(r"<img[^>]+(?:data-src|src)=[\"']([^\"']+\.(?:jpe?g|png|webp))[^\"']*", re.I)
+IMG_RE = re.compile(r"<img[^>]+(?:data-src|src)=[\"']([^\"']+\.(?:jpe?g|png|webp)(?:\?[^\"']*)?)[\"']", re.I)
 # "default" only as a file name: Drupal (every europa.eu site) keeps all uploads in /sites/default/files/
 JUNK_IMG = re.compile(
     r"(logo|placeholder|(?<!sites/)default|fallback|sprite|icon|avatar|no-?image|badge|"
@@ -1119,11 +1162,11 @@ def _story_item(body, covers, bodies=None, images=None):
     why = ""
     m = MATTERS_RE.search(text)
     if m:
-        why = text[m.end():].strip()
+        why = _strip_code(text[m.end():].strip())
         text = text[: m.start()].strip()
     parts = re.split(r"\s+[—–]\s+", text, maxsplit=1)
-    headline = parts[0].strip().rstrip(".")
-    summary = parts[1].strip() if len(parts) > 1 else ""
+    headline = _strip_code(parts[0].strip().rstrip("."))
+    summary = _strip_code(parts[1].strip()) if len(parts) > 1 else ""
     day = 2 if re.search(r"\(day 2\)", headline, re.I) else 1
     headline = re.sub(r"\s*\(day 2\)", "", headline, flags=re.I).strip()
     return {
@@ -1265,7 +1308,7 @@ def build_feed(markdown, covers=None, now=None, meta=None, bodies=None, images=N
                 else:
                     items.append(_story_item(body, covers, bodies, images))
                 continue
-            if len(line) < 40 and not line.endswith(".") and line[0].isupper() and "http" not in line:
+            if kind == "scores" and len(line) < 40 and not line.endswith(".") and line[0].isupper() and "http" not in line:
                 group = line                      # league label
                 continue
             items.append({"type": "note", "text": line})
