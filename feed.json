@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-27T07:42:28",
+ "generated": "2026-12-27T08:50:02",
  "date": "2026-12-27",
  "greeting": "Good morning — Sunday, 27 December 2026.",
  "title": "Israeli air strikes killed Hezbollah's top military commander Bilal Abu Issa south of Beirut—the group's third military head killed since October 2023—as the IDF also struck Gaza and Tel Aviv clashes left 123 treated",
@@ -487,8 +487,8 @@
      "matters": "faster answers alone do not make clinical AI safer when clinicians lean too heavily on confident but no-more-accurate suggestions.",
      "url": "https://doi.org/10.1136/rmdopen-2026-007591",
      "source": "doi.org",
-     "image": null,
-     "body": null,
+     "image": "https://rmdopen.bmj.com/content/rmdopen/12/4/e007591/F1.medium.gif",
+     "body": "Objectives To evaluate whether access to a certified large language model (LLM)-based clinical decision support system improves physician diagnostic performance in rheumatology compared with conventional diagnostic resources alone.\n\nMethods In this multicentre, open-label, randomised controlled trial, 82 physicians from seven hospitals in two countries were randomised 1:1 to conventional diagnostic resources plus Prof. Valmed or conventional resources alone. Participants assessed three rheumatology vignettes before and after assistance. The primary outcome was top-1 diagnostic accuracy. Secondary outcomes included top-3 accuracy, diagnostic reasoning, confidence, case processing time and perceived support quality.\n\nResults Top-1 accuracy increased from 22.2% to 33.3% in the intervention group and from 23.3% to 35.0% in the control group, with no significant difference in improvement between groups (adjusted OR 0.99, 95% CI 0.45 to 2.19; p=0.979). Differences in top-3 accuracy, diagnostic reasoning and confidence were also not significant. Assisted case processing time was substantially shorter with LLM support (94 s vs 206 s; adjusted mean difference −112 s, 95% CI −141 to −83; p<0.001). Information timeliness and perceived diagnostic support quality were rated significantly higher in the intervention group. Exploratory analyses showed persistent overconfidence and substantial AI over-reliance.\n\nConclusions In this vignette-based trial, certified LLM-based diagnostic support was associated with shorter case processing times and higher perceived support quality, but did not demonstrate a statistically significant improvement in diagnostic accuracy compared with conventional resources. Exploratory analyses identified persistent overconfidence and substantial AI over-reliance. Further studies across diverse and real world scenarios are needed to establish clinical effectiveness and safety.\n\nAccurate and timely diagnosis in rheumatology is challenging because workforce shortages coincide with non-specific, complex and often rare presentations.\n\nLarge language models (LLMs) are increasingly used for diagnostic decision support and have shown strong performance in benchmarking studies.\n\nRandomised evidence for physician-facing diagnostic decision support, particularly in rheumatology and for certified LLM-based systems, is lacking.\n\nThe ALLIANCE Trial is the first randomised controlled trial to evaluate physician-facing diagnostic decision support in rheumatology and the first to assess a medically certified LLM-based clinical decision support system (CDSS)…",
      "day": 1,
      "paywall": false
     },
