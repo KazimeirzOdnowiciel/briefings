@@ -1,0 +1,1646 @@
+{
+ "schema": 1,
+ "generated": "2027-01-01T07:34:00",
+ "date": "2027-01-01",
+ "greeting": "Good morning — Friday, 1 January 2027.",
+ "title": "President Donald Trump signed a proclamation Thursday raising US tariffs on Canadian passenger vehicles and core auto parts from 25% to 35% effective in a week, which Prime Minister Mark Carney condemned as unjustified and a breach of CUSMA",
+ "workout": "💪 Today is a workout day: Friday — Row C: Rate Ladder — 5 x 5 min at rates 20-26. ~60 min, reminder at 17:00. Nothing logged in Hevy yet.",
+ "audio": null,
+ "read_minutes": 40,
+ "sections": [
+  {
+   "name": "🎯 TL;DR",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "President Donald Trump signed a proclamation Thursday raising US tariffs on Canadian passenger vehicles and core auto parts from 25% to 35% effective in a week, which Prime Minister Mark Carney condemned as unjustified and a breach of CUSMA",
+     "summary": null,
+     "matters": null,
+     "url": null,
+     "source": null,
+     "image": null,
+     "body": null,
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Brent crude jumped 7% to settle at $90.33 a barrel (lifting its 2026 gain to 48%) on reports Trump is weighing renewed strikes on Iran, while Bitcoin fell 3.7% to $49,251 on the morning tape as 2026 crypto hack losses topped $9.06B–$10B",
+     "summary": null,
+     "matters": null,
+     "url": null,
+     "source": null,
+     "image": null,
+     "body": null,
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Prosecutors filed an 84-page indictment against former deputy justice minister Michał Woś and four others over Prison Service personnel decisions, promotions, housing allocation and general-rank requests, carrying sentences of 2 to 10 years",
+     "summary": null,
+     "matters": null,
+     "url": null,
+     "source": null,
+     "image": null,
+     "body": null,
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "🔄 What changed",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "On the morning tape, USD/PLN eased from 4.196 to 4.190 (+0.53%) and EUR/PLN from 4.444 to 4.440 (+0.25%), Bitcoin dropped from $51,136 to $49,251 (-3.7%), Brent climbed from $87.54 to $90.33 (+3.8% after settling Thursday at $90.33, up 7%), and WIG20 held at 4,223.7",
+     "summary": null,
+     "matters": null,
+     "url": null,
+     "source": null,
+     "image": null,
+     "body": null,
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Greece's under-15 social media ban, Lithuania's EU Council Presidency, the UK's generational smoking ban, the EU DAC8 crypto tax-data deadline and Poland's 23 newly reimbursed drug therapies formally took effect on 1 January, while the 2027 Rose Parade was confirmed rescheduled to Saturday, 2 January at 17:00 CET",
+     "summary": null,
+     "matters": null,
+     "url": null,
+     "source": null,
+     "image": null,
+     "body": null,
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Poland formally delivered its protest note with photographic evidence of the 26 December drone simultaneously in Warsaw and Moscow, and Virginia declared a 45-day state of emergency over escalating AI-driven cyberattacks hitting state benefit portals",
+     "summary": null,
+     "matters": null,
+     "url": null,
+     "source": null,
+     "image": null,
+     "body": null,
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "🔁 Following",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "Russia–Ukraine New Year truce: both sides completed the 700-for-700 prisoner swap with another 350 freed each Thursday (wrapping up December's 1,702-per-side exchanges), though Kyiv alleged 3,940 ceasefire violations and Moscow claimed 420 ahead of Friday's 22:01 CET end and a third pause on 6–7 January",
+     "summary": null,
+     "matters": null,
+     "url": null,
+     "source": null,
+     "image": null,
+     "body": null,
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Crude oil and Iran risk: Brent reversed Wednesday's post-EIA $87.03 close to settle Thursday at $90.33 (+7%, WTI +5.9% to $80.87) on reports Trump is weighing renewed strikes on Iran, as Foreign Minister Abbas Araghchi warned Tehran is \"locked and loaded.\"",
+     "summary": null,
+     "matters": null,
+     "url": null,
+     "source": null,
+     "image": null,
+     "body": null,
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "US–Cuba escalation: no change",
+     "summary": null,
+     "matters": null,
+     "url": null,
+     "source": null,
+     "image": null,
+     "body": null,
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "🌍 World",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "Trump hikes US auto tariffs on Canada from 25% to 35% in trade-war escalation",
+     "summary": "President Donald Trump signed a proclamation Thursday raising tariffs on Canadian passenger vehicles and core auto parts from 25% to 35% taking effect in a week, saying Canada had \"taken advantage\" of the US for \"many, many years\" while still predicting the sides will \"probably make a deal,\" as Canadian Prime Minister Mark Carney condemned the move as \"entirely unjustified\" and a breach of the Canada–United States–Mexico Agreement.",
+     "matters": "threatens to disrupt North America's deeply integrated auto sector, the world's second largest behind China.",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+     "source": "bbc.co.uk",
+     "image": "https://ichef.bbci.co.uk/ace/standard/946/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+     "body": "President Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the countries.\n\nTrump signed a proclamation on Thursday hiking auto tariffs from 25% to 35%. It will go into effect in a week.\n\nSpeaking later in Florida, Trump said he had increased the tariffs because Canada had \"taken advantage\" of the US for \"many, many years\".\n\nBut he said the countries would \"probably make a deal\". Washington and Ottawa have previously said a trade deal felt within reach, but that they had yet to resolve some key issues.\n\nIt is the second-largest automotive sector in the world behind China and is deeply integrated between Canada, the US and Mexico.\n\nTrump previously threatened to hike auto tariffs to 50% after trade talks between Canada and the US collapsed in August.\n\nAt the time, both US and Canadian officials accused the opposing side of making unreasonable last-minute demands, but negotiations remained ongoing.\n\nThose efforts appear to have failed, at least for now. The White House said Trump's proclamation on Thursday will increase tariffs on Canadian passenger vehicles to 35%. Canadian core automobile parts will also face a 35% levy.\n\n\"President Trump is taking action to protect our national security and address Canada's retaliatory tariffs targeting the American automotive industry,\" the White House said in a statement.\n\nCanadian Prime Minister Mark Carney responded to the new levies on X, calling them \"entirely unjustified and directly violate U.S. obligations under the Canada–United States–Mexico Agreement\".\n\n\"If implemented, these new tariffs will harm the entire North American automotive industry, which directly employs 125,000 workers in Canada, 800,000 workers in Mexico, and 1 million workers in the United States,\" Carney wrote.\n\nThe White House, though, accused Canada of retaliatory actions against the US and said the new levies were about \"leveling the playing field\".\n\n\"Canada was offered the most generous trade deal of any U.S. trading partner,\" spokesman Matthew Middleton said in a statement. \"Instead of accepting that deal, Canada decided to make its relationship to the United States even more unfair and one-sided by engaging in senseless retaliation.\"\n\nCanada has been in search of a trade deal that would lower US tariffs on its key sectors, including steel, aluminium and autos.\n\nThe Trump administration, meanwhile, had asked for more market access to American dairy farmers and for US alcohol products to be reinstated on liquor store shelves, after they were pulled by most provinces in…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Iran warns it is 'locked and loaded' as US reportedly weighs renewed strikes",
+     "summary": "Iranian Foreign Minister Abbas Araghchi warned on X Thursday that any aggression would draw a \"prompt and decisive response\" and threaten \"the whole region,\" following a New York Times report that President Donald Trump is \"seriously weighing\" renewed strikes alongside Israel after meeting senior officials Wednesday (with Vice President JD Vance separately meeting Israel's national security adviser Nitzan Alon earlier this week), though no final decision has been made.",
+     "matters": "keeps regional conflict risk elevated and adds fresh geopolitical pressure on oil markets entering 2027.",
+     "url": "https://www.middleeasteye.net/news/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks",
+     "source": "middleeasteye.net",
+     "image": "https://www.middleeasteye.net/sites/default/files/styles/read_more/public/2026-12-18T183819Z_800615512_RC2HAPA05XCD_RTRMADP_3_USA-CONGRESS%281%29.jpg.webp?itok=ZQwcW6Kj",
+     "body": "Iranian Foreign Minister Abbas Araghchi warned on Thursday that the Islamic Republic is \"locked and loaded\", following a New York Times (NYT) report saying US President Donald Trump is \"seriously weighing\" a renewed war alongside Israel.\n\n\"Any aggression will receive a prompt and decisive response,\" Araghchi wrote on X. \"And any threat by the US is doubtlessly against the whole region.\"\n\n\"The main motive of those who seek escalation is to undermine the current regional initiatives,\" he added.\n\nThe NYT's reporting, which emerged late on Wednesday, said Trump held a meeting regarding Iran with his senior officials earlier in the day, while Vice President JD Vance held a separate meeting earlier in the week that included Israel’s national security adviser, Nitzan Alon.\n\nUnnamed Israeli defence officials told the NYT that Israel has received updates on Trump gearing up for a major attack on Iran, and that the Israeli military is on high alert.\n\nThis time, however, Trump is in the driver's seat, rather than Israel and its former prime minister, Benjamin Netanyahu, who led the march to war earlier this year, the NYT was told.\n\nThis is not the first time Trump has considered and also threatened renewed bombings of Iran and its assets in the region, and in this case, he has not yet made a final decision, the NYT noted.\n\nThe meetings follow the unprecedented US bombing of Cuba, which took place in the early hours of Monday. Congressional leaders were alerted, but they were not briefed or consulted prior to the attack.\n\nMuch like how Trump was emboldened in January after his bombing of Venezuela and abduction of its president, Nicolas Maduro, prior to his 28 February war on Iran, there appears to be a similar case with Cuba.\n\nThe US and Iran are currently locked in a situation that is neither a state of active war, nor a return to any kind of normalcy.\n\nAn April ceasefire agreement is barely holding. The Strait of Hormuz, a critical global shipping route, remains largely under Iranian control, but there are near-daily attacks on fuel tankers in the waterway because of the combination of a US blockade of Iranian ports, and an Iranian bid to assert dominance there.\n\nVali Nasr, a professor of international affairs at Johns Hopkins School of Advanced International Studies, called Washington's blockade \"not a sustainable policy\" on X on Thursday.\n\n\"It will have to either lead to a negotiated ceasefire or will collapse into war. Blockade has not forced Iran into surrender. Iran is escalating its attacks on shipping and the [Strait of Hormuz] remains closed,\" he…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Ukraine and Russia complete 700-for-700 POW swap as both allege New Year truce violations",
+     "summary": "Both sides exchanged another 350 prisoners each on Thursday to wrap up December's 1,702-per-side holiday swaps—described by US negotiator Jared Kushner as \"one of the largest wartime prisoner exchanges in modern history\"—even as Kyiv alleged 3,940 unverified Russian ceasefire violations killing three people and injuring 11, Moscow claimed 420 Ukrainian violations, and US European Command noted front-line activity with no long-range strikes ahead of the truce ending at 22:01 CET Friday (with a third 48-hour pause set for 6–7 January).",
+     "matters": "keeps large-scale prisoner releases moving while showing how fragile holiday pauses remain on the front line.",
+     "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html",
+     "source": "rferl.org",
+     "image": "https://gdb.rferl.org/537ae65f-a656-49a4-912b-4286be00a613_cx0_cy12_cw0_w250_r1_s.jpg",
+     "body": "KYIV -- As the calendar flipped into 2027 in the region and another prisoner of war exchange was completed, Ukraine and Russia both accused the other of multiple violations of the New Year's cease-fire, with Kyiv saying at least three people were killed in attacks since the 48-hour truce began.\n\nThe General Staff of Ukraine's military said 3,940 Russian violations of the cease-fire were recorded -- most of them involving Russian drone strikes -- during the second of three planned holiday truces.\n\n\"As a result of these violations of the cease-fire, three people were killed and 11 others were injured,\" it said late on December 31 without providing details.\n\nMeanwhile, Russia's Defense Ministry accused Ukraine of 420 violations, claiming 257 strikes by drones along with multiple artillery and mortar bombardments on its military positions.\n\nThe reports could not immediately be verified and neither side commented on the other side's accusations.\n\nThe US military's European Command also noted the cease-fire violations along with the lack of long-range strikes.\n\n\"The New Year's Ceasefire between Russia and Ukraine remains in effect,\" it wrote on X.\n\n\"While no long-range strikes were reported, periods of activity at the line of contact are being reported through the monitoring mechanism. We expect both parties to adhere to the Ceasefire.\"\n\nDespite the reports, both sides appeared to refrain from long-range strikes during the first day of the 48-hour truce, set to last until 11:01 p.m. Ukraine time on January 1.\n\nA third 48-hour cease-fire has been agreed for January 6-7 to coincide with Orthodox Christmas.\n\nIn the minutes following the expiration of the first Christmas pause, Moscow launched massive strikes on Kyiv and other Ukrainian cities, causing multiple casualties and prompting condemnation from many in the West.\n\nBoth sides also accused the other of hundreds of truce violations during that two-day period, December 24-25, on the front lines, although both held off on or long-range strikes.\n\nDuring the latest truce, Ukraine and Russia also completed a two-day exchange involving 700 prisoners of war from each side, marking the final stage of what was described as the largest such swap of the nearly five-year war.\n\nUkrainian President Volodymyr Zelenskyy confirmed on December 31 that another 350 Ukrainian soldiers had returned from Russian captivity, matching the number released the previous day.\n\nRussia's Defense Ministry likewise announced the return of 350 Russian prisoners, bringing the total exchanged on the second day to 700.\n\nIncluding the exchanges…",
+     "day": 2,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "At least 60 killed after massive avalanche buries remote village in Indian-administered Kashmir",
+     "summary": "A huge avalanche struck GG Sheikh village in the Gurez valley near the Line of Control, with federal minister Jitendra Singh putting the death toll at 65 while one child has been found alive, as blocked roads, heavy snowfall and disrupted communications keep helicopters from landing and force military, National Disaster Response Force and police teams to reach the site on foot.",
+     "matters": "compounds a deadly spell of Himalayan avalanches after at least 23 earlier weather-related deaths across Jammu and Kashmir and Ladakh.",
+     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+     "source": "bbc.co.uk",
+     "image": "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+     "body": "At least 60 people have been killed by a massive avalanche that struck a remote village in Indian-administered Kashmir in recent days, reports say.\n\nFederal minister Jitendra Singh put the death toll at 65, adding that the recovery of bodies \"is proving difficult\" because of extreme weather conditions.\n\nThe avalanche buried a number of homes in GG Sheikh village in the scenic Gurez valley, a popular tourist destination close to the Line of Control separating Indian- and Pakistan-administered Kashmir.\n\nRoads have been blocked and heavy snowfall is preventing helicopters from landing, while the Himalayas is expected to receive more snowfall in the coming days. One child has been found alive so far.\n\n\"The moment weather improves, the authorities are also preparing to shift other inhabitants of the area to safer places in view of the bad weather forecast over the next few days,\" Singh said in an X post on Thursday night.\n\nPolice said efforts were under way to move the injured to a helipad in Usangam so they could be flown to Bandipora for treatment.\n\nBut with helicopters unable to land, police teams are trying to reach the village on foot.\n\nThe avalanche was first reported on Thursday, but regional authorities have not yet established when exactly it happened. Communications have been disrupted by the avalanche.\n\nThe disaster follows a series of avalanches across the Himalayan region in recent days, triggered by successive spells of heavy snowfall.\n\nAt least 23 people, including four Indian soldiers, had died in weather-related incidents across Jammu and Kashmir and neighbouring Ladakh before the latest avalanche.\n\nThe extreme weather has also disrupted travel during Kashmir's busy winter tourist season, when thousands of visitors flock to its mountain resorts for New Year celebrations.\n\nMore than 1,000 tourists stranded in the resort town of Sonamarg have been evacuated, while temperatures in Gulmarg and Pahalgam have dropped to -13C.\n\nCopyright © 2027 BBC. The BBC is not responsible for the content of external sites. Read about our approach to external linking.",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "UK's generational smoking ban takes effect for anyone born on or after 1 January 2009",
+     "summary": "From Friday, it is permanently illegal in shops and online across the UK to sell cigarettes, other tobacco products, herbal smoking products or cigarette papers to anyone born on or after 1 January 2009, a fixed cut-off date Health Secretary Yvette Cooper hailed as a \"historic milestone\" aimed at ending tobacco deaths that still claim 75,000 lives a year even as fewer than one in 10 UK adults smoke.",
+     "matters": "marks a closely watched live test of permanent cohort-based tobacco bans in a major economy.",
+     "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+     "source": "gov.uk",
+     "image": "https://assets.publishing.service.gov.uk/media/62750817e90e070dbf5acad5/s300_DHSC_plaque.jpg",
+     "body": "Landmark law to create the country’s first smoke-free generation takes effect on 1 January 2027.\n\nYoung people across the UK will be protected from a lifetime of tobacco addiction as a landmark law to create the country’s first smoke-free generation comes into force today (1 January 2027).\n\nFor the first time, fewer than one in 10 adults in the UK smoke cigarettes, but smoking remains the single biggest cause of preventable death, disability and disease. Rates remain higher in more deprived communities.\n\nLike the introduction of compulsory seatbelts and the indoor smoking ban, today marks a defining moment in public health that will shape generations to come and which had cross party support on its introduction in Parliament.\n\nFrom today it is illegal to sell cigarettes and other tobacco products, herbal smoking products or cigarette papers to anyone born on or after 1 January 2009.\n\nThe rule applies in shops and online and the cut-off date stays the same as people get older. This will help spare future generations the dangers of smoking, which still kills 75,000 people in the UK every year.\n\nThe age of sale changes will be supported by further plans to help the adult population quit and reduce the around five million people who still smoke in the UK.\n\nSmoking has claimed millions of lives in our country and left millions more addicted. Today marks a historic milestone in transforming the health of future generations.\n\nEnding the sale of tobacco to anyone born after the end of 2008 means stopping addiction before it starts for a new generation - something which has had broad support across the country and cross-party support in Parliament.\n\nWith fewer than 1 in 10 adults now smoking cigarettes, and the majority of them wanting to quit, we will keep up the support to help more of Britain’s remaining smokers to give up.\n\nIt is also an offence for anyone aged 18 or over to buy, or try to buy, any of these products on behalf of someone born on or after that date.\n\nTrading Standards will enforce the age of sale rules in England, Wales and Scotland, with district councils responsible in Northern Ireland.\n\nIn England and Wales fines will start with £200 fixed penalty notices but penalties through prosecution could rise up to £2,500.\n\nThe government has also committed up to £30 million a year until 2028/29 for enforcement agencies including Trading Standards, Border Force and HMRC, to tackle illicit and underage sales of tobacco and vapes.\n\nThat includes up to £10 million a year for Trading Standards, supporting the recruitment of 120 specialist apprentices in…",
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "🇵🇱 Polska",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "Akt oskarżenia przeciwko Michałowi Wosiowi i czterem innym osobom ws. Służby Więziennej",
+     "summary": "W czwartek prokuratura skierowała do Sądu Rejonowego dla Warszawy-Mokotowa 84-stronicowy akt oskarżenia przeciwko byłemu wiceministrowi sprawiedliwości (a także Jackowi K., Zbyszkowi N., Pawłowi M. i Markowi P.), zarzucając Wosiowi przekroczenie uprawnień i niedopełnienie obowiązków przy podpisywaniu decyzji personalnych, awansów, przydziału kwatery oraz wniosków o stopnie generalskie w SW, za co grozi od 2 do 10 lat więzienia.",
+     "matters": "kolejne rozliczenie poprzedniego kierownictwa resortu sprawiedliwości trafia na sądową wokandę u progu roku wyborczego.",
+     "url": "https://tvn24.pl/polska/akt-oskarzenia-przeciwko-michalowi-wosiowi-prokuratura-kieruje-sprawe-do-sadu-st9412696",
+     "source": "tvn24.pl",
+     "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-5025156-michal-wos-ph8390613/alternates/WEBP_LANDSCAPE_1620",
+     "body": "Jak przekazała w czwartek rzeczniczka prasowa Prokuratora Generalnego prok. Anna Adamiak, prokurator skierował do Sądu Rejonowego dla Warszawy-Mokotowa w Warszawie akt oskarżenia przeciwko pięciu osobom: Michałowi Wosiowi, Jackowi K., Zbyszkowi N., Pawłowi M. i Markowi P.\n\n\"Michał W., ówczesny sekretarz stanu w Ministerstwie Sprawiedliwości, został oskarżony o przekroczenie uprawnień i niedopełnienie obowiązków w celu osiągnięcia korzyści majątkowej lub osobistej, na szkodę interesu publicznego, w związku ze sprawowaniem stałego zastępstwa Ministra Sprawiedliwości w sprawach dotyczących Służby Więziennej i Inspektoratu Wewnętrznego Służby Więziennej\" - poinformowano w komunikacie.\n\nZarzut obejmuje między innymi podpisywanie z naruszeniem prawa decyzji personalnych, rozkazów o nadaniu stopni służbowych, decyzji dotyczących przydziału kwatery tymczasowej, a także wniosków o nadanie stopni generała Służby Więziennej. Działania te miały prowadzić do bezpodstawnego uzyskania przez ustalone osoby wyższych stopni służbowych, stanowisk i uposażeń.\n\nByły dyrektor generalny Służby Więziennej Jacek K. oraz byli szefowie Inspektoratu Wewnętrznego Służby Więziennej Zbyszko N. i Paweł M. zostali oskarżeni o przekroczenie uprawnień lub niedopełnienie obowiązków przez funkcjonariusza publicznego w celu osiągnięcia korzyści majątkowej oraz osobistej, na szkodę interesu publicznego.\n\nZkolei Marek P. został oskarżony o doprowadzenie Służby Więziennej do niekorzystnego rozporządzenia mieniem poprzez przedłożenie w postępowaniu kwalifikacyjnym na stanowisko w Centralnym Zarządzie Służby Więziennej dokumentu poświadczającego nieprawdę, uzyskanego w wyniku wprowadzenia w błąd jego wystawcy, co skutkowało jego mianowaniem i wypłacaniem mu wynagrodzenia.\n\nAkt oskarżenia liczy 84 strony. Podejrzanym, w zależności od kwalifikacji czynu, grozi od 2 do 10 lat więzienia.",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Polska przekazała Rosji notę protestacyjną ze zdjęciami drona z 26 grudnia",
+     "summary": "Rzecznik MSZ Maciej Wewiór potwierdził w czwartek, że dokument trafił do strony rosyjskiej jednocześnie w Warszawie i w Moskwie wraz z dokumentacją fotograficzną potwierdzającą rosyjskie pochodzenie bezzałogowca, który spadł koło miejscowości Miętkie-Kolonia w rejonie Hrubieszowa.",
+     "matters": "Warszawa oficjalnie formalizuje protest dyplomatyczny przeciwko kolejnemu naruszeniu polskiej przestrzeni powietrznej podczas nalotów na Ukrainę.",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-12-31/msz-reaguje-na-dzialania-rosji-przekazano-note-protestacyjna-stanowczo-potepiamy/",
+     "source": "polsatnews.pl",
+     "image": "https://ipla.pluscdn.pl/dituel/cp/14/14kt8o1n2bnvjeuw95ayi69i656e9rep.jpg",
+     "body": "Polskie MSZ przekazało stronie rosyjskiej notę protestacyjną w związku z naruszeniem polskiej przestrzeni powietrznej przez rosyjski dron uderzeniowy, do którego doszło 26 grudnia - poinformował rzecznik resortu Maciej Wewiór. - Stanowczo potępiamy działania Rosji, które naruszają prawo międzynarodowe i zagrażają bezpieczeństwu Polski i jej obywateli - zaznaczył.\n\n26 grudnia wieczorem w polską przestrzeń powietrzną w okolicy Hrubieszowa (woj. lubelskie), podczas kolejnego rosyjskiego nalotu na Ukrainę, wtargnął rosyjski dron, który spadł w okolicy miejscowości Miętkie-Kolonia, niedaleko granicy z Ukrainą.\n\nPremier Donald Tusk podkreślił we wtorek, że według ustaleń służb był to dron rosyjski. Zapowiedział też, że \"wyśle dowody na to także na Kreml, żeby tam nie mieli wątpliwości\".\n\nWczwartek rzecznik MSZ poinformował, że resort dyplomacji \" przekazał stronie rosyjskiej, zarówno w Moskwie, jak i w Warszawie, notę protestacyjną w związku z kolejnym naruszeniem polskiej przestrzeni powietrznej przez rosyjski dron uderzeniowy 26 grudnia br.\". Zaznaczył, że do noty dołączona została dokumentacja fotograficzna jednoznacznie potwierdzającą pochodzenie drona.\n\n- Stanowczo potępiamy działania Rosji, które naruszają prawo międzynarodowe i zagrażają bezpieczeństwu Polski i jej obywateli. Domagamy się zaprzestania tego rodzaju działań. Zastrzegamy sobie prawo do podjęcia wszelkich niezbędnych kroków przewidzianych prawem międzynarodowym w celu ochrony naszego terytorium i bezpieczeństwa obywateli - przekazał rzecznik MSZ.\n\nWe wtorek szef MON Władysław Kosiniak-Kamysz powiedział, że rosyjski dron znajdował się w polskiej przestrzeni powietrznej przez ok. 2 min. 30 sekund, pokonując ok. 20 km. Jako pierwsza o przekazaniu noty protestacyjnej stronie rosyjskiej poinformowała Wirtualna Polska.",
+     "day": 2,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Orędzie noworoczne Karola Nawrockiego: apel o ustawę „Tani Prąd minus 33 procent” i obrona wet",
+     "summary": "W czwartek o 20:00 prezydent wezwał Sejm do prac nad swoim projektem dotyczącym cen energii, skrytykował deficyt budżetowy oraz „siłową ingerencję rządu” w Trybunale Konstytucyjnym i wyliczył, że od początku kadencji podpisał 364 ustawy, a 59 zawetował, kładąc jednocześnie nacisk na współpracę z rządem wobec naruszeń nieba przez rosyjskie rakiety i drony.",
+     "matters": "pierwsze orędzie roku wyznacza główne osie sporu politycznego między Pałacem Prezydenckim a rządem na 2027 r.",
+     "url": "https://tvn24.pl/polska/prezydent-karol-nawrocki-wyglosil-oredzie-noworoczne-st9412779",
+     "source": "tvn24.pl",
+     "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-karol-nawrocki-ph9412790/alternates/WEBP_LANDSCAPE_1620",
+     "body": "Wczwartek o godzinie 20 prezydent Karol Nawrocki wygłosił orędzie noworoczne. Na początku wskazał, że Polska wzięła udział w szczycie G20 w Miami, co jest wynikiem pracy \"milionów Polek i Polaków w ostatnich dekadach\". Podkreślił, że nasz kraj otrzymał zaproszenia na cztery kolejne szczyty.\n\nKarol Nawrocki zaapelował do Sejmu, aby podjął pracę nad jego projektem ustawy \"Tani Prąd minus 33 procent\". - Zróbmy w porozumieniu wszystko, żeby cena energii była jak najniższa. Bez licytacji. Bez licytacji, czyja to będzie zasługa - podkreślił.\n\nPrezydent mówił też, że \"każde mądre rozwiązanie poprawiające dostęp do leczenia znajdzie we mnie sojusznika\", a \"młodym, od których oczekujemy odwagi w zakładaniu rodzin, jesteśmy winni pomoc w staraniach o mieszkanie i stabilną pracę\". Wskazał, że Polacy chcą Polski, \"która nie tylko korzysta z cudzych technologii, lecz tworzy własne, także w epoce sztucznej inteligencji\".\n\nNastępnie Nawrocki podsumował swoje weta. - Od początku kadencji podpisałem 364 ustawy, 59 zawetowałem. Sześć na siedem ustaw, które trafiają na moje biurko, podpisuję. Moją powinnością jest wspierać dobre rozwiązania niezależnie od tego, kto je proponuje, i mieć odwagę sprzeciwić się tym, które zaszkodzą Polsce i Polakom - powiedział.\n\nPrzede wszystkim prezydent skrytykował deficyt budżetowy. - Rządy się kończą i zmieniają, a długi zostają, ze spłatą przerzucaną na nasze dzieci i wnuki. Dlatego oczekuję od rządu przedstawienia konkretnych i kompleksowych rozwiązań w tej sprawie, tak jak obiecywano przed wyborami - oświadczył.\n\nWczęści przemówienia poświęconej bezpieczeństwu Nawrocki powiedział, że \"naruszenia polskiej przestrzeni powietrznej przez rosyjskie rakiety i drony przypominają nam, że wojna za naszą wschodnią granicą wciąż trwa i jest zagrożeniem, na które państwo musi reagować\". Mówiąc te słowa, położył szczególny nacisk na przymiotnik \"rosyjskie\".\n\n- Wymaga to sprawnego państwa, nowoczesnych sił zbrojnych i wiarygodnych sojuszów. Wymaga także tego, żeby rząd i prezydent współdziałali w sprawach bezpieczeństwa. Jego zapewnienie jest podstawowym obowiązkiem władzy - wskazał prezydent.\n\nJak mówił Nawrocki, bezpieczeństwo dotyczy \"także ochrony naszych danych, wielokrotnie ostatnio narażonych na wycieki\". - Siła państwa ma służyć zachowaniu pokoju i spokoju w polskich domach. Dlatego dziękuję żołnierzom, funkcjonariuszom Straży Granicznej, policjantom i strażakom, którzy także tej nocy pełnią służbę - przekazał.\n\nKarol Nawrocki przypomniał, że w 2027 roku odbędą się wybory parlamentarne. - Musimy także wspólnie dopilnować uczciwości tych…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "„Pilne rozmowy” Tuska z prezydentami Finlandii i Ukrainy ws. bezpieczeństwa regionu",
+     "summary": "Premier przekazał w czwartek, że rozmawiał telefonicznie z Alexandrem Stubbem (z którym kontaktował się także prezydent Nawrocki) i Wołodymyrem Zełenskim o „najnowszym rozwoju sytuacji w regionie i perspektywach na kilka następnych dni”, krótko po rosyjskich naruszeniach przestrzeni powietrznej Finlandii (23 grudnia) i Polski (26 grudnia).",
+     "matters": "wskazuje na podwyższoną koordynację polityczno-bezpieczeństwa na wschodniej flance NATO w pierwszych dniach nowego roku.",
+     "url": "https://tvn24.pl/polska/donald-tusk-rozmawial-z-wolodymyrem-zelenskim-i-alexandrem-stubbem-st9412501",
+     "source": "tvn24.pl",
+     "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-donald-tusk-ph9372219/alternates/WEBP_LANDSCAPE_1620",
+     "body": "\"Właśnie odbyłem pilne rozmowy telefoniczne z fińskim prezydentem Alexandrem Stubbem i ukraińskim prezydentem Wołodymyrem Zełenskim. Nasze rozmowy koncentrowały się na najnowszym rozwoju sytuacji w regionie i perspektywach na kilka następnych dni\" - poinformował w serwisie X premier Tusk.\n\nDo rozmowy z polskim premierem odniósł się również Zełenski. Prezydent Ukrainy napisał w mediach społecznościowych, że podziękował Polsce i osobiście Tuskowi za \"niezachwiane i namacalne wsparcie\" ukraińskiej niepodległości, obronności oraz drogi ku pełnoprawnemu członkostwu w Unii Europejskiej.\n\n\"Polska zrobiła i wciąż robi wiele, by nie pozwolić Rosji na zniszczenie życia w Europie i pozbawienie europejskich narodów ich wolności. Ukraina i Polska są naturalnymi sojusznikami, a im silniejsza niepodległość Ukrainy, tym bezpieczniejsza od Rosji jest Polska\" - zaznaczył.\n\nZprezydentem Finlandii tego samego dnia rozmawiał również Karol Nawrocki. \"Potwierdziliśmy bardzo dobry stan relacji dwustronnych. Polska i Finlandia jako sojusznicy współpracują w zakresie polityki bezpieczeństwa. Omówiliśmy wyzwania w zakresie ochrony przestrzeni powietrznej na wschodniej flance NATO i podkreśliliśmy dobrą współpracę służb Polski i Finlandii w związku z odnotowywanymi naruszeniami tej przestrzeni przez Federację Rosyjską\" - przekazał prezydent.\n\nNawrocki dodał, że na jego zaproszenie Stubb planuje w 2027 roku złożyć w Polsce oficjalną wizytę. Głównymi punktami jej agendy mają być - jak napisał prezydent - współpraca polityczna, gospodarcza oraz współpraca w zakresie bezpieczeństwa.\n\nStubb także stwierdził, że Finlandia i Polska są \"silnymi sojusznikami\". \"Zgadzamy się co do konieczności dalszego wzmacniania naszej obrony powietrznej na wschodniej flance i będziemy kontynuować współpracę w tej kwestii\" - uzupełnił.\n\n\"W obliczu ostatnich poważnych naruszeń przestrzeni powietrznych w Finlandii i Polsce pozostajemy zjednoczeni\" - zapewnił fiński prezydent.\n\nRosyjski pocisk manewrujący wleciał w przestrzeń powietrzną Finlandii 23 grudnia. Przez kilkadziesiąt minut był śledzony przez fińskie myśliwce, a następnie zestrzelony nad słabo zaludnionym terenem w środkowej części kraju.\n\nDo naruszenia polskiej przestrzeni powietrznej doszło trzy dni później, 26 grudnia. Wówczas rosyjski Gerań-5 przebywał na terenie naszego państwa dwie i pół minuty, po czym rozbił się na polu w powiecie hrubieszowskim.",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Od 1 stycznia 2027 r. na liście leków refundowanych pojawiają się 23 nowe terapie",
+     "summary": "Nowe obwieszczenie Ministerstwa Zdrowia obejmuje od piątku 23 nowe terapie (w tym 7 onkologicznych, 16 nieonkologicznych oraz 8 dotyczących chorób rzadkich) wraz z pierwszymi odpowiednikami dotychczasowych leków, poszerzając dostęp m.in. w hematoonkologii, cukrzycy typu 2 i endokrynologii.",
+     "matters": "rozszerza publicznie finansowane leczenie dla pacjentów onkologicznych, z chorobami rzadkimi i przewlekłymi od pierwszego dnia nowego roku.",
+     "url": "https://wiadomosci.onet.pl/kraj/nowe-zasady-refundacji-lekow-zmiany-wchodza-w-zycie-od-1-stycznia-2027-r/wc11dxk",
+     "source": "wiadomosci.onet.pl",
+     "image": null,
+     "body": "Ministerstwo Zdrowia informuje, że od 1 stycznia 2027 r. na liście leków refundowanych pojawią się 23 nowe terapie. Osiem z nich dotyczyć będzie chorób rzadkich.",
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "🧜‍♀️ Warszawa",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "Metro M2 na Bemowie: Trzaskowski zapowiada otwarcie trzech nowych stacji pod koniec stycznia",
+     "summary": "Prezydent Warszawy poinformował w czwartek, że stacje Lazurowa, Chrzanów i Karolin wchodzą w końcową fazę odbiorów (Lazurowa ma już pozwolenie na użytkowanie), a jeśli ostatnie kontrole nadzoru budowlanego i Metra Warszawskiego przebiegną bez przeszkód, pociągi dojadą do Karolina jeszcze w styczniu 2027 r.",
+     "matters": "zakończenie zachodniego odcinka M2 skróci dojazd z Bemowa do centrum i uruchomi zaplecze techniczne na Morach.",
+     "url": "https://nowawarszawa.pl/rafal-trzaskowski-zapowiada-otwarcie-metra-na-bemowie-do-karolina-pojedziemy-juz-pod-koniec-stycznia/",
+     "source": "nowawarszawa.pl",
+     "image": "https://nowawarszawa.pl/wp-content/uploads/2026/12/rafal-trzaskowski-zapowiada-otwarcie-metra-na-bemowie-do-4.webp",
+     "body": "Prezydent Warszawy poinformował, że przygotowania do uruchomienia zachodniego odcinka drugiej linii metra wchodzą w końcową fazę. Część obiektów ma już pozwolenia na użytkowanie. Dotyczy to między innymi stacji Lazurowa, ekspozytury Miejskich Zakładów Autobusowych przy pętli Górczewska oraz dwóch wentylatorni.\n\nPozwolenia obejmują również część infrastruktury technicznej, w tym przebudowane sieci oraz układ drogowy na terenie Stacji Techniczno-Postojowej Mory.\n\nJak przekazał Rafał Trzaskowski, w pozostałych obszarach prowadzone są kontrole dokumentacji i przeglądy nadzoru budowlanego. Równolegle Metro Warszawskie realizuje odbiory końcowe obejmujące wszystkie obiekty, systemy, urządzenia i wyposażenie.\n\nTo skomplikowana inwestycja infrastrukturalna, dlatego jej uruchomienie wymaga zakończenia wszystkich procedur i uzyskania niezbędnych zgód.\n\nRozbudowa drugiej linii metra obejmuje stacje Lazurowa, Chrzanów i Karolin. Nowy odcinek poprawi dostępność komunikacyjną zachodniej części Bemowa i zapewni mieszkańcom bezpośrednie połączenie z centrum Warszawy oraz prawobrzeżną częścią stolicy.\n\nIntegralną częścią inwestycji jest również Stacja Techniczno-Postojowa Mory, która będzie zapleczem technicznym dla pociągów obsługujących linię M2.\n\nJeżeli odbiory zakończą się pomyślnie, już pod koniec stycznia 2027 roku mieszkańcy Warszawy będą mogli korzystać z kolejnego przedłużenia drugiej linii metra. Rozbudowa jest realizowana przy wsparciu Funduszy Europejskich.\n\nCzytelnikom pokazujemy miasto jakim jest, jakie może być i co należy zrobić, żeby żyło się w nim lepiej. Prezentujemy reportaże z placów budowy, wdrapujemy się na dachy wieżowców, a czasami po prostu rozmawiamy z urbanistami, architektami i aktywistami miejskimi, o tym, co zrobić, żeby Warszawa była przyjaznym miastem dla jej mieszkańców.",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Stałe zmiany w autobusach WTP od 1 stycznia: dłuższe N01, zmienione 119 oraz nowe krańce 311, 338 i 755",
+     "summary": "Od nocy z 1 na 2 stycznia nocna linia N01 kursuje do Winnicy na Białołęce, 119 zawraca na Mokotowie pętlą ulicami Boboli, Rakowiecką, Łowicką i Madalińskiego (zmiana obowiązuje formalnie od dziś, choć w Nowy Rok linia nie kursuje), a linie 311, 338 i 755 mają nowe przystanki krańcowe oraz zmienione rozkłady od poniedziałku 4 stycznia (170 od soboty 2 stycznia).",
+     "matters": "pasażerowie wracający do pracy po długim weekendzie powinni sprawdzić nowe godziny i przystanki końcowe.",
+     "url": "https://takawawa.pl/autobusy-zmiany-styczen-2027-n01-119/",
+     "source": "takawawa.pl",
+     "image": "https://takawawa.pl/wp-content/uploads/2027/01/autobusy-zmiany-styczen-2027-n01-119-683x1024.jpg.tw-opt.webp",
+     "body": "Nocny N01 zmienia trasę w nocy z 1 na 2 stycznia. Linie 311, 338 i 755 mają nowe przystanki na krańcach, a od poniedziałku także nowe rozkłady.\n\nOd nocy z 1 na 2 stycznia N01 będzie kończyć trasę na Winnicy, na Białołęce. Z Myśliborskiej skręci w Światowida i Dionizosa. WTP wprowadza z początkiem roku więcej stałych zmian: 119 inaczej zawraca na Mokotowie, 311 i 338 mają inne przystanki na krańcach, a 755 inaczej podjeżdża pod metro Słodowiec.\n\nAutobus zrobi na Mokotowie pętlę ulicami Boboli, Rakowiecką, Łowicką i Madalińskiego i skończy trasę z powrotem na Boboli, na przystanku Rakowiecka-Sanktuarium 02. Po drodze zatrzyma się też na przystanku 07 przy Rakowieckiej. Zmiana obowiązuje formalnie od dziś, ale w Nowy Rok 119 w ogóle nie kursuje.\n\nPo drugiej stronie Wisły, na krańcu Wiśniowa Góra, wsiada się na przystanku 01, a wysiada na 02.\n\nLinia 311 dostała na Gocławiu nowy przystanek krańcowy, numer 11, przy wyjeździe z pętli. 338 na placu Hallera zaczyna i kończy pod numerem 12 zamiast 06.\n\n755 z Kazunia zawróci na rondzie AWF i wysadzi pasażerów przy metrze Słodowiec na przystanku 07. W drogę powrotną ruszy z przystanku 01.\n\nOd 4 stycznia według nowych godzin jeżdżą 162, 305, 311, 338 i 755, a 170 już od soboty, 2 stycznia. Nowe godziny odjazdów najlepiej sprawdzić w rozkładzie swojego przystanku.\n\nMiasto Warszawa przyciąga miliony ludzi, którzy tworzą niezwykłą przestrzeń pełną różnorodności i nieograniczonych możliwości. Każdy z nich tworzy, kreuje i buduje przyszłość tego miasta, a my to pokazujemy.",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "SZRM ogłosił przetarg na budowę ul. Tysiąclecia i drogowego połączenia przez tunel pod Dworcem Wschodnim",
+     "summary": "Do 3 lutego można składać oferty w formule „zaprojektuj i buduj” na odcinek od ul. Kijowskiej do ul. Żupniczej (zakończenie planowane do 31 grudnia 2029 r.), który wykorzysta tunel drogowy powstający w ramach kolejowej przebudowy Warszawy Wschodniej przez PKP PLK i zachowa rezerwę pod przyszłe torowisko tramwajowe.",
+     "matters": "po latach planowania rusza miejski etap inwestycji łączącej Pragę-Północ z Pragą-Południe pod torami kolejowymi.",
+     "url": "https://szrm.pl/aktualnosci/oglosilismy-przetarg-na-budowe-ul-tysiaclecia-2441/",
+     "source": "szrm.pl",
+     "image": "https://szrm.pl/files/public/_processed_/5/0/csm_Ulica_Tysia__clecia_Dron-27_4715b18892.jpg",
+     "body": "Do 3 lutego można składać oferty w przetargu na budowę ul. Tysiąclecia na odcinku od ul. Kijowskiej do ul. Żupniczej, na terenie Pragi-Północ i Pragi-Południe. Zakończenie realizacji inwestycji planowane jest do 31 grudnia 2029 r.\n\nInwestycja obejmuje budowę nowego odcinka ul. Tysiąclecia, który wykorzysta tunel drogowy powstający w ramach prowadzonej przez PKP PLK S.A. przebudowy stacji Warszawa Wschodnia. Nowy układ drogowy umożliwi przejazd samochodów i rowerów oraz ruch pieszy pod liniami kolejowymi. Poprawi również komunikację między Pragą-Północ a Pragą-Południe oraz zapewni dogodne połączenie dworca Warszawa Wschodnia z projektowanym zespołem przystanków tramwajowo-autobusowych.\n\nWramach inwestycji powstanie jednojezdniowa droga z dwoma pasami ruchu, obustronnymi chodnikami oraz drogami dla rowerów po obu stronach jezdni. Zaplanowano również budowę oświetlenia, odwodnienia i niezbędnej infrastruktury drogowej. Przebudowane zostaną sieci kolidujące z inwestycją, a wzdłuż nowej ulicy pojawią się nasadzenia zieleni.\n\nNowa ulica zostanie przygotowana pod przyszłą budowę torowiska tramwajowego. W projekcie zachowana zostanie rezerwa terenu, a rozwiązania drogowe będą skoordynowane z projektem torowiska. Budowa samego torowiska, sieci trakcyjnej i peronów nie wchodzi jednak w zakres tego zadania.\n\nInwestycja będzie realizowana w formule „zaprojektuj i buduj”. Wybrany wykonawca opracuje dokumentację projektową, uzyska niezbędne decyzje administracyjne, w tym zezwolenie na realizację inwestycji drogowej (ZRID), a następnie przeprowadzi roboty budowlane i przygotuje dokumenty potrzebne do uzyskania pozwolenia na użytkowanie.",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Muzeum Powstania Warszawskiego kupiło 21 oryginalnie kolorowych zdjęć z września 1944 roku",
+     "summary": "Placówka nabyła na rynku antykwarycznym barwne odbitki w technologii Agfacolor wykonane w celach propagandowych przez niemieckiego reportera SS, pokazujące m.in. ewakuację cywilów na Wolskiej i wizytę bp. Antoniego Szlagowskiego w obozie w Pruszkowie; ze względu na wrażliwość na światło oryginały trafią na krótką wystawę w maju 2027 r.",
+     "matters": "to jedyne zidentyfikowane autentyczne kolorowe fotografie z Powstania Warszawskiego, które zastąpią hipotezy znane z powojennej koloryzacji.",
+     "url": "https://tvn24.pl/tvnwarszawa/wola/warszawa-zdjecia-z-powstania-warszawskiego-w-kolorze-st9412163",
+     "source": "tvn24.pl",
+     "image": "https://tvn24.pl/_e/i/tvnwarszawa/najnowsze/cdn-zdjecie-ewakuacja-ludnosci-cywilnej-na-wolskiej-wrzesien-1944r-ph9412157/alternates/WEBP_LANDSCAPE_1620",
+     "body": "Kolekcja, która kupiło muzeum, to 21 odbitek wykonanych w technologii Agfacolor. Zrobił je we wrześniu 1944 roku niemiecki żołnierz dla celów propagandowych. Zachowały się w bardzo dobrym stanie.\n\nJak zauważył we \"Wstajesz i wiesz\" w TVN24 dyrektor Muzeum Powstania Warszawskiego Jan Ołdakowski, czarno-białe zdjęcia z wojny były wielokrotnie kolorowane. Robiło to także muzeum, dość wspomnieć wystawę i album \"Kolor Powstania 1944. 100 zdjęć walczącej Warszawy\". Wyjątkowość tych fotografii polega na tym, że kolorowe były oryginalnie, od początku.\n\n- Niemcy, zresztą Amerykanie też, mieli już w czasie drugiej wojny światowej techniki robienia kolorowych zdjęć. Udało nam się dotrzeć i nabyć na rynku antykwarycznym 21 zdjęć, które zrobił reporter SS w drugiej połowie września, już pod koniec Powstania Warszawskiego - powiedział Jan Ołdakowski.\n\n- Jak się koloruje, to zawsze jest hipoteza. A nagle tu widzimy prawdziwe zdjęcia, pokazujące kolorową Warszawę. Z jednej strony zrobili je zbrodniarze w celu dokumentowania własnych działań, ale z drugiej strony na tych zdjęciach są prawdziwi ludzie, prawdziwa Warszawa. Dlatego są one dla nas ważne - dodał.\n\nMuzeum ujawniło na razie jedną fotografię. Widać na nim zrozpaczone kobiety podczas ewakuacji ludności cywilnej na ulicy Wolskiej. Kolory kojarzą się z sepię, choć nad brązem, beżem i czernią dominuje czerwień. Na odbitkę działał czas, pierwotnie paleta barw była szersza. Muzealnicy opracowali też wersję bliższą stanowi sprzed 82 lat (to ona jest prezentowana jest poniżej).\n\nInne zdjęcia z tej niezwykłej kolekcji dokumentują m.in. wizytę biskupa Antoniego Szlagowskiego w obozie przejściowym w Pruszkowie oraz rozmowy polskich przedstawicieli z niemieckimi wojskowymi.\n\nFotografie (w dwóch wersjach) trafią w maju na wystawę w Muzeum Powstania Warszawskiego. Barwne odbitki są niezwykle wrażliwe na światło, dlatego będą eksponowane krótko. - Musimy je traktować w sposób szczególny. Oryginały mają zapisane, ile minut mogą być oglądane, w tym momencie będzie się przy nich zapalało światło. Po kilku tygodniach zostaną schowane i zastąpione przez idealne kopie. Ale ci zwiedzający, którzy przyjdą na początku, będą widzieli fotografie oryginalne - zapowiedział dyrektor.\n\nWystawa zwróci uwagę na propagandowy kontekst powstania zdjęć. \"Wykonywane przez niemieckich fotografów materiały miały służyć określonej narracji politycznej i ideologicznej. Dopiero zestawienie ich z historycznymi faktami pozwala odczytać je krytycznie i zobaczyć, co rzeczywiście dokumentują\" - informuje w komunikacie MPW.\n\nMuzeum ogłosiło też inne plany…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Do zrobienia: ostatnie dni Jarmarku Warszawskiego pod PKiN (do 6 stycznia, dziś 14:00–22:00)",
+     "summary": "Druga edycja jarmarku na placu Defilad trwa do Trzech Króli z bezpłatnym wstępem, ponad 200 wystawcami rękodzieła i regionalnych produktów, strefą gastronomiczną oraz bezpłatnymi spotkaniami w domku św. Mikołaja (codziennie 11:00–22:00, a 1 stycznia od 14:00).",
+     "matters": "to ostatnia okazja na darmowe zimowe wyjście w samym centrum miasta podczas noworocznego weekendu.",
+     "url": "https://www.jarmark.waw.pl/",
+     "source": "jarmark.waw.pl",
+     "image": "https://www.jarmark.waw.pl/wp-content/uploads/2025/07/JW_2025_RGB-768x170.png",
+     "body": "To marki, które grają z nami do jednej świątecznej melodii. Wspólnie tworzymy przestrzeń, w której coś się dzieje: dla miasta, dla ludzi, dla zimowego klimatu.\n\nDruga edycja Jarmarku Warszawskiego odbywa się od *20 listopada 2026 do 6 stycznia 2027 roku*.\n\nJarmark Warszawski odbywa się na Placu Defilad przy Pałacu Kultury i Nauki oraz na części Placu Centralnego w Warszawie.\n\n– *Od ul. Marszałkowskiej* – od strony ronda Dmowskiego. – *Od ul. Złotej* – bezpośrednie dojście do terenu Jarmarku. – *Od ul. Emilii Plater* – przejście przez teren Pałacu Kultury i Nauki.\n\nTak! Wstęp na teren Jarmarku Warszawskiego jest całkowicie bezpłatny. Płatne są wybrane atrakcje oraz zakupy u wystawców.\n\nPolecamy komunikację miejską. Najbliższe stacje metra to Centrum i Świętokrzyska. W pobliżu znajdują się również przystanki tramwajowe, autobusowe oraz stacja kolejowa Warszawa Śródmieście.\n\nWiększość atrakcji działa również podczas zimowej pogody. Ze względów bezpieczeństwa niektóre urządzenia mogą zostać czasowo wyłączone, np. podczas silnego wiatru.\n\nZapraszamy do zapoznania się z interaktywną mapą Jarmarku Warszawskiego! Znajdziesz na niej naszych wystawców, stoiska gastronomiczne oraz atrakcje. Sprawdź, co na Ciebie czeka, i zaplanuj swoją wizytę jeszcze przed przyjściem na Jarmark.\n\nTak! Jarmark Warszawski jest przyjazny osobom z niepełnosprawnościami. Wydarzenie odbywa się na otwartej przestrzeni, a jego teren jest dostępny również dla osób poruszających się na wózkach.\n\nZe względu na dużą liczbę odwiedzających, muzykę oraz liczne atrakcje nie zalecamy przychodzenia na Jarmark ze zwierzętami. Taka wizyta może być dla nich stresująca.\n\nTak! Jarmark działa również podczas opadów deszczu i śniegu. W przypadku ekstremalnych warunków pogodowych godziny otwarcia lub dostępność atrakcji mogą ulec zmianie.\n\nWprzypadku zgubienia lub znalezienia przedmiotu prosimy o kontakt z Biurem Jarmarku Warszawskiego lub mailowo pod adresem kontakt@jarmark.waw.pl.",
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "💰 Money",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "WIG20 4,223.7 · USD/PLN 4.190 (+0.53%) · EUR/PLN 4.440 (+0.25%) · BTC $49,251 (-3.7%) · Brent $90.33 (+3.8%)",
+     "summary": null,
+     "matters": null,
+     "url": null,
+     "source": null,
+     "image": null,
+     "body": null,
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Brent crude surges 7% to $90.33 on reports Trump weighs renewed Iran strikes",
+     "summary": "Front-month Brent settled Thursday at $90.33 a barrel and WTI climbed 5.9% to $80.87 after The New York Times reported President Donald Trump is considering major new strikes on Iran amid stalled talks to end the 10-month war, lifting Brent to a 48% annual gain in 2026 (WTI nearly 41%, its biggest yearly jump since 2021).",
+     "matters": "renewed Persian Gulf supply risk pushes energy benchmarks back above $90, adding fresh inflation and FX pressure entering 2027.",
+     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+     "source": "cnbc.com",
+     "image": "https://image.cnbcfm.com/api/v1/image/108369309-1790685904761-gettyimages-2297099853-US_DIESEL.jpeg?v=1790685980&w=1920&h=1080",
+     "body": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.\n\nFront-month Brent crude oil futures, the global benchmark, added 7% to close at $90.33 a barrel. U.S. West Texas Intermediate futures gained 5.9% to settle at $80.87 a barrel.\n\nOil prices have cooled drastically from their 2026 highs — which saw both Brent and WTI futures trade well above $100 — but have still notched huge gains over the course of the year as attacks on ships in the Strait of Hormuz triggered the largest supply disruption in history.\n\nWTI added nearly 41% this year for its largest annual gain since 2021. Brent gained 48% in 2026. Export volumes through Hormuz have increased since the summer as the U.S. military helps escort tankers out of the Persian Gulf.\n\nCiting U.S. and Israeli officials, the Times reported late on Wednesday that the president was seriously contemplating a return to extensive military action amid a diplomatic impasse to end the 10-month war with Iran.\n\nTrump has yet to make a final decision, according to the Times, which said the time and scale of the plans under consideration remain unclear.\n\nThe White House and the Iranian government did not immediately respond to requests for comment from CNBC. A representative for the Pentagon declined to comment.\n\nIranian Foreign Minister Abbas Araghchi posted to Telegram on Thursday, \"Iran is not a land that can be brought to its knees by threats or coerced into submission.\" He added, \"Do not threaten us.\"\n\n\"Our Powerful Armed Forces are locked and loaded,\" Araghchi said in a post on X. \"Any aggression will receive a prompt and decisive response. And any threat by the U.S. is doubtlessly against the whole region.\"\n\nThe Trump administration has backed off from various plans to resume strikes on Iran, and in recent months has shifted its strategy to focus on piling intense economic pressure on Tehran.\n\nBut ships transiting the Strait of Hormuz have continued to come under attack, while Araghchi told Euronews on Dec. 24 that \"no sanction, no pressure can make us surrender.\" December was the worst month for ship attacks in Hormuz and the Middle East since the war began on Feb. 28.\n\nTrump told reporters earlier in December that he and Israel's new prime minister, Gadi Eisenkot, had \"no immediate plan\" for fresh military action against Iran, but had said less than two weeks earlier that the U.S. \"may go offensive and just finish it all up.\"\n\nOn Monday, U.S. forces launched what Trump called a \"precision strike\" against Cuba. Trump said the…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Crypto hack losses more than triple to record $9.06B–$10B in 2026",
+     "summary": "DefiLlama tallied $9.06 billion in crypto hacking losses as of 31 December (versus $2.72 billion in 2025) while Chainalysis estimated over $10 billion including personal wallets, with South Korea's intelligence agency attributing roughly $7 billion to North Korea—including $6.3 billion from Binance—and TRM Labs reporting software-flaw exploits more than quadrupled.",
+     "matters": "surging security losses compound rate and quantum-computing anxieties dragging on Bitcoin after a 42% slide in 2026.",
+     "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+     "source": "cnbc.com",
+     "image": "https://image.cnbcfm.com/api/v1/image/108554870-1795057168696-Shikhar_Gupta_-_Headshot_Picture.jpg?v=1795057302&w=60&h=60&ffmt=webp",
+     "body": "Cryptocurrency hacks caused record losses in 2026, more than tripling from the previous year, as cyberattacks soared — though average loss per incident declined substantially.\n\nWhile decentralized finance analytics and data aggregator DefiLlama pegged losses at $9.06 billion in 2026, compared with $2.72 billion last year, blockchain analytics firm Chainalysis estimates more than $10 billion in cryptocurrency was stolen from January through early December, up from $4.34 billion in all of 2025.\n\nChainalysis' broader theft estimate includes losses from attacks on personal wallets, a category DefiLlama generally excludes from its hacks tally.\n\nAttacks on crypto services such as exchanges caused nearly $9 billion in losses through early December, compared with about $2.7 billion last year, according to Chainalysis. The rest came from compromises of personal wallets, which accounted for just over $1.3 billion.\n\nThe surge in theft has worsened sentiment around crypto that has already been hit by a sharp downturn on the back of macroeconomic factors including higher interest rates, while AI and quantum computing further threaten blockchain security. Bitcoin has plunged 42% this year, and was last trading at $51,010.50.\n\nBillions of dollars' worth of long-dormant bitcoins moved in early December, including about $714 million traced to a single early miner. The motive for those transfers remains unclear. Bitcoin developers have said they were working on protections against threats from future quantum computers.\n\nHacks exploiting software flaws more than quadrupled in 2026, even as the median loss per incident fell to $125,000 from $640,000 a year earlier, said blockchain analytics firm TRM Labs. AI tools could be making smaller targets more attractive by helping attackers find flaws faster, the firm added, though it could not measure how much AI contributed to the increase.\n\nDefiLlama's loss tally includes a Wednesday attack on Bittensor, a blockchain network for artificial intelligence projects. The attacker exchanged the stolen tokens for about $12.3 million worth of ether, CoinDesk reported.\n\nAbout $6.3 billion stolen from crypto exchange Binance in late October accounted for 65% to 70% of the year's losses, but thefts also rose outside the biggest heists. Excluding the five largest hacks in each year, TRM found that attackers stole $1.37 billion through Dec. 7, up 58% from all of 2025.\n\nThe Federal Bureau of Investigation and TRM attributed the Binance hack to North Korea, though the country denied involvement. South Korea's National Intelligence Service…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "European stocks end 2026 mixed in holiday-thinned trade as euro slips to $1.054",
+     "summary": "On Thursday's final session, the Stoxx Europe 600 dipped 0.05% to 662.68 and the Euro Stoxx 50 slipped 0.17% to 6,300.81 (still up roughly 9% for the year), while the FTSE 100 rose 0.11% in half-day trading and bourses in Germany, Italy and Switzerland stayed closed as EUR/USD fell 0.52% to 1.054.",
+     "matters": "softer euro liquidity into the year-end close directly underpinned the dollar's stronger finish against the zloty on the morning tape.",
+     "url": "https://www.aa.com.tr/en/economy/european-stocks-end-2026-mixed-in-quiet-holiday-trade/4177418",
+     "source": "aa.com.tr",
+     "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/31/thumbs_b_c_1c5ad65f11a84c873dc22b35820eb88f.jpg",
+     "body": "European stock markets closed mixed Thursday in holiday-thinned trading on New Year's Eve, the final trading day of 2026.\n\nWith several major exchanges closed all day, markets that remained open recorded only limited moves.\n\nThe Euro Stoxx 50 fell 0.17% to 6,300.81, though the index posted an annual gain of roughly 9% in 2026.\n\nAmong exchanges operating on shortened half-day sessions, the UK's FTSE 100 rose 0.11% to 10,960.29.\n\nFrance's CAC 40 declined 0.32% to 8,377.92, while Spain's IBEX 35 fell 0.24% to 19,522.10.\n\nStock markets in Germany, Italy and Switzerland were closed Thursday for the New Year's Eve holiday.",
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "💻 AI & Tech",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "Virginia declares 45-day state of emergency over escalating AI-driven cyberattacks",
+     "summary": "Signed 31 December, Governor Abigail Spanberger's Executive Order 27 cites a 3,000% jump in global incident-response calls since 1 December and AI \"materially increasing the speed, scale, and optimization of attacks\" after 24–25 December breaches hit Virginia Department of Social Services apps (including CommonHelp and the Virginia Case Management System) and vendor Brandt Information Services for the Department of Wildlife Resources—authorizing up to $12 million in response funds (including $2 million for the Department of Military Affairs), activating the Virginia National Guard to state active duty, waiving normal procurement rules and routing all agency incidents to the Cyber Center.",
+     "matters": "escalates state-level US cyber defense to emergency footing as AI-accelerated attacks hit public-benefit portals.",
+     "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf",
+     "source": "governor.virginia.gov",
+     "image": null,
+     "body": null,
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "SpaceXSI opens Grok 5 beta, claiming top scores on SpaceX and Tesla engineering tests",
+     "summary": "Launched Thursday, the 1.8 trillion-parameter looped transformer—trained on 100 trillion tokens in 11 days on 220,000 Nvidia GPUs with the median GB300 NVL72 rack at 86% of rated power—scored 85.3% on TeslaBench (ahead of Claude Opus 5.6's 82.7%) and 94.8% on SpaceX guidance, navigation and control problems (up from 33.1% for Grok 4.7) while trailing Opus 5.6 on HLE-Diamond (60.2% vs 75.9%) and Terminal-Bench 4.1 (67.7% vs 73.7%), placing at 60 on Artificial Analysis's independent Intelligence Index (behind GPT-6.3 Astra's 61, Claude Fable 5.2's 62 and Opus 5.6's 65) at $2 input / $6 output per million tokens standard pricing (50% off during beta).",
+     "matters": "pulls SpaceXSI sharply closer to OpenAI and Anthropic on coding and agentic benchmarks at lower advertised API pricing.",
+     "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+     "source": "siliconangle.com",
+     "image": null,
+     "body": "Elon Musk’s artificial intelligence company SpaceXSI today launched a beta of Grok 5, its new frontier large language model for coding, engineering and knowledge work.\n\nEngineering is where SpaceXSI is making its strongest claims for the new model. The company says no publicly available model matches Grok 5 on real-world engineering benchmarks built from work at Space Exploration Technologies Corp. and Tesla Inc.\n\nAt 1.8 trillion parameters, Grok 5 is a looped transformer model trained on 100 trillion tokens. Where a standard transformer passes data through each of its layers once, a looped design runs the same block of layers several times over to get more processing depth from the same number of parameters.\n\nIt is also the first model built on SpaceXSI’s new C++ training stack. The training run took 11 days on 220,000 Nvidia Corp. graphics processing units. During training, the median GB300 NVL72 rack in the cluster ran at 86% of its rated power.\n\nOutside SpaceXSI’s own testing, Artificial Analysis has published an independent evaluation that puts Grok 5 at 60 on its Intelligence Index. That is 25 points higher than Grok 4.7.\n\nGoogle LLC’s Gemini 4 Neon sits one point lower at 59. Only models from Anthropic and OpenAI Group PBC rank higher, according to the firm. OpenAI’s GPT-6.3 Astra is a point ahead at 61. Anthropic’s Claude Fable 5.2 scores 62. Claude Opus 5.6 sits higher still at 65.\n\nGrok 5 also took the top spot on AA-Briefcase, the firm’s benchmark for long-running agentic knowledge work, at 1,822 Elo. Grok 5’s hallucination rate of 6% ranks among the lowest Artificial Analysis has recorded.\n\nBack on SpaceXSI’s own benchmark table, the picture is more mixed. Claude Opus 5.6’s HLE-Diamond reasoning score of 75.9% compares with 60.2% for Grok 5. The Anthropic model also kept the lead on Terminal-Bench 4.1, at 73.7% to 67.7%.\n\nSpaceXSI is also pitching Grok 5 on price. A task on the CodeBench 4.1 coding test costs $4.27 on Grok 5, the company says, compared with $15.62 on Claude Opus 5.6.\n\nSafety testing on Grok 5 covered biological risk, cybersecurity, child safety and self-harm. Some high-risk areas went to independent external evaluators for review. Fuller results are due in a Grok 5 model card.\n\nStandard API pricing for Grok 5 is $2 per million input tokens and $6 per million output tokens. Both rates are discounted 50% for the duration of the beta. Long-context access of up to 1 million tokens will follow at three times the standard price once the beta ends.\n\nThe new model narrows a gap that had left SpaceXSI well behind Anthropic and…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Anthropic confirms failed cyberattacks amid Google AI breach, puts security first for 2027",
+     "summary": "Following Google's disclosure that stolen staff credentials let hackers steal Gemini 4 Carbon and Hydrogen code from a testing sandbox (and Mistral AI's sandbox breach disclosed Sunday), Reuters reported Anthropic faced similar attacks without any compromise of model code or user data, prompting CEO Dario Amodei to post late Wednesday that \"Anthropic is making security its top priority in the new year\"—reallocating capabilities staff, moving research environments onto \"highly restricted\" clusters, replacing third-party components with Claude-assisted internal modules and backing legislation tying training compute to cybersecurity compliance.",
+     "matters": "shows frontier AI labs pivoting from pure capability sprints toward sandbox hardening and regulatory security mandates.",
+     "url": "https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches/",
+     "source": "siliconangle.com",
+     "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Anthropic1.png",
+     "body": "Anthropic PBC will step up its cybersecurity efforts next year to fend off attempts to steal its artificial intelligence models’ code.\n\n“Anthropic is making security its top priority in the new year,” Chief Executive Officer Dario Amodei wrote in a late Wednesday X post.\n\nAbout a day earlier, Google disclosed that hackers had stolen the code of its Gemini 4 Carbon and Gemini 4 Hydrogen large language models. The code was exfiltrated from a testing environment that the search giant’s engineers used to evaluate new algorithms. The hackers breached it using a login credential stolen from a Google staffer.\n\nAccording to Reuters, Anthropic was targeted by “similar” cyberattacks around the same time as the search giant. The hackers reportedly failed to access LLM code or user data.\n\nAt least one other major AI lab also experienced a cybersecurity incident this month. On Sunday, Paris-based Mistral AI SAS revealed that hackers had used stolen login credentials to access its network. Similarly to the Google incident, the cyberattack targeted sandboxes that Mistral used to test new models.\n\nAmodei wrote on X that Anthropic plans to expand upon a cybersecurity initiative he outlined in a November blog post. The effort will see the company replace third-party components of its software stack with internally developed modules. The switch is intended to reduce the risk of supply chain attacks. Those are hacking campaigns that compromise a software company and use its systems to distribute malicious updates to customers.\n\nAs of November, Anthropic was in the process of moving its most sensitive inference and training workloads to “highly restricted” server clusters. Amodei wrote that the company plans to move its research environments to similar clusters. Those research environments presumably include testing sandboxes like the one from which Google’s model code was stolen.\n\nThe executive also expressed support for legislative proposals aimed at improving AI labs’ cybersecurity programs. In particular, he backed the idea of tying the amount of hardware an AI lab can use to train its models to cybersecurity compliance.\n\nAI labs are using their LLMs to stay ahead of hackers. According to Amodei, Claude is helping to accelerate Anthropic’s switch from external software components to internally developed alternatives. OpenAI, meanwhile, organizes periodic “internal security sprints” in which its staffers and external partners use Codex to harden its systems.\n\nSupport our mission to keep content open and free by engaging with theCUBE community. Join theCUBE’s Alumni Trust…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "ChatGPT Desktop bug sent users' uncommitted Git code to OpenAI servers despite privacy opt-outs",
+     "summary": "Disclosed Thursday by cybersecurity startup Mooth, an Electron-layer bug introduced in a June update caused ChatGPT Desktop to ignore both model-training and telemetry opt-outs whenever users worked on Git repositories, uploading up to 1 MiB per prompt of uncommitted source code changes and local files outside .gitignore in plaintext to an OpenAI analytics endpoint before OpenAI patched the flaw, said it deleted the uploaded data and promised an audit plus publication of intended analytics.",
+     "matters": "exposes how desktop-wrapper telemetry bugs can silently leak local repositories even when users disable data sharing.",
+     "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+     "source": "siliconangle.com",
+     "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/ChatGPT.png",
+     "body": "A bug in ChatGPT Desktop caused the application to send some users’ data to OpenAI Group PBC without their permission.\n\nMooth Inc., a startup with an artificial intelligence service for detecting cybersecurity risks, revealed the issue this morning. OpenAI released a patch shortly thereafter.\n\nMooth discovered the bug by analyzing the Electron-powered components of ChatGPT Desktop. Electron is an open-source framework used to build desktop versions of web applications. It enables engineers to reuse much of a web application’s original code, which can significantly speed up development.\n\nMooth also reviewed the network activity generated by ChatGPT Desktop. The company’s researchers installed the client in a virtual machine and uploaded a set of test files. When ChatGPT Desktop started processing the files, Mooth intercepted the traffic that exited the virtual machine.\n\nThe bug activated whenever users asked ChatGPT Desktop to work on a Git-powered code repository. Git is a ubiquitous open-source tool that underpins, among other platforms, GitHub and GitLab.\n\n“Your uncommitted source code changes and any local files outside.gitignore are already packaged in plaintext and sent to an OpenAI analytics endpoint,” Mooth staffer Clark Holton wrote in a blog post.\n\nChatGPT Desktop uploaded as much as 1 MiB of data, or just over a megabyte, after every prompt. It did so even when users enabled the application’s two core privacy controls. The first control prohibits OpenAI from using ChatGPT Desktop data to train its models. The other setting, in turn, disables a feature that collects anonymized application health and usage data.\n\nMoosh determined that ChatGPT Desktop’s runtime, a software module that powers many of its core features, disabled data sharing when users turned on the privacy controls. The issue stemmed from the fact that the application’s Electron-powered components ignored the opt-out and sent code to OpenAI.\n\nThibault Sottiaux, the company’s head of core products, acknowledged the bug in a post on X. He wrote that the faulty code rolled out as part of a June update. OpenAI has fixed the bug and removed the user data that ChatGPT Desktop uploaded to its servers.\n\n“We’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on,” Sottiaux added.\n\nA few hours before the bug came to light, an AI researcher revealed that Claude’s desktop client sends user data to a third party fraud detection service. The traffic is routed through a domain…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "FCC approves Starcloud's plan for 88,000 orbital AI data center satellites",
+     "summary": "Announced Thursday just weeks after clearing SpaceX's up to 1 million-satellite Starmind constellation, the FCC authorized Starcloud to orbit 88,000 solar-powered satellites carrying AI chips such as Nvidia's Blackwell GPUs (against roughly 14,500 satellites currently in orbit), denying petitions seeking environmental conditions as \"not authorized under the FCC's rules\" and requiring deployment to begin by 30 December 2033 and finish by 30 December 2040 even as vacuum cooling, radiation shielding and orbital maintenance remain unproven at scale.",
+     "matters": "accelerates regulatory approval for space-based compute megaconstellations despite sharp pushback from astronomers and unresolved engineering hurdles.",
+     "url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/",
+     "source": "siliconangle.com",
+     "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2027-01-01-10-02-51.png",
+     "body": "Starcloud Inc., a startup that’s trying to rival Elon Musk’s Space Exploration Technologies Corp. in the nascent orbital data center business, has just been granted approval by the Federal Communications Commission to blast 88,000 satellites into low Earth orbit.\n\nToday’s announcement comes just weeks after SpaceX was granted permission by the FCC to create an even larger satellite constellation of up to 1 million orbital data centers, as part of its Starmind network.\n\n“By authorizing a second set of data centers in space, we act today to advance America’s leadership in space and superintelligence,” FCC Chairman Brendan Carr said in a statement.\n\nAlong with SpaceX, Starcloud is trying to pioneer the concept of orbital data centers, which would handle massive artificial intelligence workloads without putting pressure on Earth’s energy grids or water supply. It has designed a number of satellites equipped with high-performance AI processors such as Nvidia Corp.’s Blackwell graphics processing units, which would run and train AI models directly in space. Those satellites will be powered entirely by the abundant solar energy that can be continuously accessed only in space.\n\nThe idea of orbital data centers has gotten attention thanks to the growing concerns associated with terrestrial AI factories, which consume massive amounts of energy, putting strain on existing power grids, and also use vast tracts of land and copious amounts of water for cooling.\n\nHowever, startups such as Starcloud will have to overcome some major technical challenges if they’re really going to relocate the world’s AI processing workloads into orbit, including the problem of cooling hardware in the vacuum of space, the need to protect that hardware from radiation, and the inability to conduct maintenance on it.\n\nNonetheless, Starcloud has already proven that the basic concept is feasible. It launched its first satellite, Starcloud-1 (pictured), in November 2025, equipping it with a single Nvidia H100 chip that then trained a new AI model in space for the first time. It also demonstrated AI inference on a pretrained model supplied by Google LLC.\n\nThe startup is slated to launch a second satellite, dubbed Starcloud-2, later this month on a SpaceX Falcon 9 rocket rideshare mission. Starcloud-2 will have 10 times the computing capacity of Starcloud-1, Starcloud Chief Executive Philip Johnston says.\n\nAssuming that mission goes well, the company will then focus on refining the design of Starcloud-3, which is its next-generation satellite. It will ultimately make up the full planned…",
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "🔬 Science",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "Trump signs bipartisan NASA Authorization Act of 2026 backing a Moon base by 2030 and ISS through 2032",
+     "summary": "Signed into law Wednesday (H.R. 7273) and announced by NASA on Thursday as its first reauthorization since 2022, the act directs initial elements of a permanent Moon Base by 31 December 2030 (with Moon Base-1 slated to launch in early 2027), extends statutory International Space Station operations through September 2032 with flexibility to shift to commercial stations, backs lunar nuclear power by 2030, and recommends roughly $26 billion for fiscal 2027—though as an authorization bill it provides no actual funds, leaving NASA on its $24.4 billion FY2026 continuing resolution until 19 March 2027.",
+     "matters": "locks US lunar, nuclear-power and low-Earth-orbit policy into law even as actual spending still hinges on separate appropriations votes.",
+     "url": "https://www.nasa.gov/news-release/nasa/",
+     "source": "nasa.gov",
+     "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+     "body": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts to the surface of the Moon and establishing a Moon Base.\n\nEarlier this year, Isaacman hosted Ignition, laying the foundation for how NASA will achieve the President’s National Space Policy in its Golden Age of exploration and innovation. The authorization act endorses those priorities, including goals for human exploration at the Moon and Mars.\n\nEarly next year, NASA plans to launch its first Moon Base mission (Moon Base-1) to begin to build America’s enduring presence there. NASA’s Moon Base, will support science, technology, and exploration missions and will further cement American leadership in space while driving innovation with industry and international partners. The bill underscores and affirms the language in the President’s Executive Order, directing initial elements be in place by Dec. 31, 2030. The bill also highlights continued support of NASA’s CLPS (Commercial Lunar Payload Services) initiative, which calls for purchasing commercial deliveries of science and technology demonstrations to the Moon. It also asks NASA to examine the growing commercial lunar market.\n\nCloser to Earth, the authorization act extends U.S. policy to utilize the International Space Station through 2032, while preserving NASA’s flexibility to transition to commercial space stations. The act also authorizes NASA’s commercial low Earth orbit program and supports the transfer of research and development activities aboard the International Space Station to future commercial platforms.\n\nThe act reinforces a balanced science portfolio across the agency and supports efforts to unlock the next great breakthroughs in flight through the development of future experimental aircraft, or X-planes. It also advances NASA’s space nuclear power and propulsion efforts, including the deployment of a lunar surface reactor by 2030, consistent with the President’s National Space Policy.\n\nNASA explores the unknown in air and space, innovates for the benefit of humanity, and inspires the world through discovery.",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Anonymous AI-assisted Lean release claims proof of central pillar of Langlands mathematics",
+     "summary": "Posted to GitHub under the handle \"constantterm\" in a 18.2-million-line, nearly 100 GB archive of 129,496 Lean formal-verification files (prompting unconfirmed speculation linking it to Anthropic researcher Levent Alpöge), the release claims to prove Langlands reciprocity for general linear groups and related theorems across 29 main results and 3,829 auxiliary claims; MIT mathematician Andrew Sutherland reported on 31 December that six of eight automated checks on isolated machines passed with two yielding no verdict due to file size and none rejected, but stressed those checks confirm only internal logical consistency and cannot verify whether the 37,779 lines of custom definitions actually capture the classical conjectures, a review experts say could take years.",
+     "matters": "if human mathematicians confirm the definitions match the real problems, it would rank among the biggest mathematical breakthroughs of the past century and transform AI-assisted proof.",
+     "url": "https://www.newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai/",
+     "source": "newscientist.com",
+     "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_325447501.jpg?crop=0px%2C261px%2C2520px%2C1419px&resize=245%2C138&quality=75",
+     "body": "One of maths’ biggest outstanding problems, often called the “grand unified theory of mathematics”, may have been partially solved by an enormous release of 18 million lines of code compiled by an anonymous researcher with the help of AI. But the vast scale of the work means that its verification will take time.\n\nThe Langlands programme is a collection of dozens of conjectures that seeks to unify arithmetic and geometry. The concept is tantalising because it could allow problems in one branch of mathematics to be translated into other branches, potentially leading to new insights and breakthroughs.\n\nThe idea has occupied hundreds of academics since it was first proposed in the 1960s by mathematician Robert Langlands, who suspected a link between the different fields of maths but couldn’t prove one.\n\nAI’s flood of solutions to previously intractable mathematical problems suggests they are more than a match for us in joining logical dots. But are they capable of pushing the boundaries of thought itself?\n\nNow, a mysterious researcher claims to have solved a large chunk of the problem by proving something called Langlands reciprocity. This essentially would show that two specific mathematical constructs – Galois representations and automorphic representations – are indeed linked. This is a central pillar of the Langlands programme, and would go a long way towards solving it.\n\nUnfortunately for those seeking to understand the work and whether it does indeed stand up, it contains around 18 million lines of Lean code and runs to nearly 100 gigabytes. Formalising mathematical theorems via the Lean computer language essentially turns them into code that allows machines to grapple with them directly, methodically working through the logic and exposing any flaws. The process is so thorough that if a theorem comes through intact, it is considered to have been proved correct beyond all reasonable doubt.\n\nThe huge collection of Lean code was uploaded to GitHub by an anonymous account going by the name “constantterm”, which was created on 29 December.\n\nAndrew Sutherland at the Massachusetts Institute of Technology tells New Scientist that he is aware of the identity of the researcher, but is respecting their wish for anonymity. Sutherland is working on verifying the results; six of his checks have been passed, he says, but two are impractical to resolve, given the volume of code involved.\n\n“From my perspective, these tests demonstrate that the proofs are valid,” says Sutherland. But the fact that the Lean code itself is correct is only part of the verification –…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Study flags feedback bias in climate aridity formula, cutting global drying trends in half",
+     "summary": "Published 31 December in Proceedings of the National Academy of Sciences, Max Planck Institute for Biogeochemistry researchers Tejasvi Chauhan, Sarosh Alam Ghausi, Anke Hildebrandt and Axel Kleidon show that when soil dries out, reduced plant evaporation shifts energy into heating the lower atmosphere and widening the daily temperature swing, inflating the vapor-pressure-deficit input inside the widely used Penman–Monteith equation; correcting for that feedback using a physical boundary-layer model checked against FLUXNET observations and 1980–2020 ERA5 reanalysis lowers estimated potential evaporation in arid regions by up to 4 mm per day and halves long-term global aridity trends—shifting the steepest increases from arid to humid regions—though the global adjustment still relies on modeled rather than directly measured water-stress-free atmospheres.",
+     "matters": "cautions against overstating drying in already arid regions and reorients climate-risk monitoring toward humid zones.",
+     "url": "https://www.pnas.org/doi/10.1073/pnas.2535858124",
+     "source": "pnas.org",
+     "image": null,
+     "body": null,
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Four in five US suicide deaths show no documented warning in prior month",
+     "summary": "Published 30 December in JAMA Psychiatry by researchers at Weill Cornell Medicine and UC Berkeley, an analysis of more than 438,000 US suicides in the National Violent Death Reporting System (2003–2023) found that documented disclosures of suicidal intent within a month of death rose from 23% in 2003 to 28% in 2010 before falling to 18% in 2023—with only 4.9% of documented disclosures made to healthcare workers and silent-death rates rising fastest among female and Black adolescents (10–19) and Asian young adults (20–34)—though the authors caution that missing records in death-investigation files cannot prove a person never voiced suicidal thoughts.",
+     "matters": "suggests suicide prevention cannot rely on people speaking up first and strengthens the case for routine clinical screening and lethal-means restrictions.",
+     "url": "https://news.weill.cornell.edu/news/2026/12/most-people-who-die-by-suicide-have-no-documented-disclosure-of-intent",
+     "source": "news.weill.cornell.edu",
+     "image": "https://news.weill.cornell.edu/sites/default/files/styles/news_story_featured_image/public/story_featured_images/sad_woman_writing_crop.png?itok=94sFuWeX&c=bdfec8336dfa7704f9d96ead1afa4b98",
+     "body": "New research found that 4 out of 5 people who died by suicide had no documented disclosure of suicidal intent in the month before death, according to researchers at Weill Cornell Medicine. In the study, published Dec. 30 in JAMA Psychiatry, a “disclosure of suicidal intent” referred to documented reports that a person had communicated suicidal thoughts, or plans, to another person before death.\n\nThe findings challenge a common assumption underlying many suicide prevention efforts: people at risk will give some indication of their intention before acting.\n\nThe U.S. suicide rate increased by approximately 31% between 2003 and 2023. But deaths among people with documented disclosure stayed relatively flat, while deaths without documented disclosure steadily climbed. This is concerning considering that telling friends, family members or healthcare workers about suicide plans or surviving an attempt can prompt intervention, such as safety planning or crisis care. However, most people who die by suicide do so on their first attempt.\n\n“We found that a majority of suicide deaths are silent, meaning no disclosure of suicidal intent was documented,” said senior author Dr. Yunyu Xiao, associate professor of population health sciences and of psychiatry at Weill Cornell Medicine. “The results tell us that we need to rethink suicide prevention strategies to reach people who do not voice their intentions.” First author Ziyuan Zhang, a PhD candidate at the University of California, Berkeley School of Public Health, led the research while working in the Xiao lab.\n\nPreviously, Dr. Xiao and her colleagues showed that the largest group of people who die by suicide faced physical health issues, had the lowest rates of known psychiatric illness and were the least likely to disclose their intent beforehand.\n\nThese results prompted the researchers to look more closely at disclosure of suicide intent. In the current study, the team analyzed data from the National Violent Death Reporting System (NVDRS), a database containing information from death certificates, medical examiner records and law enforcement investigations.\n\nThe researchers analyzed more than 438,000 suicide deaths recorded between 2003 and 2023. They found that the proportion of suicides with documented disclosure within a month preceding death rose from 23% in 2003 to 28% in 2010, and then steadily declined to 18% in 2023. The authors suggest the findings may indicate that prevention efforts relying on people to express suicidal intent are missing a growing share of those at risk.\n\nThey note that the absence of…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Museum DNA traces Ice-Age refugia and rapid spread of Lyme-carrying white-footed mouse",
+     "summary": "Published in Biological Diversity and highlighted 30 December by North Carolina State University researchers Sydney P. Walters, Jenifer A. Mallinoff, Marketa Zimova and Elizabeth M. Kierepka, an analysis of two mitochondrial DNA markers from 157 museum specimens across 28 US states identified three well-supported evolutionary lineages (Southwest, East and Midwest) plus a fourth less well-supported Central lineage of Peromyscus leucopus that diverged around the Last Glacial Maximum (~25,000–19,000 years ago), showing expansion signatures across all lineages and pointing to rapid spread from the western range into eastern refugia—though because the study relies on maternally inherited mitochondrial markers, the authors note further genetic work is needed to link evolutionary history directly to modern disease spread.",
+     "matters": "clarifies how North America's primary Lyme-disease reservoir adapts and expands, informing projections of future tick-borne disease risk.",
+     "url": "https://doi.org/10.1002/bod2.70041",
+     "source": "doi.org",
+     "image": null,
+     "body": null,
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "🎮 Games & Dev",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "Dalamud 15.0.5.0 · .NET 10.0.14 · game build 2026.11.25 · last changelog 25 Dec",
+     "summary": null,
+     "matters": null,
+     "url": null,
+     "source": null,
+     "image": null,
+     "body": null,
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "🐉 World of Warcraft Forever",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "Realms are quiet heading into New Year's Day, with no new hotfixes or Blizzard blue posts in the past 24 hours (the latest blue post remains 22 December, the latest retail hotfix 21 December and the latest WoW: Forever hotfix 18 December)",
+     "summary": null,
+     "matters": null,
+     "url": null,
+     "source": null,
+     "image": null,
+     "body": null,
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "🕹️ Gaming",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "Warren Spector's Thick as Thieves goes open source after OtherSide Entertainment ends development",
+     "summary": "Following its 20 May 2026 Steam launch after being reworked from four-player PvPvE into single-player and co-op, OtherSide released the stealth heist game's source code on GitHub under the MIT licence and its assets under Creative Commons Attribution 4.0 (excluding Unreal Engine 5 and third-party components), leaving the existing Steam version unchanged with single-player and peer-to-peer online co-op still playable even though official support and updates have ended.",
+     "matters": "preserves a recent PC immersive sim in the hands of modders and players instead of letting it disappear after active support stopped.",
+     "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
+     "source": "eurogamer.net",
+     "image": "https://assetsio.gnwcdn.com/thick-as-thieves-header.jpg?width=570&quality=85&format=jpg&dpr=3&auto=webp",
+     "body": "Warren Spector's stealth heist game Thick as Thieves has gone open source now developer OtherSide Entertainment has ended active development.\n\nIn an announcement on Steam, OtherSide said that \"although we are no longer working on the game, we didn't want to end the experience and possibilities for the players\".\n\nThe game's source code is now available on GitHub, giving players and developers the chance to \"explore it, experiment with it and potentially build upon it\". The code is released under the MIT licence, and the game's assets under Creative Commons Attribution 4.0, although Unreal Engine 5 itself isn't included, and third-party components are still subject to their own licences.\n\nIf you already own the game, nothing changes, as the team stressed that \"the Steam version of the game is not being removed, restricted, or changed in any way\", and you can still play in single-player or online co-op using peer-to-peer connections.\n\nThere won't be any more official support, though, and because the team is no longer developing the game or releasing content updates, OtherSide \"won't be able to help directly\", but it will keep its FAQ up to date with common questions.\n\nThick as Thieves was revealed at The Game Awards 2024 as a four-player PvPvE stealth game, from a team including Spector (Deus Ex) and Paul Neurath (Thief). It was later reworked into a single-player and co-op game, and launched on Steam on 20th May 2026.\n\n\"[W]ith its strange arrival and slender beginnings, [Thick as Thieves] really does feel like it has a story to tell,\" Matt wrote when previewing Thick as Thieves back in May. \"But this is a compelling first chapter after that slightly perplexing preface, and I'm eager to see how the rest of its story might unfold. Hopefully there really is more to come.\"",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "GTA 6 passes an estimated 65.4 million copies sold and $5.7bn in revenue, analyst says",
+     "summary": "Third-party firm Alinea Analytics estimates Grand Theft Auto 6 has sold through 65.4 million copies across PlayStation and Xbox since launching on 19 November—including $203.9 million from roughly 2.5 million copies between 22 and 28 December—though the figures remain unconfirmed against Take-Two's last official November update of 32.5 million across preorders and launch day ahead of its next earnings report.",
+     "matters": "underscores the game's holiday momentum on consoles while setting expectations for Take-Two's first official post-launch sales figure.",
+     "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+     "source": "eurogamer.net",
+     "image": "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-clubbing.jpg?width=570&quality=85&format=jpg&dpr=3&auto=webp",
+     "body": "That's according to estimates from analytics firm Alinea Analytics, which suggests that \"in total, GTA 6 has now sold through 65.4m copies, generating $5.7bn\" across PlayStation and Xbox since the game launched on 19th November.\n\nAlinea also estimated that GTA 6 made $203.9 million from around 2.5 million copies across PlayStation and Xbox between 22nd and 28th December.\n\nAs always, these stats should be taken with a grain of salt. As third-party estimates, they are not official sales data, and the real numbers could be higher or lower. The last official update came from Take-Two in November, when it said GTA 6 had sold 32.5 million copies across preorders and launch day.\n\nIt's not the only GTA 6 news this month. According to Circana, GTA 6 had the biggest video game launch in US history, based on dollar sales, and it's already the best-selling game ever on both PS5 and Xbox Series X|S in the US.\n\nMeanwhile, a man who claims GTA 6's Boobie Ike was based on him has sued Rockstar, saying it used his likeness beyond what he agreed to. Mike Forbs, the character's credited actor, has hit back on social media.",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Epic Games Store gives away Payday 3 free to keep on PC through 7 January",
+     "summary": "Wrapping up Epic's 2026 holiday promotion, Starbreeze Entertainment's 2023 one-to-four-player co-op heist FPS is free to claim until 17:00 CET (11:00 ET) on Thursday, 7 January 2027, as the studio continues updating the game with further content planned throughout 2027 and Epic keeps next week's free title under wraps.",
+     "matters": "removes the upfront purchase barrier for PC groups to try the co-op shooter ahead of its 2027 content slate.",
+     "url": "https://comicbook.com/gaming/news/epic-games-store-free-game-december-31-2026-payday-3/",
+     "source": "comicbook.com",
+     "image": "https://comicbook.com/wp-content/images/png/google-g.png",
+     "body": "The final free game of 2026 (and technically the first free game for 2027) is now live on the Epic Games Store. Since beginning its annual holiday promotion earlier this month, Epic has given out 15 games in total on its PC launcher for users to add to their digital library for good. And while the daily giveaways on the Epic Store are now at their end, the marketplace is returning today to its weekly cadence of offers with a title that’s rather notable.\n\nStarting today and lasting until 11am ET on January 7th, Epic Games Store users can pick up Payday 3 at no cost on PC. Released back in 2023, Payday 3 is a co-op multiplayer game that allows players to team up with one another to pull off various heists across New York City. Although Payday 3 hasn’t garnered the same level of popularity as its predecessor, Payday 2, developer Starbreeze Entertainment has continued to frequently update the game and still has plans for plenty of new content that will arrive throughout 2027.\n\nSince Payday 3 is so reliant on co-op play, its arrival as a free game on the Epic Launcher is also quite a big deal. Typically, one of the biggest hurdles with co-op titles is that they require multiple people to have to purchase the same game at once to be able to then play with one another. For Payday 3 to now be free, this makes its somewhat difficult barrier of entry much lower and keeps different users from having to all be on the same page when it comes to buying a game as a group. Whether or not this will lead to a massive revival for Payday 3 has yet to be seen, but there’s reason to believe that this promo could be hugely beneficial for the game’s future.\n\nLooking ahead, Epic Games hasn’t yet revealed what its next freebie will be on EGS come next week. Typically, it announces its next wave of free titles in advance of them going live, but this isn’t the case with the marketplace just yet. Once we learn more on this front, we’ll be sure to update you here on ComicBook.\n\nHow do you feel about Payday 3 being given away for free on the Epic Games Store? And are you going to download it and look to play it with friends for yourself? Be sure to let me know down in the comments section.\n\nGet access to exclusive stories on new releases, movies, shows, comics, anime, games and more!",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "ASGC tallies 13,924 game-industry layoffs in 2026, warns cuts could hit 20,000 in 2027",
+     "summary": "Data shared on LinkedIn by Amir Satvat estimates 13,924 redundancies across 232 events and 67 company closures in 2026 (bringing cumulative losses since 2022 to 57,752, still 1,707 below 2024's peak of 15,631), with the five largest events accounting for 29% of cuts, North America roughly 66% of affected workers and Europe 34% of events, while the median of five ASGC projection models puts 2027's starting forecast at 20,000 job losses and 83 closures.",
+     "matters": "shows studio contraction carrying directly into 2027, adding risk to upcoming PC and console development slates.",
+     "url": "https://www.pocketgamer.biz/amir-satvat-games-industry-layoffs-could-hit-20000-in-2027/",
+     "source": "pocketgamer.biz",
+     "image": null,
+     "body": "The games industry could be hit with as many as 20,000 layoffs in 2027, according to a new prediction by Always Supporting the Games Community (ASGC) founder Amir Satvat.\n\nASGC has been tracking industry job losses over the past few years, while the community has aimed to support those impacted. Its figures estimate 13,924 layoffs across 232 events in 2026, with 67 games companies closing.\n\nDetailing the data on LinkedIn, Satvat said the five largest layoff events alone accounted for 29% of all redundancies in 2026.\n\nNorth America was said to have accounted for 58% of layoff events and approximately 66% of affected workers. Europe, meanwhile, accounted for 34% of events. The US made up 44% of global layoff events, with Calfironia alone accounting for 26%. Canada represented 13%.\n\nIn total since 2022, there have been an estimated 57,752 layoffs. The worst year was 2024 with 15,631 job losses - 1,707 more than seen in 2026.\n\nIf the “starting forecast” for 20,000 job losses next year is accurate, that would bring six-year cumulative layoffs to 77,752. Satvat said based on that forecast, which is the median of five ASGC projection models, there could be 83 company closures in 2027.\n\nDuring a keynote speech at Gamescom Dev 2026, Satvat cited Games Industry Coffee Chat (GICC) estimates at the time that claimed the industry employs an estimated 750,000 people.\n\nHe said that the industry’s true size is often undercounted - some think it employs 300k to 400k - due to factors like a misunderstanding of the extent of employment in countries like India and China.\n\nThe caveat, however, is the scale of past growth. From 2017 to 2022, it’s estimated that 150,000 net jobs were added to the industry. Between 2022 to 2026 there were around 5k jobs added globally.",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Kingdom Come: Deliverance 2 director Daniel Vávra demos solo AI-built open-world RPG prototype",
+     "summary": "Vávra, who stepped back from day-to-day work at Warhorse Studios in February, posted X screenshots in late December of a Lake District Unreal Engine prototype built alone with Claude and Fab marketplace assets—saying a 3 sq km area took one night and roughly $1,000 in assets and credits before expanding to 64 sq km on a four-year-old GPU—joking about \"The Elder Slop VII: Sloptinel\" while brushing off critics as \"luddites trying to stop the tsunami\" as Warhorse continues its open-world Middle-earth RPG and a new Kingdom Come project.",
+     "matters": "adds fuel to the industry fight over solo AI-assisted worldbuilding versus traditional multi-year studio pipelines.",
+     "url": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
+     "source": "eurogamer.net",
+     "image": null,
+     "body": "\"I don't care about luddites trying to stop the tsunami and their feelings and opinions.\"\n\nKingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG prototype on his own using AI and Unreal Engine.\n\nVávra, who stepped back from day-to-day development at Warhorse Studios in February, has been sharing screenshots of the project, set in the Lake District, on Twitter/X.\n\n\"Two weeks ago I had a talk at a conference about how I tried to make a photorealistic prototype of an openworld RPG in a month. Alone. The photorealism part was a failure. The RPG simulation was insanely good,\" Vávra wrote on 26th December.\n\nLater that day, he said a three-square-kilometre area had taken \"one person\" and \"one night session\", with \"around 1K USD in FAB assets and credits\". Fab is Epic's marketplace for ready-made assets, many of which are made by human artists.\n\nHe added that the same work would have taken \"months, maybe years, of work for big team and hundreds of thousands if not millions of dollars half year ago\".\n\nBy 27th December, the map had grown to 64 square kilometres. Vávra said it was running on \"a [four] years old GPU\", using \"10 to [four] years old vegetation models from FAB\". He also named the AI he's working with, writing that he'd bought \"Claude a beautiful set of stones so that he could form the rocky peaks of the mountains\", only for it to start \"modeling his own ugly mess\" instead.\n\nVávra has been quick to mock the project himself, calling it \"The Elder Slop VII: Sloptinel\" and describing one batch of screenshots as \"the pure unhinged slopest AI slop of them all!\"\n\nThe reaction has been mixed, and Vávra hasn't held back with critics. Responding to one outlet's coverage, he wrote: \"I don't care about luddites trying to stop the tsunami and their feelings and opinions.\"\n\nAs for Vávra's former studio - we found out in May that the rumours were true, and Kingdom Come: Deliverance studio Warhorse really is making an open-world Middle-earth RPG.\n\n\"You might have heard the rumours,\" it wrote at the time, \"it's time to reveal what we are working on.\" It then confirmed it's developing \"an open-world Middle-earth RPG\" as well as \"a new Kingdom Come adventure\". \"We're excited to tell you more when the time is right,\" it noted.\n\nThe Lord of the Rings game rumour had been swirling since late 2025. It's part of parent company Embracer's Middle-earth push, overseen by its newly formed Fellowship Entertainment subsidiary, under which a number of Embracer's studios were reorganised.",
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "🎵 Music",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "Alicia Keys named host of the 2027 Grammys, becoming the first woman to host three times",
+     "summary": "Announced live early Friday on ABC and Disney+ during \"Dick Clark's New Year's Rockin' Eve With Ryan Seacrest 2027,\" the 17-time Grammy winner returns after hosting in 2019 and 2020 (following Trevor Noah's six-year run) for the 7 February ceremony—the Grammys' first ABC broadcast since 1972 after 54 years on CBS—falling between her joint album \"Lovers Rose\" with Swizz Beatz on 5 February and her Super Bowl LXI opening-ceremony performance on 14 February.",
+     "matters": "pairs a milestone host with the Grammys' historic broadcast shift from CBS to ABC and Disney+.",
+     "url": "https://www.billboard.com/music/awards/alicia-keys-2027-grammys-host-1236415685/",
+     "source": "billboard.com",
+     "image": "https://www.billboard.com/wp-content/uploads/2026/12/P10X55A-e1798749270367.jpg?w=942&h=628&crop=1",
+     "body": "Alicia Keys is set to host the 2027 Grammys. The singer, songwriter and producer will become the first woman to host Music’s Biggest Night three times. She previously hosted in 2019 and 2020, before turning host duties over to comedian Trevor Noah, who hosted the last six years.\n\nThe surprise announcement, seen below, came just after midnight on Saturday (Jan. 1), live on ABC and Disney+ during Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest 2027.\n\nTwo other women, both comedians, have hosted the annual Grammy telecast twice. Ellen DeGeneres hosted in 1996-97. Rosie O’Donnell fronted the show in 1999-2000. Keys will become the fourth host primarily known for music to host three or more times, following Andy Williams, who hosted the first seven live telecasts from 1971-77; John Denver, who hosted six times between 1978-85; and LL Cool J, who hosted five years in a row from 2012-16.\n\nShe will be hosting the Grammy telecast that is certain to include a tribute to her mentor Clive Davis, who signed her to his J Records. Keys has performed on the Grammy stage nine times over the course of her career. She has won 17 Grammys, including five in a single night in 2002, when she was just 21. Keys won her most recent Grammy, best musical theater album, in 2025 for Hell’s Kitchen.\n\nKeys, 45, has amassed four No. 1 hits on the Billboard Hot 100 and five No. 1 albums on the all-genre Billboard 200.\n\nThe 2027 Grammy telecast falls in the midst of a busy 10-day stretch for Keys. On Friday, Feb. 5, she and her husband, Grammy-winning artist and producer Swizz Beatz, will release Lovers Rose, their first collaborative album.\n\nOne week after hosting the Grammys, Keys will perform at the Super Bowl LXI opening ceremony, featuring a special appearance by Swizz Beatz. (Jay-Z, with whom Keys scored a Grammy-winning, No. 1 Hot 100 hit in 2009 with “Empire State of Mind,” will headline the Super Bowl halftime show.) Super Bowl LXI will air Sunday, Feb. 14, on ABC, ESPN and Disney+.\n\nThe 2027 Grammys will be produced by Fulwell Entertainment for the Recording Academy, with Ben Winston, Raj Kapoor and Jesse Collins serving as executive producers.\n\nThe ceremony will premiere live across ABC, Disney+ and Hulu from Crypto.com Arena in Los Angeles on Sunday, Feb. 7, 2027, at 7 p.m. ET / 4 p.m. PT. This will mark the first time the show has aired on ABC since 1972, following a 54-year run on CBS.\n\nThe 2027 Oscars, which are set for March 14, will also be fronted by a returning, third-time host, Conan O’Brien. Other times, shows turn to first-time hosts for a fresh look. The…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Los Lobos co-founder and primary lyricist Louie Pérez dies at 73",
+     "summary": "The East L.A. band confirmed Thursday on New Year's Eve the death of the songwriter, guitarist, percussionist and singer who co-founded Los Lobos in 1973 with David Hidalgo, drove 17 studio albums, four Grammy wins (most recently for 2021's \"Native Sons\") and the 1987 Hot 100 No. 1 \"La Bamba,\" and performed with the group as recently as 19 December in Iowa City.",
+     "matters": "closes a five-decade chapter for one of American rock's most influential Mexican-American bands.",
+     "url": "https://www.billboard.com/music/music-news/louie-perez-death-los-lobos-1236415855/",
+     "source": "billboard.com",
+     "image": "https://www.billboard.com/wp-content/uploads/2026/12/louie-perez-2026-billboard-1800.jpg?w=942&h=628&crop=1",
+     "body": "\"There are no words to express the depth of our loss,\" Los Lobos wrote in a statement on New Year's Eve.\n\nLouie Pérez, a founding member and the primary lyricist of Los Lobos — the East L.A., Mexican-American rock band who had a No. 1 breakthrough hit on the Billboard Hot 100 and Hot Latin Songs charts with their recording of “La Bamba” in 1987, and whose decades-long career has included four Grammy Award wins — died on Thursday, Dec. 31, the group confirmed. Pérez was 73.\n\nLos Lobos posted about Pérez’s death on the band’s website and social media accounts on New Year’s Eve.\n\n“Our hearts and all our love are with Louie’s family during this incredibly difficult time,” wrote Los Lobos.\n\nLos Lobos actively toured through 2026, performing live together as recently as Dec. 19 in Iowa City, Iowa. The band is currently booked for shows from January through May.\n\nBorn in 1953, Pérez described himself as an introverted child who became immersed in reading, drawing and the traditional Mexican music his mother listened to. An early concert memory: seeing Miguel Aceves Mejía live, at a venue where the artist came out onstage on horseback.\n\nBy 11, he’d taught himself to play guitar; his mom had bought one for him. As a teen, he saw Jimi Hendrix play at the Hollywood Bowl and promptly devoted himself to rock ‘n’ roll. “Every brain in my head was rearranged,” he recalled in a 2019 interview with Billboard.\n\nHe formed Los Lobos — originally Los Lobos del Este (de Los Angeles), or The Wolves of the East (of Los Angeles) — in 1973 with David Hidalgo. The two Chicanos went to high school together in East L.A. and rounded out the group’s lineup with fellow students Frank González, Cesar Rosas and Conrad Lozano.\n\nLos Lobos del Este de Los Angeles became the title of their Spanish-language debut album of mostly traditional songs, self-released in 1978. Since then, they’ve released a total of 17 full-length albums, not including live cuts or compilations — most recently 2021’s Native Sons.\n\nBlending Mexican roots music, rock ‘n’ roll, R&B and more, the band’s won four Grammy Awards: best Mexican-American performance for “Anselma” (1984) and for “La Pistola y El Corazon” (1990), best pop instrumental performance for “Mariachi Suite” (1996) and best Americana album for Native Sons (2022).\n\nLos Lobos was the subject of a career retrospective documentary, Los Lobos Native Sons, co-directed by Doug Blush and Piero F. Giunti, that premiered at SXSW 2026. Pérez attended with his bandmates. Los Lobos also performed at the Austin, Texas, festival.\n\nBeyond music, Pérez released a…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Lana Del Rey unveils twin April albums \"Stove\" and \"You've Got a Friend\"",
+     "summary": "Following up on her Christmas-week piano-ballad teaser, Del Rey posted artwork and full tracklists on New Year's Eve for both the 16-track double LP \"Stove\" (including \"White Feather Hawk Tail Deer Hunter,\" \"Henry, Come On,\" \"Bluebird,\" covers of \"Stand by Your Man\" and \"Take Me Home, Country Roads,\" guests the Secret Sisters and Laci Kaye Booth, and production by Jack Antonoff, Luke Laird and Drew Erickson) and the guest-free 11-track companion \"You've Got a Friend,\" both slated for 16 April 2027 with pre-orders and the latter's title track arriving 14 January.",
+     "matters": "resolves years of speculation around her country pivot by doubling the rollout into two same-day releases.",
+     "url": "https://stereogum.com/2682598/lana-del-rey-details-new-albums-stove-youve-got-a-friend/news/",
+     "source": "stereogum.com",
+     "image": null,
+     "body": "We have been hearing about Lana Del Rey's country album for a long, long time. That LP has gone through a few different titles and projected release dates. Now, as promised, Del Rey has chosen New Year's Eve to unveil the long-awaited details of her forthcoming double LP Stove. It's coming out in April. On the very same day that Del Rey releases Stove, she'll also drop another new album called You've Got A Friend.\n\nLana Del Rey's last album Did You Know That There’s A Tunnel Under Ocean Blvd came out in 2023. She announced plans for a country album, then called Lasso, at a pre-Grammys party in 2024. There have been many updates since then, as well as a few singles. On Thanksgiving, she said that the \"albums are coming along so well,\" which was apparently not a typo. On her website, Del Rey has unveiled tracklists and artwork for both Stove and its companion album, You've Got A Friend.\n\nStove, which is getting a double-vinyl release, includes Del Rey's great 2026 single \" White Feather Hawk Tail Deer Hunter \" and her 2025 songs \" Henry, Come On \" and \" Bluebird,\" as well as her covers of John Denver's \" Take Me Home, Country Roads \" and Tammy Wynette's \" Stand By Your Man.\" It's also got \"57.5,\" the song that she debuted at Stagecoach, which has a lyric about kissing Morgan Wallen. Some of the other tracks might be covers of well-known songs like \"Stars Fell On Alabama\" and \"If I Can't Have You,\" or maybe they just have the same titles. Alabama duo the Secret Sisters appear on \"Stars Fell On Alabama,\" while Texan singer-songwriter Laci Kaye Booth is featured on \"Drunk Driving.\" Producers on Stove include Jack Antonoff, Luke Laird, and Drew Erickson.\n\nAs for You've Got A Friend, I don't recognize most of those song titles. That one's got 11 tracks, and Del Rey has posted the liner notes and lyrics, but they're too faint for me to make out. No featured guests on You've Got A Friend, anyway. Del Rey's recent single \" Calico Christmas \" isn't on either album. It seems that her recently leaked Ethel Cain diss track doesn't appear, either, though I suppose it might have a different title. Check out the tracklists for both albums below.\n\nStove: 01 \"Stars fell on Alabama\" (feat. the Secret Sisters) 02 \"Henry come on\" 03 \"Bluebird\" 04 \"Lasso\" 05 \"Stand by your man\" 06 \"solo cup (interlude)\" 07 \"If I can’t have you\" 08 \"raising standards\" 09 \"Drunk Driving\" (feat. Laci Kaye Booth) 10 \"White feather hawk tail Deer Hunter\" 11 \"Quiet in the South\" 12 \"Simple but it’s true\" 13 \"57.5\" 14 \"Your turn\" 15 \"A Little Country\" 16 \"Take Me Home, Country Roads\"\n\nYou've Got A…",
+     "day": 2,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Grouper's Liz Harris surprise-releases ambient album \"Engine\" as Nivhek",
+     "summary": "Dropped on 31 December—her second album of 2026 after October's \"Linda's Head\"—the 33-minute record blends Portland International Raceway drag-race engines and North Portland train-yard field recordings with strings, synths and electronics originally commissioned by the Portland Institute for Contemporary Art as an eight-channel installation for Takashi Makino's film \"ENGINE,\" with Bandcamp downloads adding a bonus title single and a dub remix with Mica Levi.",
+     "matters": "brings one of Harris's most sought-after live installation works to listeners ahead of her 2027 Grouper arena support slots with Phoebe Bridgers.",
+     "url": "https://www.pastemagazine.com/music/grouper/groupers-liz-harris-surprise-drops-engine",
+     "source": "pastemagazine.com",
+     "image": null,
+     "body": "Back in October, Harris dropped Linda’s Head, a shoegazey record in which the artist collaborated with bassist Scott Simmons and drummer Jed Binderman. It was the trio’s first collaboration in over a decade. Also in October, the artist released two short-film scores under the title Music for Two Films About Water. And next year, to the surprise and delight of fans, she’ll perform as Grouper on a few Phoebe Bridgers Lost Tour arena shows.",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Sepultura shares full Wacken Open Air 2026 farewell-tour concert film",
+     "summary": "A professionally recorded stream of the Brazilian metal band's 31 July performance—its final German show, played three months before retiring on 7 November in São Paulo—surfaced online via Magenta Musik (with three tracks on WackenTV), covering 15 songs heavy on 1989–1996 classics plus three cuts from \"The Cloud of Unknowing,\" ahead of a planned 2027 live album compiling 40 tracks from 40 cities.",
+     "matters": "gives metal fans the first full-length video document of Sepultura's closing run while teeing up next year's archival box set.",
+     "url": "https://cgm.pl/news/sepultura-udostepnila-zapis-ostatniego-koncertu-w-niemczech-zespol-zagral-15-utworow/",
+     "source": "cgm.pl",
+     "image": "https://cgm.pl/wp-content/uploads/2017/10/Sepultura2016-670x390.jpg",
+     "body": "Choć Sepultura zakończyła już działalność, fani brazylijskiej legendy metalu nadal mogą liczyć na kolejne koncertowe materiały. W sieci pojawił się profesjonalnie zarejestrowany zapis występu grupy podczas Wacken Open Air 2026. Był to ostatni koncert Sepultury w Niemczech, zagrany niespełna trzy miesiące przed pożegnaniem zespołu z publicznością w São Paulo.\n\nBrazylijska formacja wystąpiła na jednym z najważniejszych metalowych festiwali świata 31 lipca 2026 roku w ramach swojej pożegnalnej trasy koncertowej.\n\nNa scenie pojawili się Derrick Green, Andreas Kisser, Paulo Jr. oraz Greyson Nekrutman. Muzycy wykonali 15 utworów, sięgając zarówno po klasykę swojego repertuaru, jak i kompozycje z ostatniego wydawnictwa.\n\nOficjalny kanał WackenTV udostępnił trzy utwory z występu, natomiast pełny zapis koncertu przygotowała platforma Magenta Musik.\n\nAż dziesięć kompozycji wykonanych podczas koncertu pochodziło z albumów wydanych w latach 1989–1996. Nie zabrakło również trzech utworów z ostatniej EP-ki zespołu, zatytułowanej „The Cloud of Unknowing”: „All Souls Rising”, „The Place” oraz „Beyond the Dream”.\n\nChoć brazylijska legenda metalu oficjalnie zakończyła działalność 7 listopada 2026 roku koncertem w São Paulo, muzycy przygotowują jeszcze wyjątkową pamiątkę po swojej pożegnalnej trasie.\n\nW 2027 roku ma ukazać się album koncertowy zawierający 40 utworów zarejestrowanych w 40 różnych miastach. Liczba nagrań nawiązuje do czterech dekad działalności formacji.\n\nZgodnie z zapowiedziami Andreasa Kissera materiał będzie dostępny również w formie rozbudowanego boksu winylowego. Zespół nie planuje natomiast wydania koncertowego DVD.\n\nWydawnictwo ma stanowić muzyczne podsumowanie trasy, podczas której Sepultura pożegnała się z fanami na całym świecie.\n\nSabrina, Limahl, La Bouche i gwiazdy disco polo. Kto wystąpi na Sylwestrze z Telewizją Republika?",
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "🎬 Culture",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "Caroline Thompson, writer of \"Edward Scissorhands\" and \"The Addams Family,\" dies at 70",
+     "summary": "The screenwriter and director—who shared an ALS diagnosis in July 2026—shaped a generation of darkly whimsical cinema across Tim Burton collaborations (\"Edward Scissorhands,\" \"The Nightmare Before Christmas,\" \"Corpse Bride\"), 1991's \"The Addams Family,\" Agnieszka Holland's 1993 \"The Secret Garden\" and her 1994 directorial feature \"Black Beauty.\"",
+     "matters": "marks the loss of a singular voice whose blend of tenderness and macabre still defines modern family fantasy.",
+     "url": "https://www.indiewire.com/news/obituary/caroline-thompson-dead-tim-burton-screenwriter-1235240309/",
+     "source": "indiewire.com",
+     "image": null,
+     "body": "Caroline Thompson, a screenwriter whose distinct voice charmed multiple generations of audiences who loved to mix the adorable with the macabre, has died at the age of 70 after a battle with ALS.\n\nThompson was born in Washington D.C. in 1956 and quickly became enamored with books and storytelling. After studying English and classic literature at Amherst College, she published her debut novel “First Born” in 1983. That book was soon optioned for a film that never materialized, but the process served as her first exposure to the art of screenwriting. Her first produced screenplay credit came on “Edward Scissorhands” in 1990, launching a career that saw her write 10 more films over the next 28 years. Her final credit came on Robert Zemeckis’ “Welcome to Marwen” in 2018.\n\nIn July 2026, Thompson publicly shared her diagnosis with ALS. Donations to The ALS Network can be made in her honor.",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "A24 buys Los Angeles's historic Los Feliz 3 Theatre ahead of 2027 renovations",
+     "summary": "Following its Cherry Lane Theater purchase in New York, the indie studio closed on the 1930s Eastside cinema from Vintage Cinemas with plans to host film, comedy, music and live events; current resident American Cinematheque—which puts on more than 1,000 screenings a year there and learned of the sale only two weeks ago in escrow—will continue programming through fall 2027 while searching for a new venue.",
+     "matters": "deepens A24's move into physical venues while putting one of L.A.'s vital repertory nonprofits on the clock to relocate.",
+     "url": "https://www.indiewire.com/news/breaking-news/a24-buys-los-feliz-3-theatre-east-los-angeles-1235240289/",
+     "source": "indiewire.com",
+     "image": null,
+     "body": "A24 is growing yet again and is closing out its banner 2026 with another splash. The independent studio has closed on a purchase of the Los Feliz 3 Theatre on the east side of Los Angeles, which has been a staple of the neighborhood since the 1930s.\n\nThe Los Feliz 3 was previously owned by Vintage Cinemas and was founded by the late Lance Alspaugh and led by Victor Martinez. A24 will use the space as a home for film but will also host other live cultural events, comedy, music, and other live performances.\n\nThe theater will remain open through fall 2027, at which point it will close for renovations. It’s currently the home to the screenings for the nonprofit American Cinematheque which, in a statement upon the announcement of the news, said that screenings and member events will continue there until that time, but it is looking for a new home on the Eastside. It even said that it was unaware the theater was for sale until as recently as two weeks ago when it was already in escrow.\n\nAn individual with knowledge of discussions said A24 is working with American Cinematheque and is in ongoing discussions about ways to partner with the nonprofit in the future.\n\nA24 already owns the Cherry Lane Theater in New York, not strictly showing film but leaning more into live theater performances. It bought the theater in 2023 and reopened it in September 2025. That’s another theater that has been off-Broadway since the 1920s and has a long history of performers and playwrights working there, from F. Scott Fitzgerald, Eugene O’Neill, and Lorraine Hansberry to Kevin Bacon, Tony Curtis, and Amiri Baraka and more.\n\nSince A24 acquired it, plays such as Natalie Palamides’ Weer to Clare Barron’s You Got Older and Benedict Lombe’s Shifters, and artists like MIKE, HAIM, Tame Impala, and Lizzy McAlpine have all performed there.",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Nia DaCosta becomes the only woman of color with three top-100 movies in 20 years, USC study finds",
+     "summary": "The USC Annenberg Inclusion Initiative's 20th annual report counted \"28 Years Later: The Bone Temple\" alongside \"Candyman\" and \"The Marvels\" to make DaCosta the sole woman of color with three top-100 domestic releases since 2007—joining Greta Gerwig, Emerald Fennell and Olivia Wilde at three—even as overall 2026 top-100 directing shares stayed flat at 11% women (up from 8.1% in 2025) and 17% directors of color, the lowest since 2016.",
+     "matters": "highlights how rarely Hollywood grants repeat studio-scale opportunities to women and filmmakers of color.",
+     "url": "https://www.indiewire.com/news/general-news/nia-da-costa-only-woman-color-three-top-movies-1235240087/",
+     "source": "indiewire.com",
+     "image": null,
+     "body": "For what is now the twentieth year in a row, the USC Annenberg Inclusion Initiative has released its annual, year-end report, “ Inclusion in the Director’s Chair.” The numbers for 2026 are what you would expect. Women are still largely under-represented as directors and rarely get repeat opportunities to direct the top studio films, and people of color have similar barriers to entry.\n\nBut what is particularly surprising is the number of women and people of color over the last 20 years of data who have only directed one film to crack the Top 100 over that time. A shocking few have directed even two or more of the 2000 films counted since 2007.\n\nIn 2026 though, one director became the only woman of color to have directed three movies in the top 100 each year over the last two decades: Nia DaCosta.\n\nEight different women of color have directed two films within the Top 100, including Celine Song, Ava DuVernay, Chloé Zhao, and Gina Prince-Bythewood, to name a few, but only DaCosta has a third to her name. She joins a fairly small group of any women with that many of the highest grossing domestic releases. Anne Fletcher and Lana Wachowski each have four, Greta Gerwig has three, and Gerwig was joined this year after new releases by DaCosta, Emerald Fennell (“Wuthering Heights”), and Olivia Wilde (“The Invite”).\n\nAll of this is significant because, as the study suggests, women and especially women of color tend to only get one, maybe two bites at the apple to direct a studio film, even as other men of color like Tyler Perry, M. Night Shyamalan, Antoine Fuqua, Tim Story, and Jon M. Chu have returned to the top of the charts time and again.\n\nIt’s incumbent on the major studios to change that and give more opportunities for female directors and women of color. The study has an alarming statistic that in the last 20 years, there has not been a single year in which all of the major studios had at least one movie among the top 100 with a female director. Studios like Universal and Sony have historically been among the best to hire women and underrepresented directors, while Paramount has historically been among the worst.\n\nDaCosta up next is a director on multiple episodes of the series “Sex Criminals” for Amazon Prime Video, but no new feature to add to her total in 2027.",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Private letters reveal bitter feud between Stanley Kubrick and \"Full Metal Jacket\" author Gustav Hasford",
+     "summary": "Newly published correspondence reported by The Guardian shows the Vietnam veteran—whose 1979 semi-autobiographical novel \"The Short-Timers\" inspired the film and who later shared an Oscar nomination with Kubrick and Michael Herr—complaining to a fellow veteran of being \"ripped off totally by Stanley\" after two and a half years of intensive work and four-hour phone calls he felt Kubrick brushed off as minimal.",
+     "matters": "reshapes the backstory of one of cinema's defining war films with firsthand evidence of the credit clash behind it.",
+     "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+     "source": "theguardian.com",
+     "image": "https://i.guim.co.uk/img/media/2b2a30b5bd238e1c3bae4629b8ddd77cd81dee2b/999_345_2772_2218/master/2772.jpg?width=465&dpr=1&s=none&crop=none",
+     "body": "During the filming of his 1987 Vietnam war masterpiece Full Metal Jacket, Stanley Kubrick is known to have clashed with a US marine on whose semi-autobiographical novel it was based. Now the extent of their falling-out is revealed in previously unpublished letters and private notes.\n\nWriting to a fellow Vietnam veteran, Gustav Hasford vented his fury and concerns he was being “ripped off totally by Stanley, my book, my screenplay, my autobiography, all robbed from me”.\n\nHe was initially excited that his 1979 novel, The Short-Timers, had inspired one of cinema’s most influential directors, whose classics include the anti-war drama Paths of Glory and the Roman epic Spartacus, both of which starred Kirk Douglas.\n\nThe Short-Timers draws on Hasford’s first-hand experience of the horrors of the Vietnam war, in which “victories are measured in mountains of corpses and ordinary men are transformed into obsessive executioners”.\n\nBut, after extensive work, meetings and long-distance calls lasting up to four hours, he and Kubrick clashed over the portrayal of the war and the film credit Hasford would receive.\n\nHe was confiding in a former soldier, Bob Bayer, who has now shared the letters for the first time with the makers of a major documentary on Full Metal Jacket.\n\nThe film, considered one of the greatest depictions of the Vietnam war, has its 40th anniversary in 2027. In a damning critique of the way US marines were dehumanised to become killing machines, it tells a brutally honest story of Private Joker and his battle-hardened company.\n\nTitled Kubrick’s War: The Making of Full Metal Jacket, the documentary draws on previously unseen material, from behind-the-scenes recordings and footage to interviews with Kubrick, who died in 1999, and new interviews with the film’s cast, including Matthew Modine, Vincent D’Onofrio and Arliss Howard.\n\nThe documentary takes viewers behind the scenes of a landmark movie that was filmed in Britain. Battle-scarred, subtropical Huế City was recreated in an abandoned gasworks in east London using explosives, wrecking balls and 120 palm trees planted in skips.\n\nHasford’s correspondence, which dates from 1982 to 1987, includes a contract draft and private notes in which he described Kubrick as a “genius” who was “being revealed to be a cliche crooked film-maker more and more”.\n\nIn one letter, he complained: “Stanley sent me a contract promising me a full credit if I worked on the screenplay … Then the revised contract arrives and Stanley has switched me from a full credit to ‘additional dialogue’. Now his lawyers are bullying me to…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Worth watching this week: \"The Pitt\" Season 2 on HBO Max",
+     "summary": "All 15 episodes of Season 2 (available in Poland on HBO Max with Polish audio and subtitles, plus Player) hold a 99% Tomatometer across 211 critic reviews and an 86% Popcornmeter (500+ ratings) on Rotten Tomatoes, following Noah Wyle and Pittsburgh's Trauma Medical Center staff through another relentless shift ahead of Season 3's premiere next Thursday, 7 January.",
+     "matters": "gives viewers the ideal New Year's weekend catch-up right before the acclaimed medical drama returns.",
+     "url": "https://upflix.pl/serial/zobacz/the-pitt-2025",
+     "source": "upflix.pl",
+     "image": "https://media.upflix.pl/renditions/1010971/v1/poster_detail@1.webp",
+     "body": "Na bieżąco śledzimy zmiany w ofercie najpopularniejszych platform VOD w Polsce: Netflix, Disney+, HBO Max, SkyShowtime, Amazon Prime Video, Polsat Box Go, Rakuten, Player, TVP VOD, Apple TV, PLAY NOW, Canal+, CDA Premium, Ninateka, E-Kino Pod Baranami, MOJEeKINO, Nowe Horyzonty, FilmBox+, Pięć Smaków, VOD.MDAG.PL, Katoflix, Outfilm, 35mm.online, FlixClassic, CHILI, RED GO, Megogo, ARTE po polsku, TVSmart, RafaelKino, Pilot WP, Sweet.tv, Mubi, Crunchyroll, Animation Digital Network, Youtube, Dokufilm, Rakuten Viki, Cinobo, WOW.SHOW.\n\nUżywając wyszukiwarki Upflix.pl szybko sprawdzisz, gdzie są dostępne Twoje ulubione filmy i seriale. Wykorzystując wyszukiwanie po tytule, nazwisku aktora, roku produkcji czy gatunku dowiesz się na jakiej platformie jest dostępny film, lub serial. Znajdziesz też informacje dotyczące lektora, lub polskich napisów, jakości HDR, 4K, Dolby Atmos, a także o liczbie sezonów i odcinków w serialach z ofert platform VOD dostępnych w Polsce.\n\nOtrzymuj powiadomienia, gdy film, na który czekasz pojawi się w ofercie dowolnej platformy. Codziennie dostępne nowe aktualności z informacjami o zmianach, zapowiedziach, nowych zwiastunach. Jeśli szukasz narzędzia do zarządzania swoimi serialowo-filmowymi listami i kolekcjami - zobacz również kolekcje.\n\nWśród odnośników na naszej stronie znajdują się również linki afiliacyjne, ich użycie nie wiąże się z żadnymi dodatkowymi kosztami, a równocześnie wspiera pracę naszej redakcji. Jesteśmy Partnerem Amazon i otrzymujemy wynagrodzenie z tytułu określonych zakupów dokonywanych za naszym pośrednictwem.",
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "🏛️ Brussels",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "EU DAC8 deadline hits today for crypto platforms to collect existing users' tax data",
+     "summary": "EU crypto exchanges and fintech platforms face a 1 January deadline to collect tax-residency declarations and tax identification numbers from pre-2026 customers (matching onboarding rules in force for new sign-ups since 1 January 2026) and must restrict reportable transactions—including potentially withdrawals, as Bitvavo noted—after two reminders and at least 60 days without compliance, ahead of automatic cross-border tax-authority sharing by 30 September 2027.",
+     "matters": "forces exchange, wallet and fintech teams to run gated-account flows and country-specific TIN collection ahead of cross-border reporting.",
+     "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline",
+     "source": "cointelegraph.com",
+     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0XRG3KEWKM0VR10ZGAHT4H/hi-how-the-eus-crypto-tax-rules-are-expected-to-work-for-users-and-platforms.jpeg",
+     "body": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals.\n\nCryptocurrency exchanges in the European Union face a New Year’s Day deadline to collect tax residency information from existing customers, with some users risking withdrawal restrictions if they fail to comply.\n\nThe deadline applies to customers who joined before 2026, according to the EU’s amended Directive on Administrative Cooperation (DAC8). Since Jan. 1, 2026, providers have been required to collect this information when taking on new customers.\n\nCrypto platforms including Bitvavo, Bitpanda, OKX and Revolut outlined different approaches to enforcing the rules in comments to Cointelegraph, with missing tax information not necessarily triggering immediate account restrictions.\n\nThe requirements are part of a broader EU tax transparency initiative, with national tax authorities set to begin automatically sharing data on users’ crypto transactions by Sept. 30, 2027.\n\nUsers who have already verified their identity may still need to complete a separate tax residency declaration.\n\nBeyond basic personal details such as names, addresses and birth information, crypto platforms must collect information on users’ countries of tax residency and their corresponding tax identification numbers (TINs).\n\nThese numbers vary by country. Bitpanda pointed to the 11-digit Steuer-ID in Germany and the Steuernummer in Austria, while Bitvavo cited the citizen service number (BSN) for Dutch tax residents.\n\nUsers who have not been assigned a TIN or whose country does not issue one can usually indicate this and provide a reason, according to OKX’s DAC8 guidance.\n\nBitpanda said completing the tax declaration takes only a few minutes, with customers able to submit missing information through its app.\n\nWhether users need to submit additional information under DAC8 may depend on the tax records their crypto provider already holds.\n\nBritish fintech company Revolut said it had already collected customers’ tax residency details and identification numbers under existing banking obligations, in line with the Organisation for Economic Co-operation and Development’s Common Reporting Standard.\n\n“Where Revolut already holds complete and validated tax information, we may simply ask crypto customers to affirm that this remains accurate as necessary,” a Revolut spokesperson told Cointelegraph.\n\nHon Ng, managing director at Bitget EU, said the exchange will collect or validate tax residency declarations as users transition to its newly…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Greece activates the EU's first under-15 social media ban, putting age checks on platforms",
+     "summary": "Effective 1 January under legislation approved in October, platforms enabling user profiles, interaction and content sharing—including Facebook, TikTok and Instagram—must verify that Greek users are at least 15 or turning 15 during the calendar year or face fines of up to 6% of global revenue, with Digital Governance Minister Dimitris Papastergiou stressing the onus falls squarely on platforms rather than parents or the state.",
+     "matters": "sets the EU's first nationwide live precedent for mandatory platform-side age verification following Australia's under-16 ban.",
+     "url": "https://www.independent.co.uk/news/children-greece-australia-athens-meta-b3109900.html",
+     "source": "independent.co.uk",
+     "image": "https://static.independent.co.uk/2026/12/30/05/Greece_Social_Media_Ban_7938_.jpg?quality=75&width=640&height=614&fit=bounds&format=pjpg&crop=16%3A9%2Coffset-y0.5&auto=webp",
+     "body": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\n\nChildren under 15 in Greece will no longer be able to hold social media accounts as of Jan. 1, with the country set to become the European Union’s first to implement a nationwide social media ban for kids.\n\nUnder a law voted on in parliament in October, social media platforms will be responsible for verifying whether those holding accounts are at least 15 years old or will be turning 15 during the calendar year.\n\nAcross the world, countries have sought to restrict access to social media for children and adolescents, with experts and parents increasingly concerned about the potential harm the platforms can cause, particularly those that allow endless scrolling. Australia implemented the world's first under-16s ban in December 2025.\n\nThe law targets platforms that enable users to create profiles, interact with others and share content, such as Facebook, TikTok, Instagram and others. Companies failing to comply can face fines of up to 6% of a company’s global revenue.\n\n“We are not kidding around. That is the message that we have also sent to the platforms,” Papastergiou said. And the onus for age verification falls squarely on the platforms themselves.\n\nA government-operated app called Kids Wallet can be used for age verification without sending any personal information to the social media platform, the minister said.\n\nMeta, which owns Facebook and Instagram, and TikTok didn't respond to requests for comment on the Greek ban.\n\nChild and adolescent psychiatrist Athanasios Kanellopoulos pointed to the case of Australia, where the government has acknowledged that many children have been able to get around age verification systems.\n\n“The most dangerous aspect in this, as Australia’s experience also shows us, is that they won’t stop using social media,” Kanellopoulos said. “They will stop telling adults about it, meaning they’ll do it in secret,” leaving them exposed to the dangers of the internet without feeling they can turn to adults for help should something go wrong.\n\nSocial media feeds young people’s need for acceptance and belonging, and the platforms are an easy way for them to communicate with friends, particularly for those that can be socially awkward, he said.\n\nShe said that she allows her 11-year-old daughter supervised use of Snapchat only, but social media is already part of her 16-year-old’s daily life. And policing that is tough, especially in an ever-evolving technological landscape. While the ban won’t apply to her eldest…",
+     "day": 2,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "EU Data Act eliminates cloud switching and data egress fees from 12 January",
+     "summary": "Closing a three-year transition under Article 29 of Regulation (EU) 2023/2854, IaaS, PaaS and SaaS providers serving EU customers will be barred from charging switching or data-egress fees for moving to a rival, alongside contracts capped at a two-month notice period, a transition normally capped at 30 calendar days and at least 30 extra days for data retrieval (though standard usage fees, fixed-term early-termination penalties, bespoke single-customer builds and limited test versions remain outside the ban).",
+     "matters": "removes direct exit bills from EU cloud migrations and requires SaaS and cloud vendors to update contracts, billing and exit tooling before 12 January.",
+     "url": "https://theeuropeanpost.eu/brussels-today/cloud-switching-charges-vanish-on-12-january-under-data-act/",
+     "source": "theeuropeanpost.eu",
+     "image": "https://theeuropeanpost.eu/wp-content/uploads/2026/12/Cloud-Switching-Charges-Vanish-on-12-January-Under-Data-Act.jpg",
+     "body": "Cloud switching charges will disappear across the European Union on 12 January 2027, when the final step of the Data Act takes effect. From that date, providers of data processing services may not bill customers for the switching process, and the ban covers data egress fees for moving information to a rival. The change closes a three-year transition that began on 11 January 2024.\n\nUntil now, Regulation (EU) 2023/2854 has let providers recover only the costs directly linked to a move. Article 29 removes even that allowance. The rules reach infrastructure, platform and software services, so a company leaving an application supplier gains the same protection as one moving raw computing capacity.\n\nThe policy logic behind ending cloud switching charges is competition. A customer who fears a large exit bill rarely tests the market, and that hesitation protects incumbents more reliably than any contract clause. By ending cloud switching charges, lawmakers hope to make the threat of departure credible and to push suppliers to compete on price, resilience and service.\n\nA ban on cloud switching charges reaches less far than the phrase suggests. Standard service fees remain lawful, and early termination penalties fall outside it, although parties must address them separately. A buyer who signed a long commitment in exchange for a discount may therefore still pay to leave early.\n\nExemptions add another limit. Services built mainly for a single customer and not offered at broad commercial scale escape parts of the regime, and providers must say so before signature. Test versions supplied for a limited period also sit outside the switching rules.\n\nContracts carry much of the weight. Customers are entitled to a written agreement with a notice period of no more than two months and a transition of normally no more than 30 calendar days. They then get at least 30 further days to retrieve their data, with a full list of what they can take with them.\n\nWhere 30 days is not technically feasible, the provider must explain why within 14 working days of the request and may propose a period of up to seven months. That safety valve is reasonable for complex estates. It could also become the place where delay replaces the fee, so buyers should ask for evidence before they accept it.\n\nBanks and insurers face a second layer. The Digital Operational Resilience Act already requires them to plan exits from technology suppliers that support critical functions, and free cloud switching charges do not supply such a plan. Data formats, identity systems, staff skills and parallel running…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Lithuania assumes the rotating EU Council Presidency, inheriting 430 open files",
+     "summary": "Taking the chair on 1 January under the motto \"Union in Action, Action in Union\" with defence, Ukraine and enlargement topping its agenda, Vilnius also faces stalled files including the Industrial Accelerator Act (\"Made in Europe\" law), the 2028–2034 EU budget's 20-plus spending laws, Emissions Trading System reform and car-emission rules before France's 11 and 25 April presidential vote narrows the negotiating window (with ambassadors meeting 13 January and leaders 21 January).",
+     "matters": "puts EU industrial, competitiveness and long-term funding laws on a compressed early-2027 timetable ahead of elections across 18 member states.",
+     "url": "https://www.euinsider.eu/news/lithuania-eu-council-presidency-inherits-stalled-files-2027",
+     "source": "euinsider.eu",
+     "image": "https://cdn.prod.website-files.com/679930df8552bd6a70be31aa/6b3103049789242afd0a87c6_1280px-Visit_of_Mindaugas_Sinkevi%25C4%258Dius%252C_Lithuanian_Prime_Minister%252C_to_the_EC_%2528P-070530-00-08%2529.jpeg",
+     "body": "The last time Lithuania chaired the Council of the EU, in 2013, Croatia had just joined and the scandal of the season was Edward Snowden. \"From today's perspective, it was a very small crisis,\" says Nerijus Aleksiejūnas, the country's ambassador to the EU. \"Now you can expect much bigger crises and much more unknowns.\"\n\nHe has about 430 files waiting for him, a Brussels team that has more than doubled to almost 250 people, and a handover in which several of the biggest folders are marked \"not agreed\".\n\nThe Lithuanian government published its programme on 10 December under the slogan \"Union in Action, Action in Union\". It has five priorities: a safe and resilient Europe, enlargement, a strong and innovative economy, internal security and democratic resilience, and a socially responsible and healthy Europe.\n\nThe order is deliberate. \"We have set five ambitious priorities, with defence and security at their core,\" said Prime Minister Mindaugas Sinkevičius. The programme runs to 62 pages and mentions Ukraine 67 times. It calls enlargement a \"geostrategic necessity\", asks member states to spend more on defence, and backs using frozen Russian assets for Ukraine's benefit. Sinkevičius says he will judge the six months mainly by progress on security and on Ukraine's path into the EU.\n\nThat is a clear agenda for a country that borders both Russia and Belarus. It is also a delicate one, because the job of a presidency is to find deals among 27 governments, not to win arguments for one of them.\n\nThe budget. Leaders gave up on a December deal after Spain's caretaker government said it could not commit. European Council President António Costa chairs the leaders' talks, so the headline number is his problem. The rest is Lithuania's: more than 20 separate laws that decide how the money is spent. Aleksiejūnas compares it to \"playing chess on more than 20 boards\". If leaders fail to agree, he says, it \"will be a crisis\". President Gitanas Nausėda calls the task \"a considerable challenge\".\n\nThe carbon market. Environment ministers failed on 12 December to agree how to reform the Emissions Trading System, after Italy organised a blocking minority. Lithuania will have to write a new compromise text, the fifth so far. The next regular meeting of environment ministers is on 12 March, so ambassadors may have to strike the deal instead.\n\nCars and \"Made in Europe\". Ambassadors gave up on both files on 21 December. They could not agree whether Japanese and South Korean parts should count as European, or how many cars running on low-carbon fuels can be sold as if they were…",
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "🔜 Coming up",
+   "kind": "agenda",
+   "items": [
+    {
+     "type": "event",
+     "date": "2027-01-02",
+     "time": null,
+     "text": "🇵🇱 Jarosław Kujawski joins Poland's Monetary Policy Council (RPP)",
+     "note": "President Karol Nawrocki's appointment fills the vacant presidential seat ahead of the 12–13 January rate decision",
+     "url": "https://www.prezydent.pl/aktualnosci/nominacje/prezydent-powolal-jaroslawa-kujawskiego-na-czlonka-rady-polityki-pienieznej,136010"
+    },
+    {
+     "type": "event",
+     "date": "2027-01-02",
+     "time": "13:30",
+     "text": "⚽ Premier League New Year fixtures continue through Thursday",
+     "note": "seven Saturday matches open with Brighton v Man Utd (13:30 CET), followed by Chelsea v Newcastle and Man City v Spurs Sunday (15:00 and 17:30), five Tuesday, four Wednesday and Man Utd v Newcastle Thursday (21:00)",
+     "url": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+    },
+    {
+     "type": "event",
+     "date": "2027-01-02",
+     "time": "17:00",
+     "text": "🎬 2027 Rose Parade runs in Pasadena after historic postponement",
+     "note": "rescheduled to 08:00 PST (17:00 CET) with all floats, bands and equestrian units participating after severe New Year's Day weather forced its first-ever date shift",
+     "url": "https://www.aa.com.tr/en/americas/rose-parade-in-california-rescheduled-for-jan-2-after-its-first-ever-postponement/4177551"
+    },
+    {
+     "type": "event",
+     "date": "2027-01-03",
+     "time": "18:00",
+     "text": "🌍 120th U.S. Congress convenes under Democratic control",
+     "note": "opens at noon EST (18:00 CET) for the final two years of Donald Trump's term, with Democrats holding the House (260–175) and Senate",
+     "url": "https://en.wikipedia.org/wiki/120th_United_States_Congress"
+    },
+    {
+     "type": "event",
+     "date": "2027-01-04",
+     "time": null,
+     "text": "🏛️ EU CBAM Transitional Declarant Portal closes",
+     "note": "declarants are advised to download quarterly reports by 3 January before historical transitional data is archived behind national competent authorities",
+     "url": "https://taxation-customs.ec.europa.eu/news/cbam-transitional-declarant-portal-closes-4-january-2027-2026-12-22_en"
+    },
+    {
+     "type": "event",
+     "date": "2027-01-04",
+     "time": null,
+     "text": "💻 CES 2027 Media Days open in Las Vegas",
+     "note": "two days of press conferences, CTA's Tech Trends to Watch and CES Unveiled (4–5 January) precede the main show floor opening Wednesday, 6 January",
+     "url": "https://www.ces.tech/media-guides/media-days/"
+    },
+    {
+     "type": "event",
+     "date": "2027-01-05",
+     "time": null,
+     "text": "🕹️ PlayStation Plus January 2027 Monthly Games go live",
+     "note": "standalone Ghost of Yōtei Legends (PS5) leads alongside Kena: Bridge of Spirits, Party Animals and Tails of Iron 2: Whiskers of Winter through 1 February",
+     "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+    },
+    {
+     "type": "event",
+     "date": "2027-01-06",
+     "time": "11:00",
+     "text": "💰 Eurostat releases December 2026 Eurozone flash inflation (HICP)",
+     "note": "delivers the first area-wide price reading of 2027 (11:00 CET) for ECB rate expectations",
+     "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar"
+    },
+    {
+     "type": "event",
+     "date": "2027-01-06",
+     "time": "11:45",
+     "text": "🧜‍♀️ Orszak Trzech Króli returns to Warsaw on Three Kings' Day",
+     "note": "gathers from 11:45 near the Copernicus monument (ul. Nowy Świat 72) and proceeds along Krakowskie Przedmieście to Plac Zamkowy through 20:00",
+     "url": "https://go2warsaw.pl/events/orszak-trzech-kroli-933/"
+    },
+    {
+     "type": "event",
+     "date": "2027-01-06",
+     "time": "13:00",
+     "text": "🔬 NASA targets Artemis III SLS cryogenic tanking test at Pad 39B",
+     "note": "live coverage starts at 07:00 EST (13:00 CET) as teams load roughly 733,000 gallons of propellant to test redesigned liquid-hydrogen quick-disconnect hardware",
+     "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+    },
+    {
+     "type": "event",
+     "date": "2027-01-08",
+     "time": "11:00",
+     "text": "🎮 FFXIV Letter from the Producer LIVE Part XCV",
+     "note": "two-part broadcast (10:00 GMT / 11:00 CET Friday, continuing Saturday at 10:00 CET) previews Evercold battle system and job updates with live English interpretation",
+     "url": "https://eu.finalfantasyxiv.com/lodestone/topics/detail/e16c02016665bb4c63a25894f0af4dc5c21dc13c"
+    },
+    {
+     "type": "event",
+     "date": "2027-01-08",
+     "time": "14:30",
+     "text": "💰 US Nonfarm Payrolls (December 2026) released",
+     "note": "shifted to the second Friday after New Year's (08:30 EST / 14:30 CET), delivering the first headline US labor report of 2027 alongside five-year household-survey revisions",
+     "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    }
+   ]
+  },
+  {
+   "name": "📅 Tonight",
+   "kind": "fixtures",
+   "items": [
+    {
+     "type": "note",
+     "text": "Premier League — Leeds United v Everton, 21:00"
+    },
+    {
+     "type": "note",
+     "text": "NBA — Spurs v Wizards, 23:00"
+    },
+    {
+     "type": "note",
+     "text": "NBA — Clippers v Raptors, Magic v Pistons, 01:30 (Saturday)"
+    },
+    {
+     "type": "note",
+     "text": "NBA — 76ers v Bucks, 02:00 (Saturday)"
+    },
+    {
+     "type": "note",
+     "text": "NBA — Mavericks v Rockets, 02:30 (Saturday)"
+    },
+    {
+     "type": "note",
+     "text": "NBA — Celtics v Jazz, 03:30 (Saturday)"
+    }
+   ]
+  },
+  {
+   "name": "🏀 NBA",
+   "kind": "scores",
+   "items": [
+    {
+     "type": "score",
+     "group": null,
+     "home": "Spurs",
+     "away": "Hornets",
+     "home_score": 115,
+     "away_score": 93,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "Victor Wembanyama 31 pts, 13 reb, 4 blk, Naz Reid 15 pts, 7 reb; Wembanyama broke George Gervin's franchise record with his 19th straight 25-point game and Stephon Castle added 28 points with a career-high-tying 14 assists as San Antonio (30-6) overturned a 58-55 halftime deficit by outscoring Charlotte 60-35 after the break for a seventh straight win, snapping the Hornets' (14-19, without Coby White, Kon Knueppel and Grant Williams) five-game streak despite 18 points from Grayson Allen and 14 on 4-15 shooting from Brandon Miller.",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": null,
+     "home": "Hawks",
+     "away": "Bucks",
+     "home_score": 128,
+     "away_score": 111,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "Nickeil Alexander-Walker 32 pts, 9 ast, Kel'el Ware 29 pts, 13 reb; Alexander-Walker shot 6-7 from three to lead eight Hawks in double figures alongside Dyson Daniels' 10 points, 11 rebounds and seven steals (pushing his NBA-leading total to 102) as Atlanta (20-13, missing Jalen Johnson for a ninth straight game) won its fourth straight over Milwaukee and moved to 16-0 when leading after three quarters, while the Bucks (5-30, 1-17 on the road) dropped a 12th consecutive game despite 26 points from rookie Brayden Burries as Tyler Herro shot 4-16 (0-7 3pt).",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": null,
+     "home": "Cavaliers",
+     "away": "Clippers",
+     "home_score": 135,
+     "away_score": 123,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "Donovan Mitchell 42 pts, 9 ast, Yanic Konan Niederhauser 21 pts, 9 reb; Mitchell scored a season-high 42 points on 16-26 shooting (15 in the third quarter) alongside Evan Mobley (21 points, 10 rebounds) and James Harden (19 points against his former team) as Cleveland (16-18, shooting 57% with 72 paint points) won for the fifth time in six games, spoiling Darius Garland's 23-point return and Niederhauser's career high as LA (6-27) lost its fourth straight.",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": null,
+     "home": "Magic",
+     "away": "Pacers",
+     "home_score": 135,
+     "away_score": 110,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "UPSET: Nikola Vucevic 13 pts, 9 reb, Aaron Nesmith 20 pts; entering as 1.5-point road underdogs, Orlando (18-15) never trailed and led by as many as 35 behind Desmond Bane's team-high 22 points (six players in double figures), 20-42 three-point shooting and a season-high 37 assists (13 by Jalen Suggs), while Indiana (15-19) got 14 points from T.J. McConnell and 13 points with 10 rebounds from Ivica Zubac as Pascal Siakam finished 2-11 from the field (nine points).",
+     "flag": "UPSET"
+    },
+    {
+     "type": "score",
+     "group": null,
+     "home": "Nuggets",
+     "away": "Timberwolves",
+     "home_score": 123,
+     "away_score": 114,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "Cameron Johnson 27 pts, 6 ast, Rudy Gobert 20 pts, 16 reb, 4 blk; Johnson hit a season-high 27 points on 8-13 shooting and Jamal Murray led Denver with 32 points and eight assists (16 in the third quarter with Nikola Jokic in foul trouble, finishing with 19 points and 10 rebounds) as the Nuggets (19-13, five wins in six) avenged Monday's loss to Minnesota, while Gobert extended his double-double streak to seven amid flagrant-foul skirmishes with Kris Dunn and Marvin Bagley III and LaMelo Ball scored 23 (8-24 FG) for the injury-hit Timberwolves (22-13, missing Anthony Edwards and five others), who dropped a fifth straight at home and sixth in eight overall.",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": null,
+     "home": "Nets",
+     "away": "Kings",
+     "home_score": 129,
+     "away_score": 105,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "Trey Murphy III 23 pts, Zach LaVine 29 pts, 6 reb; Murphy hit 7-12 from three as Brooklyn (13-21) drained 22-52 from deep and outscored Sacramento 41-21 in the second quarter behind 19 points each from Julius Randle and Mikel Brown Jr. plus 15 from Danny Wolf to end a two-game slide, while the NBA-worst Kings (4-28, 2-17 home) dropped a sixth straight to close an 0-4 homestand despite 25 points from Darius Acuff Jr. after committing 16 turnovers to Brooklyn's eight.",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": null,
+     "home": "Lakers",
+     "away": "Pelicans",
+     "home_score": 116,
+     "away_score": 111,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "Luka Doncic 36 pts, 8 reb, 11 ast, Jeremiah Fears 27 pts, 6 reb, 5 stl; Doncic posted his 19th 30-point game (fifth in his last six), Austin Reaves added 33 points and eight assists—including a pull-up and clinching three with 22 seconds left after New Orleans pulled within 102-97—and Jake LaRavia scored a season-high 16 as LA (26-8, without Walker Kessler due to illness) won its third straight and eighth in 10, while the Pelicans (8-28, missing Zion Williamson and Michael Porter Jr.) shot 5-25 from three to drop a 10th consecutive game despite 24 points from Jalen Green and 20 points with 10 rebounds from Derik Queen.",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": null,
+     "home": "Thunder",
+     "away": "Heat",
+     "home_score": 114,
+     "away_score": 109,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "Shai Gilgeous-Alexander 40 pts, 7 ast, Giannis Antetokounmpo 27 pts, 13 reb, 8 ast; Gilgeous-Alexander scored 14 of his 40 in the fourth quarter for a second straight 40-point game (14-16 FT, hitting a floater for a 112-109 lead before Miami committed a five-second inbound violation), backed by Jared McCain (24 points, 6-11 3pt) and Kenrich Williams (14 points, 4-4 3pt) as Oklahoma City (20-14, 18-39 from three) won its fifth straight and ninth in 11, dropping Miami (20-14, 18 points from Bam Adebayo and 17 from Ryan Conwell) to a fifth consecutive loss.",
+     "flag": null
+    },
+    {
+     "type": "score",
+     "group": null,
+     "home": "Suns",
+     "away": "Knicks",
+     "home_score": 121,
+     "away_score": 102,
+     "home_scorers": null,
+     "away_scorers": null,
+     "note": "UPSET: Devin Booker 37 pts, 6 reb, 9 ast, Karl-Anthony Towns 24 pts, 20 reb; entering as 1.5-point home underdogs without Dejounte Murray (illness), Phoenix (18-16) stormed to a 71-52 halftime lead and won its third straight and eighth in 10 behind 55 bench points led by Jamaree Bouyea (season-high 16 on 6-6 FG, 4-4 3pt) plus 14 apiece from Jordan Goodwin and Oso Ighodaro (eight rebounds), while Towns stretched his season-opening double-double streak to 32 games (11-11 FT) and Jalen Brunson scored 24 (8-23 FG) for shorthanded New York (17-17, missing OG Anunoby and Landry Shamet), which has lost five of seven.",
+     "flag": "UPSET"
+    }
+   ],
+   "tables": [
+    {
+     "tab": "Standings",
+     "title": "Eastern Conference",
+     "columns": [
+      "#",
+      "Team",
+      "W-L",
+      "GB",
+      "Strk"
+     ],
+     "rows": [
+      [
+       "1",
+       "Celtics",
+       "25-8",
+       "-",
+       "W13"
+      ],
+      [
+       "2",
+       "76ers",
+       "22-12",
+       "3.5",
+       "L1"
+      ],
+      [
+       "3",
+       "Hawks",
+       "20-13",
+       "5",
+       "W2"
+      ],
+      [
+       "4",
+       "Pistons",
+       "20-13",
+       "5",
+       "W3"
+      ],
+      [
+       "5",
+       "Heat",
+       "20-14",
+       "5.5",
+       "L5"
+      ],
+      [
+       "6",
+       "Magic",
+       "18-15",
+       "7",
+       "W1"
+      ],
+      [
+       "7",
+       "Knicks",
+       "17-17",
+       "8.5",
+       "L1"
+      ],
+      [
+       "8",
+       "Cavaliers",
+       "16-18",
+       "9.5",
+       "W1"
+      ],
+      [
+       "9",
+       "Pacers",
+       "15-19",
+       "10.5",
+       "L1"
+      ],
+      [
+       "10",
+       "Hornets",
+       "14-19",
+       "11",
+       "L1"
+      ],
+      [
+       "11",
+       "Raptors",
+       "14-19",
+       "11",
+       "W2"
+      ],
+      [
+       "12",
+       "Bulls",
+       "13-20",
+       "12",
+       "L3"
+      ],
+      [
+       "13",
+       "Nets",
+       "13-21",
+       "12.5",
+       "W1"
+      ],
+      [
+       "14",
+       "Wizards",
+       "12-22",
+       "13.5",
+       "L2"
+      ],
+      [
+       "15",
+       "Bucks",
+       "5-30",
+       "21",
+       "L12"
+      ]
+     ],
+     "align": "llrrr",
+     "cuts": [
+      6,
+      10
+     ]
+    },
+    {
+     "tab": "Standings",
+     "title": "Western Conference",
+     "columns": [
+      "#",
+      "Team",
+      "W-L",
+      "GB",
+      "Strk"
+     ],
+     "rows": [
+      [
+       "1",
+       "Spurs",
+       "30-6",
+       "-",
+       "W7"
+      ],
+      [
+       "2",
+       "Lakers",
+       "26-8",
+       "3",
+       "W3"
+      ],
+      [
+       "3",
+       "Rockets",
+       "22-11",
+       "6.5",
+       "L3"
+      ],
+      [
+       "4",
+       "Mavericks",
+       "20-11",
+       "7.5",
+       "W5"
+      ],
+      [
+       "5",
+       "Timberwolves",
+       "22-13",
+       "7.5",
+       "L1"
+      ],
+      [
+       "6",
+       "Grizzlies",
+       "22-13",
+       "7.5",
+       "L2"
+      ],
+      [
+       "7",
+       "Nuggets",
+       "19-13",
+       "9",
+       "W1"
+      ],
+      [
+       "8",
+       "Thunder",
+       "20-14",
+       "9",
+       "W5"
+      ],
+      [
+       "9",
+       "Trail Blazers",
+       "18-15",
+       "10.5",
+       "W1"
+      ],
+      [
+       "10",
+       "Suns",
+       "18-16",
+       "11",
+       "W3"
+      ],
+      [
+       "11",
+       "Warriors",
+       "17-17",
+       "12",
+       "W1"
+      ],
+      [
+       "12",
+       "Jazz",
+       "9-25",
+       "20",
+       "L1"
+      ],
+      [
+       "13",
+       "Pelicans",
+       "8-28",
+       "22",
+       "L10"
+      ],
+      [
+       "14",
+       "Clippers",
+       "6-27",
+       "22.5",
+       "L4"
+      ],
+      [
+       "15",
+       "Kings",
+       "4-28",
+       "24",
+       "L6"
+      ]
+     ],
+     "align": "llrrr",
+     "cuts": [
+      6,
+      10
+     ]
+    },
+    {
+     "tab": "Leaders",
+     "title": "Points",
+     "columns": [
+      "#",
+      "Player",
+      "Team",
+      "PPG"
+     ],
+     "rows": [
+      [
+       "1",
+       "Luka Doncic",
+       "LAL",
+       "36.2"
+      ],
+      [
+       "2",
+       "Victor Wembanyama",
+       "SA",
+       "31.7"
+      ],
+      [
+       "3",
+       "Shai Gilgeous-Alexander",
+       "OKC",
+       "31.0"
+      ],
+      [
+       "4",
+       "Cooper Flagg",
+       "DAL",
+       "28.0"
+      ],
+      [
+       "5",
+       "Jayson Tatum",
+       "BOS",
+       "27.4"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Leaders",
+     "title": "Rebounds",
+     "columns": [
+      "#",
+      "Player",
+      "Team",
+      "RPG"
+     ],
+     "rows": [
+      [
+       "1",
+       "Karl-Anthony Towns",
+       "NY",
+       "13.4"
+      ],
+      [
+       "2",
+       "Domantas Sabonis",
+       "SAC",
+       "12.6"
+      ],
+      [
+       "3",
+       "Victor Wembanyama",
+       "SA",
+       "12.5"
+      ],
+      [
+       "4",
+       "Giannis Antetokounmpo",
+       "MIA",
+       "12.2"
+      ],
+      [
+       "5",
+       "Walker Kessler",
+       "LAL",
+       "11.4"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Leaders",
+     "title": "Assists",
+     "columns": [
+      "#",
+      "Player",
+      "Team",
+      "APG"
+     ],
+     "rows": [
+      [
+       "1",
+       "Trae Young",
+       "WSH",
+       "9.1"
+      ],
+      [
+       "2",
+       "Nikola Jokic",
+       "DEN",
+       "8.9"
+      ],
+      [
+       "3",
+       "Josh Giddey",
+       "CHI",
+       "8.9"
+      ],
+      [
+       "4",
+       "Davion Mitchell",
+       "MIA",
+       "8.6"
+      ],
+      [
+       "5",
+       "Cooper Flagg",
+       "DAL",
+       "8.2"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Leaders",
+     "title": "Steals",
+     "columns": [
+      "#",
+      "Player",
+      "Team",
+      "SPG"
+     ],
+     "rows": [
+      [
+       "1",
+       "Dyson Daniels",
+       "ATL",
+       "3.0"
+      ],
+      [
+       "2",
+       "Matisse Thybulle",
+       "LAL",
+       "2.3"
+      ],
+      [
+       "3",
+       "Cooper Flagg",
+       "DAL",
+       "2.1"
+      ],
+      [
+       "4",
+       "Paul George",
+       "BOS",
+       "2.0"
+      ],
+      [
+       "5",
+       "Kris Dunn",
+       "DEN",
+       "2.0"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Leaders",
+     "title": "Blocks",
+     "columns": [
+      "#",
+      "Player",
+      "Team",
+      "BPG"
+     ],
+     "rows": [
+      [
+       "1",
+       "Victor Wembanyama",
+       "SA",
+       "3.7"
+      ],
+      [
+       "2",
+       "Walker Kessler",
+       "LAL",
+       "2.4"
+      ],
+      [
+       "3",
+       "Donovan Clingan",
+       "POR",
+       "2.1"
+      ],
+      [
+       "4",
+       "Aday Mara",
+       "OKC",
+       "1.8"
+      ],
+      [
+       "5",
+       "Alex Sarr",
+       "WSH",
+       "1.6"
+      ]
+     ],
+     "align": "lllr"
+    },
+    {
+     "tab": "Leaders",
+     "title": "Threes",
+     "columns": [
+      "#",
+      "Player",
+      "Team",
+      "3PM"
+     ],
+     "rows": [
+      [
+       "1",
+       "Luka Doncic",
+       "LAL",
+       "4.8"
+      ],
+      [
+       "2",
+       "Stephen Curry",
+       "GS",
+       "4.8"
+      ],
+      [
+       "3",
+       "Desmond Bane",
+       "ORL",
+       "4.1"
+      ],
+      [
+       "4",
+       "Lauri Markkanen",
+       "UTAH",
+       "3.7"
+      ],
+      [
+       "5",
+       "Klay Thompson",
+       "MIA",
+       "3.5"
+      ]
+     ],
+     "align": "lllr"
+    }
+   ]
+  },
+  {
+   "name": "🏎️ F1",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "Only three drivers stayed within 2026 F1 power unit allocations as Honda averaged 18 extra components per car",
+     "summary": "FIA season statistics show 118 additional power unit components were used across 2026, with just Nico Hulkenberg, Pierre Gasly and Rafael Camara (inheriting Esteban Ocon's allocation) staying inside all seven limits, while Mercedes averaged 2.38 extra components per car (19 across eight cars) ahead of Ferrari (4.00), Audi (5.50), Red Bull-Ford (7.00) and Honda (18.00—7.6 times Mercedes' rate, led by Lance Stroll's 21 and Fernando Alonso's 15), and 17 of 22 drivers needed at least a fifth combustion engine.",
+     "matters": "quantifies the reliability gap each engine supplier must close heading into the second year of F1's hybrid formula.",
+     "url": "https://www.motorsport.com/f1/news/f1-power-units-in-2026-the-striking-differences-between-manufacturers/10885711/",
+     "source": "motorsport.com",
+     "image": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action.jpg",
+     "body": "Only three drivers made it through the first season under Formula 1's new power unit regulations without exceeding their allocation of power unit components, as every other driver required at least one additional component.\n\nA total of 118 additional power unit components were used over the course of the season. However, there were significant differences between the five power unit manufacturers – and, in some cases, even between team-mates.\n\nDespite supplying eight cars, more than any other power unit manufacturer, Mercedes required just 19 additional components. That equates to an average of 2.38 per car. Ferrari follows with 4.00, ahead of Audi with 5.50 and Red Bull-Ford with 7.00 additional components per car.\n\nHonda is a distant last with an average of 18.00. The two Aston Martins therefore required almost twice as many additional power unit components as all eight Mercedes-powered cars combined. On a per-car basis, Honda's figure is 7.6 times that of Mercedes.\n\nHonda's particularly high consumption of energy stores and control electronics stands out. Fernando Alonso required seven energy stores over the course of the season, while Lance Stroll used nine – against a permitted allocation of three per car.\n\nThe two Aston Martins alone therefore accounted for 10 of the 19 additional energy stores used across the Formula 1 grid. They also required eight additional control electronics units.\n\nStroll tops the list of drivers who exceeded their allocations, with 21 additional power unit components. Alonso and Red Bull driver Isack Hadjar follow with 15 each. Between them, these three drivers accounted for more than 43% of all additional power unit components used during the 2026 season.\n\nOf the two all-new power unit projects, Audi comes out on top. What is particularly striking, however, is how differently the season unfolded for its two drivers: All 11 additional power unit components were used by Gabriel Bortoleto. Nico Hulkenberg, by contrast, stayed within his allocation in all seven categories.\n\nAt Red Bull-Ford, the allocation overruns were concentrated less on electrical components and more on conventional power unit technology: 22 of the 28 additional components were internal combustion engines, turbochargers and exhaust systems. Hadjar alone required eight internal combustion engines, twice his original allocation.\n\nAnother interesting detail emerges when comparing the 11 F1 teams: All three Mercedes customer teams made it through the season using fewer additional power unit components than the world championship-winning works team…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Ford credits calibration and cooling tweaks for Red Bull's 2026 engine leap without ADUO upgrades",
+     "summary": "Ford Racing global director Mark Rushbrook told Autosport that Red Bull–Ford unlocked the DM01 power unit's late-season pace—culminating in Max Verstappen's Las Vegas win after worrying Barcelona shakedown laps—entirely without hardware changes under ADUO tokens, by optimizing circuit-specific energy management and stabilizing performance across varying temperatures.",
+     "matters": "shows Red Bull–Ford extracted competitive speed from software and thermal control before hardware upgrades even kick in.",
+     "url": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/",
+     "source": "autosport.com",
+     "image": "https://cdn-1.motorsport.com/images/amp/Y9lLDxL2/s6/max-verstappen-red-bull-racing-4.jpg",
+     "body": "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that had been ranked highest by the FIA – partly because only the internal combustion engine was assessed rather than the entire power unit.\n\nToto Wolff subsequently acknowledged that Mercedes still had the best overall power unit, underlining that ADUO needs a rethink. FIA single-seater director Nikolas Tombazis has said that this must be viewed in the context of the upcoming engine freeze, which will come into effect midway through 2028.\n\nIn any case, Red Bull Ford Powertrains has surprised friend and foe alike as a newcomer. It was not without reason that Wolff had said a year earlier that Red Bull had Mount Everest to climb with its own engine, but the project led by Ben Hodgkinson appears to have succeeded remarkably well in doing so.\n\nIt is a source of satisfaction not only for the key figures within Red Bull, but also for Ford Racing’s global director Mark Rushbrook, who reflected on a successful year in an exclusive interview with Autosport.\n\n\"The challenge that we took on, together with Red Bull, we knew was massive. It was a massive challenge just to get to the grid, but Red Bull doesn't want to just get on the grid. They want to win,\" Rushbrook said.\n\nAt the end of the season, Isack Hadjar revealed that when he completed his first laps in Barcelona with the DM01, Red Bull's power unit, his overriding thought was that it was going to be a ‘very long year’. It illustrates how much progress Red Bull and Ford have made since then, an assessment Rushbrook shares.\n\n\"Absolutely. After four plus years of development and everything you see analytically in the computer, on the dyno, in the lab, you never fully understand everything until you get it on the race track. And that's certainly what happened in Barcelona,\" he said.\n\n\"But again, the team stayed committed to work through it and just make those advances. There's still so much that we learn every time the car goes on track.\"\n\nSince that initial shakedown in Barcelona, Red Bull Ford Powertrains has made major strides, but it has done so without an ADUO token and therefore without being permitted to make hardware changes.\n\n\"It's about learning the characterisation of the power unit and how it responds to temperature and different conditions,\" Rushbrook explained. \"So even though the hardware and the power unit may stay the same, if you're able to control the environment that it's in better,…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Sergio Perez warns Cadillac cannot wait for 2030 after leadership reset",
+     "summary": "Perez, signed through 2029 in what he calls his final F1 contract, told Autosport that Cadillac abandoned its long-term-only mindset after Marcin Budkowski replaced Graeme Lowdon last summer, stressing that the team cannot mark time until its Fishers factory opens and in-house 2030 engine arrives while noting funding is secure now that key TWG shareholder Mark Walter is cleared of an insurance-fraud probe.",
+     "matters": "raises immediate expectations on Cadillac's 2027 execution after a difficult debut campaign.",
+     "url": "https://www.autosport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885764/",
+     "source": "autosport.com",
+     "image": "https://cdn-1.motorsport.com/images/amp/YXyp3RR6/s6/sergio-perez-cadillac-racing-2.jpg",
+     "body": "Sergio Perez has warned that Cadillac cannot sacrifice immediate progress at the altar of its long-term ambitions in Formula 1.\n\nThe US-owned team, a partnership between TWG Motorsports and General Motors, is in the process of building a huge new factory in Fishers, a suburb of Indianapolis, as well as ramping up to design and build its own power units in Charlotte, North Carolina. At the moment most of the car design and build facilities are based at Silverstone in the UK, and the powertrain is bought in from Ferrari.\n\nPerez, who recently committed to Cadillac until the end of 2029 and says this will be his final contract, believes the team has recognised a change in mentality and culture is required. Establishing a new organisation, with personnel drawn from across the grid, was always going to require a long timeframe.\n\nBut in the competitive environment of F1, all teams exist under intense scrutiny from their stakeholders and treading water while promising better results in the future is seldom acceptable. That much was made clear when team boss Graeme Lowdon was removed last summer.\n\n\"Initially we started thinking too much long-term,\" Perez told select media including Autosport. \"And it's easy to say, but the problem in Formula 1 is that long-term doesn't guarantee that you'll get there.\n\n\"I think as a team, the team culture now understands that long-term sounds great. But it doesn't guarantee you that you'll see the long-term.\"\n\nCadillac got two cars to the grid for the start of the season, a remarkable achievement given how little runway the team had after its F1 entry was finally rubber-stamped in March 2025. But it suffered persistent reliability issues, particularly around the brakes, and struggled to add performance to the cars through development.\n\nLowdon’s replacement with former Alpine executive director Marcin Budkowski in the summer was an indicator that the owners felt that simply being happy to have reached the grid wasn’t good enough. It was clear they wanted to see more immediate progress, and it couldn’t wait for the move to Fishers.\n\n\"It's great to have a long-term plan, but you have to act immediately. And all the changes have to start today,\" Perez added.\n\n\"I know that when I came to this project, I never expected to commit to such a long-term project because I thought I was coming back for a year or two and then retiring. But once I fully committed, I knew this is my last contract. And this is my last chapter in Formula 1.\n\nPerez knows he is highly unlikely to add to his tally of six grand prix wins during his three remaining…",
+     "day": 1,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "Max Verstappen credits Nordschleife racing with keeping him in F1 in 2026",
+     "summary": "In Viaplay's To The Max interview released on 31 December, the four-time champion revealed that racing in the Nürburgring Langstrecken-Serie during the opening months of 2026 pulled him through his frustration with the new rules, saying that without it he would have announced his retirement at Zandvoort instead of signing a Red Bull extension before going on to win five races and finish runner-up to Kimi Antonelli.",
+     "matters": "highlights how outside endurance racing directly shaped the sport's biggest star's decision to stay on the grid.",
+     "url": "https://www.motorsport.com/f1/news/max-verstappen-reveals-what-stopped-him-from-f1-exit-in-2026/10885739/",
+     "source": "motorsport.com",
+     "image": "https://cdn-1.motorsport.com/images/amp/2GdKqdoY/s1000/max-verstappen-red-bull-racing-a10885739-b707-2.webp",
+     "body": "For Red Bull fans. Keeping watch on Red Bull Racing, with F1 news, driver updates, technical insight and race analysis from Milton Keynes.\n\nFour-time Formula 1 champion Max Verstappen has revealed that racing on the Nordschleife helped keep him in F1 during the opening months of 2026.\n\nVerstappen made the admission in To The Max, an end-of-season interview with Allard Kalff that Viaplay released on 31 December. Speaking in Dutch, Verstappen was asked when he had stopped thinking about the championship, according to excerpts published by Verstappen.com.\n\nIn the same spell he was racing in the Nurburgring Langstrecken-Serie, and he says those weekends on the Nordschleife helped him through.\n\nThe Red Bull driver instead used the Dutch Grand Prix to confirm his new Red Bull deal, and went on to finish the season as runner-up to Kimi Antonelli with five wins.\n\nHe told Motorsport.com that he had warned his partner Kelly, his father Jos and manager Raymond Vermeulen that 2026 “might well be my final year”.\n\nThe Nordschleife campaign built towards his Nurburgring 24 Hours debut in May, where the #3 car he shared with Jules Gounon, Lucas Auer and Daniel Juncadella was leading comfortably when a driveshaft failure ended its race with around three hours to go.\n\n“Just working together with my team-mates, with the whole team. Weeks of preparation, of course. And overtaking different classes, yellow flags and the slow zones,\" Verstappen told Kalff when asked what draws him to a 24-hour race.\n\nThe Debrief for the week's biggest stories. Autosport Explains for the why. The Business Formula for the dealmaking. All free.\n\nAn ad blocker or privacy extension may be blocking the video player. Please allow motorsport.com in your ad blocker and reload the page.",
+     "day": 2,
+     "paywall": false
+    },
+    {
+     "type": "story",
+     "headline": "The Race audits eight unresolved technical flaws from F1's 2026 rules heading into 2027",
+     "summary": "Scott Mitchell-Malm's year-end review details the persistent bugs exposed across the regulation debut, including electrical gremlins, MGU-K cooldown shutdowns, Malaysia's wet-weather software fault that delayed the start 45 minutes, turbo lag forcing a five-second pre-start revving procedure, depleted formation-lap batteries, and rear tyre pressures raised 3 psi on average (up to 5.5 psi) to protect active-aero cars into \"balloon\" tyres drivers hated.",
+     "matters": "maps the exact engineering and ruleset fixes F1 still needs to solve before 2027 testing begins.",
+     "url": "https://www.the-race.com/formula-1/eight-things-that-went-wrong-with-f1s-2026-rules/",
+     "source": "the-race.com",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/size/w1200/2026/12/XPB_1408856_HiRes.jpg",
+     "body": "After what might politely be called a divisive first year of Formula 1's brand new car and engine regulations, the doomsday version of this ruleset is about to be left behind.\n\nBut while we are all about to say goodbye to 2026, that doesn't mean everything that has gone wrong with this formula will suddenly disappear. And a lot really has gone wrong.\n\nWhile four-time world champion Max Verstappen went on a year-long crusade to brutally and honestly eviscerate the new engines, he wasn't alone in signing off his own season declaring he was very happy he never had to drive his 2026 car again.\n\nOver the course of the year, privately or publicly, every driver has disclosed something about these rules that they disliked or downright hated.\n\nTo understand exactly what F1 must do in 2027 to repair some of the damage that has been done by these rules, we need to understand exactly where it is that these cars and engines have had problems.\n\nOne of the most glaring problems was how ridiculously complicated and vulnerable the cars have been.\n\nVarious manufacturers had electrical gremlins and weird deployment issues where the engines just didn't behave as expected.\n\nThis went beyond ordinary reliability setbacks for new rules, like Audi only starting with one car in Australia and China, and Honda’s much-documented disaster with Aston Martin. Reigning champion team McLaren had neither car start in China due to electrical issues.\n\nFar too often, drivers suffered an inexplicable lack of power, with would-be title contender George Russell the most prominently affected by this.\n\nFor example, Mercedes and Red Bull realised early on that they could bypass a mandatory rampdown of the MGU-K power deployment at the end of qualifying laps.\n\nWe won't recount the exact details of the trick here but the way the MGU-K shut down for almost a minute at the start of a driver's cooldown lap meant in certain circumstances several cars suddenly lost power and came to a crawl or complete stop.\n\nThis was similar to the biggest bug of the year, in Malaysia, where several cars lost power on the formation lap.\n\nIt was the first time running the FIA's wet-weather software and power limits, and some were running at such low engine rpm in parts of the lap that also had no MGU-K usage that the combustion engine lost power, the turbo spooled down, and there was no electric power to compensate.\n\nThat farcical scene led to the start being delayed by 45 minutes while a rushed software update was readied.\n\nThe behaviour of the engines also played a massive part in the starts this year, where there…",
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  },
+  {
+   "name": "📌 Long read",
+   "kind": "stories",
+   "items": [
+    {
+     "type": "story",
+     "headline": "ProPublica: \"I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them.\"",
+     "summary": "Published 31 December by reporter Audrey Dutton in partnership with The Oregonian/OregonLive (roughly 5,300 words, about a 20-minute read), this capstone to the \"By Faith Alone\" series contrasts Idaho—where legal exemptions still shield Followers of Christ parents, with ProPublica documenting at least 15 preventable child deaths and 13 preventable stillbirths since 2015, including four burials in 2025 alone—with neighboring Oregon, where repealing that shield and securing a first conviction in 2009 cut child burials at Carus Cemetery from one every one to two years to one every six.",
+     "matters": "offers rare comparative evidence of how changing one state statute can dramatically alter preventable child mortality inside a closed religious community.",
+     "url": "https://www.propublica.org/article/faith-healing-child-deaths-oregon-idaho",
+     "source": "propublica.org",
+     "image": "https://www.propublica.org/wp-content/uploads/2026/09/20260917-Gordon-faith-healing-OR-solutions-3x2_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?w=1149",
+     "body": "Dead grass crunches underfoot, wind chimes clink and jangle, and the scent of a nearby mint farm wafts across this hilltop graveyard where so many children are buried. I’ve walked the rows of headstones in rural Idaho’s Peaceful Valley Cemetery many times, documenting the fatal effects of the state’s faith-healing laws.\n\nEach visit to the cemetery, which belongs to the Followers of Christ faith-healing sect, brings a new revelation. I’ll see an infant’s grave that wasn’t there before. Or I’ll learn from names etched on the back of a headstone that a couple who’d already lost three children had, more recently, lost a fourth. Or I’ll spot a baby-sized mound of dirt marked with nothing but fabric flowers.\n\nOne question hangs over the grounds every time: How could a parent choose to watch their child slowly die in their arms?\n\nThat question has haunted me for more than a decade as an Idaho journalist, as I learned about deaths within the Followers of Christ and the many failed attempts to require lifesaving medical care for children in the sect. It nagged at me as I read coroner reports, watched body-camera footage, scoured parents’ social media accounts, interviewed former Followers and queried experts in child loss.\n\nThe growing number of graves at Peaceful Valley made little sense. Most everyone who interacted with Followers, including former members, described them as loving parents who want what’s best for their kids, not callous people who don’t care whether their children suffer. During my reporting for this year’s series “By Faith Alone,” I tried to square the apparent contradiction.\n\nI didn’t find an answer in Idaho. I found it in a retired district attorney’s living room in a suburb of Portland, Oregon.\n\nWhile I was making visits to the Followers of Christ cemetery in Idaho, a journalist in Portland had been visiting Carus Cemetery, a resting place used by an Oregon City branch of the same faith-healing sect.\n\nNoelle Crombie of The Oregonian immersed herself in the Followers’ world as she worked on a story about one family’s journey out of the church and into the world outside. They’re now raising a girl whose life was saved after law enforcement officers demanded the baby’s biological parents take her to the hospital for medical care. Unlike in neighboring Idaho, parents in Oregon can be prosecuted for not providing their children with lifesaving treatment.\n\nWhat Crombie saw in that graveyard was very different from what I was seeing in Idaho. Unlike in Idaho’s Peaceful Valley, the headstones revealed a shift in the past 20 years.\n\nOne child…",
+     "day": 1,
+     "paywall": false
+    }
+   ]
+  }
+ ]
+}
